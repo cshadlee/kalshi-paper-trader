@@ -38,8 +38,34 @@
   "ret": 0.053,
   "win": 0.8
  },
- "by_kind": [],
- "by_series": [],
+ "by_kind": [
+  {
+   "cost": 399.56,
+   "events": 2,
+   "group": "15-minute",
+   "pnl": 48.6,
+   "ret": 0.1217,
+   "win": 1.0
+  }
+ ],
+ "by_series": [
+  {
+   "cost": 199.76,
+   "events": 1,
+   "group": "WTI 15-minute",
+   "pnl": 26.77,
+   "ret": 0.134,
+   "win": 1.0
+  },
+  {
+   "cost": 199.8,
+   "events": 1,
+   "group": "Brent 15-minute",
+   "pnl": 21.83,
+   "ret": 0.1093,
+   "win": 1.0
+  }
+ ],
  "config": {
   "band_hi": 0.97,
   "band_lo": 0.65,
@@ -49,13 +75,13 @@
   "window_h": 24.0
  },
  "counters": {
-  "cancels": 0,
-  "cycles": 2,
+  "cancels": 2,
+  "cycles": 4,
   "errors": 0,
-  "fills": 8,
-  "orders_placed": 130,
-  "requotes": 5,
-  "trade_lookups": 4
+  "fills": 19,
+  "orders_placed": 168,
+  "requotes": 42,
+  "trade_lookups": 17
  },
  "cycles": [
   {
@@ -73,11 +99,102 @@
    "qualifying": 125,
    "ts": 1796336897,
    "working": 124
+  },
+  {
+   "errors": 0,
+   "events_quoted": 17,
+   "new_fills": 10,
+   "qualifying": 122,
+   "ts": 1796337175,
+   "working": 120
+  },
+  {
+   "errors": 0,
+   "events_quoted": 17,
+   "new_fills": 1,
+   "qualifying": 122,
+   "ts": 1796337344,
+   "working": 119
   }
  ],
- "days": 0.0,
- "equity": [],
+ "days": 0.01,
+ "equity": [
+  [
+   1796337024,
+   26.77,
+   10.59
+  ],
+  [
+   1796337024,
+   48.6,
+   21.18
+  ]
+ ],
  "events": [
+  {
+   "close_ts": 1796421600.0,
+   "contracts": 52.0,
+   "cost": 39.52,
+   "event": "KXSILVERW-26DEC0417",
+   "fees": 0.17,
+   "fills": 1,
+   "kind": "Weekly",
+   "markets": 1,
+   "name": "Silver Weekly Price",
+   "pnl": null,
+   "ret": null,
+   "series": "KXSILVERW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796421540.0,
+   "contracts": 113.74,
+   "cost": 101.05,
+   "event": "KXERCOTWESTW-27NOV26",
+   "fees": 0.22,
+   "fills": 5,
+   "kind": "Weekly",
+   "markets": 2,
+   "name": "ERCOT West Hub weekly power price",
+   "pnl": null,
+   "ret": null,
+   "series": "KXERCOTWESTW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796412600.0,
+   "contracts": 17.0,
+   "cost": 15.3,
+   "event": "KXWTI-26DEC0414",
+   "fees": 0.03,
+   "fills": 1,
+   "kind": "Daily",
+   "markets": 1,
+   "name": "WTI oil on day",
+   "pnl": null,
+   "ret": null,
+   "series": "KXWTI",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796337000.0,
+   "contracts": 222.0,
+   "cost": 199.8,
+   "event": "KXBRENT15M-26DEC031730",
+   "fees": 0.37,
+   "fills": 4,
+   "kind": "15-minute",
+   "markets": 1,
+   "name": "Brent 15-minute",
+   "pnl": 21.83,
+   "ret": 0.1093,
+   "series": "KXBRENT15M",
+   "settled_at": 1796337024.074321,
+   "status": "settled"
+  },
   {
    "close_ts": 1796337000.0,
    "contracts": 227.0,
@@ -88,16 +205,126 @@
    "kind": "15-minute",
    "markets": 1,
    "name": "WTI 15-minute",
-   "pnl": null,
-   "ret": null,
+   "pnl": 26.77,
+   "ret": 0.134,
    "series": "KXWTI15M",
-   "settled_at": null,
-   "status": "open"
+   "settled_at": 1796337024.073531,
+   "status": "settled"
   }
  ],
- "generated_at": 1796337047,
- "last_run": 1796336907,
+ "generated_at": 1796337352,
+ "last_run": 1796337352,
  "recent_fills": [
+  {
+   "fee": 0.17,
+   "name": "Silver Weekly Price",
+   "price": 0.76,
+   "qty": 52,
+   "side": "no",
+   "sub": "Above $46.99",
+   "ticker": "KXSILVERW-26DEC0417-T46.99",
+   "ts": 1796337337
+  },
+  {
+   "fee": 0.04,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.95,
+   "qty": 37.46,
+   "side": "no",
+   "sub": "Above $25/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T25",
+   "ts": 1796337162
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.95,
+   "qty": 7.16,
+   "side": "no",
+   "sub": "Above $25/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T25",
+   "ts": 1796337162
+  },
+  {
+   "fee": 0.03,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.95,
+   "qty": 25.38,
+   "side": "no",
+   "sub": "Above $25/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T25",
+   "ts": 1796337162
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.79,
+   "qty": 0.64,
+   "side": "no",
+   "sub": "Above $15/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T15",
+   "ts": 1796337158
+  },
+  {
+   "fee": 0.13,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.79,
+   "qty": 43.1,
+   "side": "no",
+   "sub": "Above $15/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T15",
+   "ts": 1796337135
+  },
+  {
+   "fee": 0.03,
+   "name": "WTI oil on day",
+   "price": 0.9,
+   "qty": 17,
+   "side": "no",
+   "sub": "Above $86.49",
+   "ticker": "KXWTI-26DEC0414-T86.49",
+   "ts": 1796337098
+  },
+  {
+   "fee": 0.06,
+   "name": "Brent 15-minute",
+   "price": 0.9,
+   "qty": 33.0,
+   "side": "no",
+   "sub": "Target Price: $92.94",
+   "ticker": "KXBRENT15M-26DEC031730-30",
+   "ts": 1796336910
+  },
+  {
+   "fee": 0.03,
+   "name": "Brent 15-minute",
+   "price": 0.9,
+   "qty": 13.25,
+   "side": "no",
+   "sub": "Target Price: $92.94",
+   "ticker": "KXBRENT15M-26DEC031730-30",
+   "ts": 1796336910
+  },
+  {
+   "fee": 0.04,
+   "name": "Brent 15-minute",
+   "price": 0.9,
+   "qty": 24.44,
+   "side": "no",
+   "sub": "Target Price: $92.94",
+   "ticker": "KXBRENT15M-26DEC031730-30",
+   "ts": 1796336910
+  },
+  {
+   "fee": 0.24,
+   "name": "Brent 15-minute",
+   "price": 0.9,
+   "qty": 151.31,
+   "side": "no",
+   "sub": "Target Price: $92.94",
+   "ticker": "KXBRENT15M-26DEC031730-30",
+   "ts": 1796336910
+  },
   {
    "fee": 0.22,
    "name": "WTI 15-minute",
@@ -183,18 +410,18 @@
  "summary": {
   "ci_hi": null,
   "ci_lo": null,
-  "cost": 0,
-  "events_settled": 0,
-  "events_won": 0,
-  "fees": 0,
-  "fills": 8,
-  "mean_ret": null,
-  "open_cost": 199.76,
-  "open_events": 1,
-  "pnl": 0,
-  "roi": null,
+  "cost": 399.56,
+  "events_settled": 2,
+  "events_won": 2,
+  "fees": 0.84,
+  "fills": 19,
+  "mean_ret": 0.1217,
+  "open_cost": 155.87,
+  "open_events": 3,
+  "pnl": 48.6,
+  "roi": 0.1216,
   "verdict": "collecting",
-  "working_events": 18,
-  "working_orders": 124
+  "working_events": 17,
+  "working_orders": 119
  }
 }

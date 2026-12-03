@@ -1,2 +1,4 @@
 {"commodity_markets": 600, "errors": [], "events_quoted": 19, "new_fills": 0, "qualifying": 123, "secs": 11.3, "settled": 0, "ts": 1796336868, "working": 123}
 {"commodity_markets": 600, "errors": [], "events_quoted": 19, "new_fills": 8, "qualifying": 125, "secs": 10.7, "settled": 0, "ts": 1796336897, "working": 124}
+{"commodity_markets": 600, "errors": [], "events_quoted": 17, "new_fills": 10, "qualifying": 122, "secs": 16.0, "settled": 2, "ts": 1796337175, "working": 120}
+{"commodity_markets": 600, "errors": [], "events_quoted": 17, "new_fills": 1, "qualifying": 122, "secs": 8.2, "settled": 0, "ts": 1796337344, "working": 119}
