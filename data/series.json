@@ -1,0 +1,487 @@
+{
+ "KX65BEEF": {
+  "frequency": "one_off",
+  "title": "65% Beef"
+ },
+ "KXALMWP": {
+  "frequency": "monthly",
+  "title": "Aluminum Midwest premium"
+ },
+ "KXAPSMM": {
+  "frequency": "one_off",
+  "title": "Ammonium Paratungstate"
+ },
+ "KXAPTFM": {
+  "frequency": "custom",
+  "title": "Fastmarkets tungsten APT price"
+ },
+ "KXAPTROT": {
+  "frequency": "one_off",
+  "title": "SMM CIF Rotterdam 88.5% APT"
+ },
+ "KXB65": {
+  "frequency": "one_off",
+  "title": "Beef 65"
+ },
+ "KXB85": {
+  "frequency": "one_off",
+  "title": "B85"
+ },
+ "KXBEEF65": {
+  "frequency": "one_off",
+  "title": "Monthly Beef 65%"
+ },
+ "KXBEEF85": {
+  "frequency": "one_off",
+  "title": "Monthly Beef 85%"
+ },
+ "KXBRENT15M": {
+  "frequency": "fifteen_min",
+  "title": "Brent 15-minute"
+ },
+ "KXBRENTD": {
+  "frequency": "daily",
+  "title": "Brent Oil Daily"
+ },
+ "KXBRENTMON": {
+  "frequency": "monthly",
+  "title": "Brent Monthly"
+ },
+ "KXBRENTW": {
+  "frequency": "weekly",
+  "title": "Brent Oil"
+ },
+ "KXBRENTWEX": {
+  "frequency": "one_off",
+  "title": "Brent Oil Weekly Exclusive"
+ },
+ "KXCOBALTMON": {
+  "frequency": "monthly",
+  "title": "Cobalt Monthly"
+ },
+ "KXCOBALTW": {
+  "frequency": "weekly",
+  "title": "Cobalt Weekly"
+ },
+ "KXCOCOAD": {
+  "frequency": "daily",
+  "title": "Cocoa Daily"
+ },
+ "KXCOCOAMON": {
+  "frequency": "monthly",
+  "title": "Cocoa Monthly"
+ },
+ "KXCOCOAW": {
+  "frequency": "weekly",
+  "title": "Cocoa Directional Weekly"
+ },
+ "KXCOFFEE15M": {
+  "frequency": "fifteen_min",
+  "title": "Coffee 15-minute"
+ },
+ "KXCOFFEED": {
+  "frequency": "daily",
+  "title": "Coffee Daily"
+ },
+ "KXCOFFEEEOY": {
+  "frequency": "annual",
+  "title": "Coffee price at year-end"
+ },
+ "KXCOFFEEH": {
+  "frequency": "hourly",
+  "title": "Coffee Hourly"
+ },
+ "KXCOFFEEMON": {
+  "frequency": "monthly",
+  "title": "Coffee Monthly"
+ },
+ "KXCOFFEEMON2": {
+  "frequency": "monthly",
+  "title": "Coffee Monthly Price"
+ },
+ "KXCOFFEEW": {
+  "frequency": "weekly",
+  "title": "Weekly Coffee Price"
+ },
+ "KXCOFFEEW2": {
+  "frequency": "weekly",
+  "title": "Coffee Weekly price"
+ },
+ "KXCOPPER15M": {
+  "frequency": "fifteen_min",
+  "title": "Copper 15-minute"
+ },
+ "KXCOPPERD": {
+  "frequency": "daily",
+  "title": "Daily Copper"
+ },
+ "KXCOPPEREVENT": {
+  "frequency": "custom",
+  "title": "Copper after economic events"
+ },
+ "KXCOPPERMON": {
+  "frequency": "monthly",
+  "title": "Copper Monthly Price"
+ },
+ "KXCOPPERW": {
+  "frequency": "weekly",
+  "title": "Copper Weekly Price"
+ },
+ "KXCORND": {
+  "frequency": "daily",
+  "title": "Corn Daily"
+ },
+ "KXCORNMON": {
+  "frequency": "monthly",
+  "title": "Corn Monthly"
+ },
+ "KXCORNW": {
+  "frequency": "weekly",
+  "title": "Corn Weekly"
+ },
+ "KXERCOTHOUM": {
+  "frequency": "monthly",
+  "title": "ERCOT Houston Hub monthly power price"
+ },
+ "KXERCOTHOUW": {
+  "frequency": "weekly",
+  "title": "ERCOT Houston Hub weekly power price"
+ },
+ "KXERCOTNORTHM": {
+  "frequency": "monthly",
+  "title": "ERCOT North Hub monthly power price"
+ },
+ "KXERCOTNORTHW": {
+  "frequency": "weekly",
+  "title": "ERCOT North Hub weekly power price"
+ },
+ "KXERCOTWESTM": {
+  "frequency": "monthly",
+  "title": "ERCOT West Hub monthly power price"
+ },
+ "KXERCOTWESTW": {
+  "frequency": "weekly",
+  "title": "ERCOT West Hub weekly power price"
+ },
+ "KXEUBEEFQ": {
+  "frequency": "quarterly",
+  "title": "EU beef quarterly threshold"
+ },
+ "KXFLGRAPEFRUIT": {
+  "frequency": "quarterly",
+  "title": "Florida grapefruit production forecast"
+ },
+ "KXGBT55OY": {
+  "frequency": "annual",
+  "title": "GPT 5.5 Input Token"
+ },
+ "KXGEMINI35OY": {
+  "frequency": "annual",
+  "title": "Gemini 3.5 Flash Output Token"
+ },
+ "KXGEMINI35Y": {
+  "frequency": "annual",
+  "title": "Gemini 3.5 Flash"
+ },
+ "KXGOLD15M": {
+  "frequency": "fifteen_min",
+  "title": "Gold 15-minute"
+ },
+ "KXGOLDD": {
+  "frequency": "daily",
+  "title": "Gold Daily"
+ },
+ "KXGOLDDIRY": {
+  "frequency": "annual",
+  "title": "GOLDDIRY"
+ },
+ "KXGOLDEOY": {
+  "frequency": "annual",
+  "title": "How high will Gold get by end of year? "
+ },
+ "KXGOLDEVENT": {
+  "frequency": "custom",
+  "title": "Gold after economic events"
+ },
+ "KXGOLDH": {
+  "frequency": "hourly",
+  "title": "Gold Hourly"
+ },
+ "KXGOLDMON": {
+  "frequency": "monthly",
+  "title": "Gold Monthly Price"
+ },
+ "KXGOLDW": {
+  "frequency": "weekly",
+  "title": "Gold Weekly price "
+ },
+ "KXGOLDYEAR": {
+  "frequency": "annual",
+  "title": "How high will Gold get by year-end?"
+ },
+ "KXGPT55Y": {
+  "frequency": "annual",
+  "title": "GPT 5.5 Input Token"
+ },
+ "KXHOILMON": {
+  "frequency": "monthly",
+  "title": "Heating Oil Monthly"
+ },
+ "KXHOILW": {
+  "frequency": "weekly",
+  "title": "Heating Oil Weekly"
+ },
+ "KXLCATTLED": {
+  "frequency": "daily",
+  "title": "Live cattle Daily"
+ },
+ "KXLCATTLEMON": {
+  "frequency": "monthly",
+  "title": "Live Cattle Monthly"
+ },
+ "KXLCATTLEW": {
+  "frequency": "weekly",
+  "title": "Live Cattle Weekly"
+ },
+ "KXLITHIUMMON": {
+  "frequency": "monthly",
+  "title": "Lithium Monthly"
+ },
+ "KXLITHIUMW": {
+  "frequency": "weekly",
+  "title": "Lithium Weekly"
+ },
+ "KXMISOINDM": {
+  "frequency": "monthly",
+  "title": "MISO Indiana Hub monthly power price"
+ },
+ "KXMISOINDW": {
+  "frequency": "weekly",
+  "title": "MISO Indiana Hub weekly power price"
+ },
+ "KXNATGAS15M": {
+  "frequency": "fifteen_min",
+  "title": "Natural Gas 15-minute"
+ },
+ "KXNATGASD": {
+  "frequency": "daily",
+  "title": "Natural Gas Daily"
+ },
+ "KXNATGASMON": {
+  "frequency": "monthly",
+  "title": "Natural Gas Monthly"
+ },
+ "KXNATGASW": {
+  "frequency": "weekly",
+  "title": "Natural Gas Weekly"
+ },
+ "KXNICKELMON": {
+  "frequency": "monthly",
+  "title": "Nickel Monthly"
+ },
+ "KXNICKELW": {
+  "frequency": "weekly",
+  "title": "Nickel Weekly"
+ },
+ "KXOPUS48M": {
+  "frequency": "one_off",
+  "title": "Opus 4.8 Input Token"
+ },
+ "KXOPUS48OY": {
+  "frequency": "annual",
+  "title": "Opus 4.8 Output Token"
+ },
+ "KXOPUS48Y": {
+  "frequency": "annual",
+  "title": "Opus 4.8 Input Token"
+ },
+ "KXPALLADIUM15M": {
+  "frequency": "fifteen_min",
+  "title": "Palladium 15-minute"
+ },
+ "KXPALLADIUMH": {
+  "frequency": "hourly",
+  "title": "Palladium Hourly"
+ },
+ "KXPJMAEPDAYM": {
+  "frequency": "monthly",
+  "title": "PJM AEP-Dayton Hub monthly power price"
+ },
+ "KXPJMAEPDAYW": {
+  "frequency": "weekly",
+  "title": "PJM AEP-Dayton Hub weekly power price"
+ },
+ "KXPJMDOMM": {
+  "frequency": "monthly",
+  "title": "PJM Dominion Hub monthly power price"
+ },
+ "KXPJMDOMW": {
+  "frequency": "weekly",
+  "title": "PJM Dominion Hub weekly power price"
+ },
+ "KXPJMWESTM": {
+  "frequency": "monthly",
+  "title": "PJM Western Hub monthly power price"
+ },
+ "KXPJMWESTW": {
+  "frequency": "weekly",
+  "title": "PJM Western Hub weekly power price"
+ },
+ "KXPLATINUM15M": {
+  "frequency": "fifteen_min",
+  "title": "Platinum 15-minute"
+ },
+ "KXPLATINUMH": {
+  "frequency": "hourly",
+  "title": "Platinum Hourly"
+ },
+ "KXSELECTEDHAM": {
+  "frequency": "custom",
+  "title": "USDA 23\u201327 lb selected ham price"
+ },
+ "KXSILVER15M": {
+  "frequency": "fifteen_min",
+  "title": "Silver 15-minute"
+ },
+ "KXSILVERD": {
+  "frequency": "daily",
+  "title": "Silver daily"
+ },
+ "KXSILVEREVENT": {
+  "frequency": "custom",
+  "title": "Silver after economic events"
+ },
+ "KXSILVERH": {
+  "frequency": "hourly",
+  "title": "Silver Hourly"
+ },
+ "KXSILVERMON": {
+  "frequency": "monthly",
+  "title": "Silver Monthly Price"
+ },
+ "KXSILVERW": {
+  "frequency": "weekly",
+  "title": "Silver Weekly Price"
+ },
+ "KXSILVERYEAR": {
+  "frequency": "annual",
+  "title": "How high will Silver get by year-end?"
+ },
+ "KXSOYBEAND": {
+  "frequency": "daily",
+  "title": "Soybean Daily"
+ },
+ "KXSOYBEANMON": {
+  "frequency": "monthly",
+  "title": "Soybean monthly"
+ },
+ "KXSOYBEANW": {
+  "frequency": "weekly",
+  "title": "Soybean Weekly"
+ },
+ "KXSTEELMON": {
+  "frequency": "monthly",
+  "title": "Steel Monthly Price"
+ },
+ "KXSTEELW": {
+  "frequency": "weekly",
+  "title": "Steel Weekly Price"
+ },
+ "KXSUGARMON": {
+  "frequency": "monthly",
+  "title": "Sugar Monthly"
+ },
+ "KXSUGARW": {
+  "frequency": "weekly",
+  "title": "Sugar Weekly"
+ },
+ "KXTTFD": {
+  "frequency": "daily",
+  "title": "Dutch TTF gas daily"
+ },
+ "KXTTFMON": {
+  "frequency": "monthly",
+  "title": "Dutch TTF gas monthly"
+ },
+ "KXTTFW": {
+  "frequency": "weekly",
+  "title": "Dutch TTF gas weekly"
+ },
+ "KXVERARELEASE": {
+  "frequency": "one_off",
+  "title": "Vera /rubin release"
+ },
+ "KXWHEATD": {
+  "frequency": "daily",
+  "title": "Wheat Daily"
+ },
+ "KXWHEATMON": {
+  "frequency": "monthly",
+  "title": "Wheat Monthly"
+ },
+ "KXWHEATW": {
+  "frequency": "weekly",
+  "title": "Wheat Weekly"
+ },
+ "KXWHENGOLD": {
+  "frequency": "one_off",
+  "title": "When will Gold hit price"
+ },
+ "KXWHENWTI": {
+  "frequency": "one_off",
+  "title": "When will WTI hit price"
+ },
+ "KXWTI": {
+  "frequency": "daily",
+  "title": "WTI oil on day"
+ },
+ "KXWTI15M": {
+  "frequency": "fifteen_min",
+  "title": "WTI 15-minute"
+ },
+ "KXWTIDIRY": {
+  "frequency": "annual",
+  "title": "WTIDIRY"
+ },
+ "KXWTIE": {
+  "frequency": "custom",
+  "title": "WTI oil election day"
+ },
+ "KXWTIEU": {
+  "frequency": "custom",
+  "title": "WTI oil up after election"
+ },
+ "KXWTIH": {
+  "frequency": "hourly",
+  "title": "WTI Hourly"
+ },
+ "KXWTIMAX": {
+  "frequency": "annual",
+  "title": "WTI oil high"
+ },
+ "KXWTIMAXM": {
+  "frequency": "one_off",
+  "title": "WTI oil monthly high"
+ },
+ "KXWTIMIN": {
+  "frequency": "annual",
+  "title": "WTI oil low"
+ },
+ "KXWTIMINM": {
+  "frequency": "one_off",
+  "title": "WTI oil monthly low"
+ },
+ "KXWTIMONTHLY": {
+  "frequency": "monthly",
+  "title": "WTI oil monthly"
+ },
+ "KXWTIW": {
+  "frequency": "weekly",
+  "title": "WTI oil weekly range"
+ },
+ "KXWTIWHEN": {
+  "frequency": "one_off",
+  "title": "WTI When"
+ },
+ "_fetched": 1796336867.5170097
+}

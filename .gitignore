@@ -1,0 +1,3 @@
+data/local_loop.log
+*.tmp
+__pycache__/

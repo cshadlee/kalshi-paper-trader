@@ -1,0 +1,200 @@
+{
+ "backtest": {
+  "by_kind": {
+   "15-minute": {
+    "events": 40,
+    "ret": 0.1,
+    "win": 0.85
+   },
+   "Annual": {
+    "events": 7,
+    "ret": 0.113,
+    "win": 0.86
+   },
+   "Daily": {
+    "events": 30,
+    "ret": 0.118,
+    "win": 0.9
+   },
+   "Hourly": {
+    "events": 24,
+    "ret": -0.041,
+    "win": 0.71
+   },
+   "Monthly": {
+    "events": 17,
+    "ret": 0.089,
+    "win": 0.94
+   },
+   "Weekly": {
+    "events": 32,
+    "ret": 0.055,
+    "win": 0.88
+   }
+  },
+  "events": 195,
+  "hi": 0.083,
+  "lo": 0.019,
+  "ret": 0.053,
+  "win": 0.8
+ },
+ "by_kind": [],
+ "by_series": [],
+ "config": {
+  "band_hi": 0.97,
+  "band_lo": 0.65,
+  "bankroll": 10000.0,
+  "event_cap": 200.0,
+  "maker_fee_rate": 0.0175,
+  "window_h": 24.0
+ },
+ "counters": {
+  "cancels": 0,
+  "cycles": 2,
+  "errors": 0,
+  "fills": 8,
+  "orders_placed": 130,
+  "requotes": 5,
+  "trade_lookups": 4
+ },
+ "cycles": [
+  {
+   "errors": 0,
+   "events_quoted": 19,
+   "new_fills": 0,
+   "qualifying": 123,
+   "ts": 1796336868,
+   "working": 123
+  },
+  {
+   "errors": 0,
+   "events_quoted": 19,
+   "new_fills": 8,
+   "qualifying": 125,
+   "ts": 1796336897,
+   "working": 124
+  }
+ ],
+ "days": 0.0,
+ "equity": [],
+ "events": [
+  {
+   "close_ts": 1796337000.0,
+   "contracts": 227.0,
+   "cost": 199.76,
+   "event": "KXWTI15M-26DEC031730",
+   "fees": 0.47,
+   "fills": 8,
+   "kind": "15-minute",
+   "markets": 1,
+   "name": "WTI 15-minute",
+   "pnl": null,
+   "ret": null,
+   "series": "KXWTI15M",
+   "settled_at": null,
+   "status": "open"
+  }
+ ],
+ "generated_at": 1796337047,
+ "last_run": 1796336907,
+ "recent_fills": [
+  {
+   "fee": 0.22,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 115.87,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336882
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 6.02,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336882
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 6.29,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336882
+  },
+  {
+   "fee": 0.06,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 31.46,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336882
+  },
+  {
+   "fee": 0.05,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 26.61,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336881
+  },
+  {
+   "fee": 0.06,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 27.28,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336881
+  },
+  {
+   "fee": 0.03,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 12.75,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336880
+  },
+  {
+   "fee": 0.01,
+   "name": "WTI 15-minute",
+   "price": 0.88,
+   "qty": 0.72,
+   "side": "yes",
+   "sub": "Target Price: $84.34",
+   "ticker": "KXWTI15M-26DEC031730-30",
+   "ts": 1796336880
+  }
+ ],
+ "started_at": 1796336868,
+ "summary": {
+  "ci_hi": null,
+  "ci_lo": null,
+  "cost": 0,
+  "events_settled": 0,
+  "events_won": 0,
+  "fees": 0,
+  "fills": 8,
+  "mean_ret": null,
+  "open_cost": 199.76,
+  "open_events": 1,
+  "pnl": 0,
+  "roi": null,
+  "verdict": "collecting",
+  "working_events": 18,
+  "working_orders": 124
+ }
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper trading results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lab notebook for a live experiment; calm, exact, no hype.
+   IDEA: a scientific plate that records the running result against the hypothesis (the backtest).
+   PICTURE: cumulative paper P&L drawn against the backtest's pace, with leader-line callouts.
+   COLOUR and TYPE: white plate, ink, prussian for the paper result, carmine for losses; Literata throughout.
+   LAYOUT: finding as title, large figure with a narrow column of figures at right, then the evidence. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e7e9ee);--mute:light-dark(#5b6170,#9aa1b0);
+--rule:light-dark(#e3e5ea,#262b35);--soft:light-dark(#f4f5f8,#161a22);--pru:light-dark(#0b4f8a,#6aa6e0);--car:light-dark(#c1121f,#f0606a);--grid:light-dark(#eceef2,#1d222b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:600;font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:6px 0 12px;text-wrap:balance}
+h2{font-weight:600;font-size:24px;line-height:1.2;margin:0 0 6px}
+.kicker{color:var(--mute);font-size:15px;margin:0}.lede{font-size:17px;max-width:68ch;margin:0;color:var(--ink)}
+.meta{color:var(--mute);font-size:14px;margin-top:10px}
+.plate{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(20px,3vw,40px);margin-top:24px}
+.fig{position:relative;min-height:360px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:20px;font-weight:600;margin-bottom:6px}
+.stats{border-top:2px solid var(--ink);margin:0}
+.stat{padding:12px 0;border-bottom:1px solid var(--rule)}
+.stat dt{color:var(--mute);font-size:14px}.stat dd{margin:2px 0 0;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat small{display:block;font-size:14px;font-weight:400;color:var(--mute);white-space:normal}
+.pos{color:var(--pru)}.neg{color:var(--car)}
+.check{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.verdict{font-size:20px;font-weight:600;line-height:1.3;margin:6px 0 8px}
+.bar{margin:12px 0}.bar label{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.track{height:10px;background:var(--soft);border:1px solid var(--rule);margin-top:4px}.track i{display:block;height:100%;background:var(--pru)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+th{font-weight:600;text-align:left;border-bottom:2px solid var(--ink);padding:8px 10px 6px 0;font-size:14px}
+td{border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}.sub{color:var(--mute);font-size:13px;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--pru);outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.act{position:relative;height:150px;margin-top:8px}.act>svg{position:absolute;inset:0;width:100%;height:100%}
+details{border-top:1px solid var(--rule);padding:14px 0}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details p,details li{max-width:72ch}.note{color:var(--mute);font-size:14px}
+a{color:var(--pru)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+@media(max-width:900px){.plate,.check,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stat dd{font-size:22px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <p class="kicker">Kalshi commodities · favorite-side maker bids · paper money only</p>
+  <h1 id="title">Loading paper trading results…</h1>
+  <p class="lede" id="lede">Reading the latest data.</p>
+  <p class="meta" id="meta"></p>
+  <div class="plate">
+    <div class="fig" id="fig"><svg id="eq" role="img" aria-label="Cumulative paper profit and loss compared with the backtest's pace"></svg><div class="empty" id="figEmpty" hidden></div></div>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</div></header>
+
+<section class="band" style="background:var(--soft)"><div class="wrap check">
+  <div>
+    <h2>Go-live check</h2>
+    <p class="verdict" id="verdict"></p>
+    <p class="note" id="verdictNote"></p>
+  </div>
+  <div id="bars"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Results by market type</h2>
+  <p class="note">Each event (one commodity and date) counts once. The backtest columns are what the same rule earned on Kalshi trade data from March to December 2026.</p>
+  <div class="scroll"><table class="stack" id="kinds"></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Events</h2>
+  <div class="tabs" role="group" aria-label="Filter events">
+    <button id="tab-all" aria-pressed="true" data-f="all">All</button>
+    <button id="tab-open" aria-pressed="false" data-f="open">Open</button>
+    <button id="tab-settled" aria-pressed="false" data-f="settled">Settled</button>
+  </div>
+  <div class="scroll"><table class="stack" id="events"></table></div>
+  <p class="note" id="eventsMore"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+  <div>
+    <h2>Recent fills</h2>
+    <div class="scroll"><table class="stack" id="fills"></table></div>
+  </div>
+  <div>
+    <h2>Activity</h2>
+    <p class="note">Resting bids each run (line) and new fills (bars), last 200 runs.</p>
+    <div class="act"><svg id="act" role="img" aria-label="Resting bids and fills per run"></svg></div>
+    <div class="scroll"><table class="stack" id="series"></table></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <details><summary>How the paper trader works</summary>
+    <ul>
+      <li><b>Rule.</b> Every 15 minutes it looks at Kalshi commodity markets that close within 24 hours. On each one whose favorite side can be bid between 65¢ and 96¢, it places a virtual limit bid 1¢ above the best bid, never crossing the ask. It re-prices each run and cancels when a market leaves that range.</li>
+      <li><b>Size.</b> At most <span id="capTxt">$200</span> at risk per event, split evenly across the event's qualifying strikes, from a <span id="bankTxt">$10,000</span> paper bankroll.</li>
+      <li><b>Fills.</b> A virtual bid fills when a real trade shows someone selling that side at our price or lower. If we joined an existing bid instead of improving it, the size already queued ahead of us has to trade first. Fills are at our limit price.</li>
+      <li><b>Fees.</b> The Kalshi maker fee (1.75% × contracts × price × (1 − price), rounded up to the cent on each fill) is charged on every fill. That's conservative, because not every series charges maker fees.</li>
+      <li><b>Limits.</b> Paper fills assume our bid would not have changed what other traders did. Live results are usually worse: real bids compete with fast bots, and fills on bids that are slow to re-price are often the bad ones. Events on the same day share one oil or metal move, so the confidence range is optimistic.</li>
+    </ul>
+    <p class="note">No real orders are ever sent, and no API key is used. Data comes from Kalshi's public market data.</p>
+  </details>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=(v,sign=true)=>v==null?'–':(sign&&v>0?'+':v<0?'−':'')+'$'+Math.abs(v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=(v,d=1)=>v==null?'–':(v>0?'+':v<0?'−':'')+Math.abs(v*100).toFixed(d)+'%';
+const cls=v=>v==null?'':v>0?'pos':v<0?'neg':'';
+const when=ts=>ts?new Date(ts*1000).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'–';
+const ago=ts=>{const m=Math.round((Date.now()/1000-ts)/60);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+let D=null,filter='all';
+
+function render(){
+  const s=D.summary,b=D.backtest,n=s.events_settled;
+  if(n===0){
+    $('title').textContent='Paper trading is running: no events have settled yet';
+    $('lede').textContent=`${s.working_orders} virtual bids are resting across ${s.working_events} events, with ${money(s.open_cost,false)} filled and waiting for results. The first results arrive when the current markets close, usually within a day.`;
+  }else{
+    const up=s.pnl>=0;
+    $('title').textContent=`${up?'Up':'Down'} ${money(Math.abs(s.pnl),false)} on ${n} settled event${n===1?'':'s'} (${pct(s.mean_ret)} per event)`;
+    $('lede').textContent=`The backtest expected ${pct(b.ret)} per event with ${Math.round(b.win*100)}% of events profitable. So far ${Math.round(100*s.events_won/n)}% have been profitable, over ${D.days.toFixed(1)} days of paper trading.`;
+  }
+  $('meta').textContent=`Updated ${ago(D.last_run)} (${when(D.last_run)}) · runs every 15 minutes · started ${when(D.started_at)}`;
+  $('capTxt').textContent=money(D.config.event_cap,false);$('bankTxt').textContent=money(D.config.bankroll,false);
+
+  const stat=(k,v,c,sm)=>`<div class="stat"><dt>${esc(k)}</dt><dd class="${c}">${esc(v)}<small>${esc(sm)}</small></dd></div>`;
+  $('stats').innerHTML=[
+    stat('Return per event',pct(s.mean_ret),cls(s.mean_ret),s.ci_lo==null?'90% range shown after 5 events':`90% range ${pct(s.ci_lo)} to ${pct(s.ci_hi)}`),
+    stat('Events profitable',n?Math.round(100*s.events_won/n)+'%':'–','',n?`${s.events_won} of ${n} settled`:'none settled yet'),
+    stat('Paper profit',money(s.pnl),cls(s.pnl),s.cost?`${pct(s.roi)} on ${money(s.cost,false)} deployed · fees ${money(s.fees,false)}`:'nothing settled yet'),
+    stat('Waiting to settle',money(s.open_cost,false),'',`${s.open_events} event${s.open_events===1?'':'s'} with fills`),
+    stat('Resting bids now',String(s.working_orders),'',`across ${s.working_events} events · ${s.fills} fills so far`)
+  ].join('');
+
+  const v={collecting:['Keep paper trading.','Decide after at least 50 settled events and 4 weeks. Early results swing a lot.'],
+    go:['Meets the bar: consider going live small.','Return per event is above zero with 90% confidence. Start at 1–2% of bankroll per event, limit orders only, and keep watching this page.'],
+    stop:["Below zero: don't go live.","After 50+ events the average event lost money. The backtest edge isn't showing up in live markets."],
+    unclear:['Not convincing yet: keep paper trading.','The average is positive, but the 90% range still includes zero.']}[s.verdict]||['',''];
+  $('verdict').textContent=v[0];$('verdictNote').textContent=v[1];
+  const bar=(label,val,goal,txt)=>`<div class="bar"><label><span>${esc(label)}</span><span>${esc(txt)}</span></label><div class="track"><i style="width:${Math.min(100,100*val/goal).toFixed(1)}%"></i></div></div>`;
+  $('bars').innerHTML=bar('Settled events',n,50,`${n} of 50`)+bar('Days of paper trading',D.days,28,`${D.days.toFixed(1)} of 28`)+
+    `<p class="note">Third test: the 90% range for return per event must sit above zero. Now: ${s.ci_lo==null?'not enough events':esc(pct(s.ci_lo)+' to '+pct(s.ci_hi))}.</p>`;
+
+  const bk=b.by_kind||{},kinds=new Map(D.by_kind.map(r=>[r.group,r]));
+  for(const k of Object.keys(bk))if(!kinds.has(k))kinds.set(k,{group:k,events:0});
+  $('kinds').innerHTML='<thead><tr><th>Market type</th><th class="n">Events</th><th class="n">Return per event</th><th class="n">Profitable</th><th class="n">Paper profit</th><th class="n">Backtest return</th><th class="n">Backtest profitable</th></tr></thead><tbody>'+
+    [...kinds.values()].sort((a,b2)=>(b2.events-a.events)||((bk[b2.group]?.events||0)-(bk[a.group]?.events||0))).map(r=>{const t=bk[r.group]||{};return `<tr><td>${esc(r.group)}</td><td class="n">${r.events}</td><td class="n ${cls(r.ret)}">${r.events?pct(r.ret):'–'}</td><td class="n">${r.events?Math.round(r.win*100)+'%':'–'}</td><td class="n ${cls(r.pnl)}">${r.events?money(r.pnl):'–'}</td><td class="n ${cls(t.ret)}">${t.ret!=null?pct(t.ret):'–'}</td><td class="n">${t.win!=null?Math.round(t.win*100)+'%':'–'}</td></tr>`}).join('')+'</tbody>';
+
+  renderEvents();
+  $('fills').innerHTML=D.recent_fills.length?'<thead><tr><th>Time</th><th>Market</th><th class="n">Bid</th><th class="n">Contracts</th></tr></thead><tbody>'+
+    D.recent_fills.slice(0,25).map(f=>`<tr><td>${esc(when(f.ts))}</td><td>${esc(f.name)}<span class="sub">${esc(f.side.toUpperCase())} · ${esc(f.sub||f.ticker)}</span></td><td class="n">${Math.round(f.price*100)}¢</td><td class="n">${(+f.qty).toFixed(2)}</td></tr>`).join('')+'</tbody>'
+    :'<tbody><tr><td class="note">No fills yet. Bids fill when someone sells into them.</td></tr></tbody>';
+  $('series').innerHTML=D.by_series.length?'<thead><tr><th>Commodity series</th><th class="n">Events</th><th class="n">Return per event</th><th class="n">Profit</th></tr></thead><tbody>'+
+    D.by_series.slice(0,15).map(r=>`<tr><td>${esc(r.group)}</td><td class="n">${r.events}</td><td class="n ${cls(r.ret)}">${pct(r.ret)}</td><td class="n ${cls(r.pnl)}">${money(r.pnl)}</td></tr>`).join('')+'</tbody>':'';
+  drawEq();drawAct();
+}
+
+function renderEvents(){
+  const rows=D.events.filter(e=>filter==='all'||e.status===filter);
+  $('events').innerHTML=rows.length?'<thead><tr><th>Event</th><th>Type</th><th>Closes</th><th>Status</th><th class="n">Filled</th><th class="n">Profit</th><th class="n">Return</th></tr></thead><tbody>'+
+    rows.slice(0,150).map(e=>`<tr><td>${esc(e.name)}<span class="sub">${esc(e.event)} · ${e.markets} strike${e.markets===1?'':'s'}</span></td><td>${esc(e.kind)}</td><td>${esc(when(e.close_ts))}</td><td>${e.status==='open'?'Waiting':'Settled'}</td><td class="n">${money(e.cost,false)}</td><td class="n ${cls(e.pnl)}">${e.pnl==null?'–':money(e.pnl)}</td><td class="n ${cls(e.ret)}">${e.ret==null?'–':pct(e.ret)}</td></tr>`).join('')+'</tbody>'
+    :`<tbody><tr><td class="note">${filter==='settled'?'No events have settled yet.':'No events with fills yet.'}</td></tr></tbody>`;
+  $('eventsMore').textContent=rows.length>150?`Showing 150 of ${rows.length}.`:'';
+}
+for(const btn of document.querySelectorAll('.tabs button'))btn.addEventListener('click',()=>{filter=btn.dataset.f;for(const x of document.querySelectorAll('.tabs button'))x.setAttribute('aria-pressed',String(x===btn));renderEvents()});
+
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function drawEq(){
+  const s=$('eq'),W=s.clientWidth,H=s.clientHeight;if(!D||!W)return;
+  const pts=[[D.started_at,0,0],...D.equity];
+  if(D.equity.length===0){s.innerHTML='';const e=$('figEmpty');e.hidden=false;
+    e.innerHTML=`<div><b>The chart starts when the first event settles</b>Cumulative paper profit will be drawn here against the backtest's pace of ${esc(pct(D.backtest.ret))} per dollar deployed.</div>`;return}
+  $('figEmpty').hidden=true;
+  const narrow=W<520,L=narrow?46:60,R=narrow?92:150,T=20,B=34;
+  const x0=pts[0][0],x1=Math.max(pts[pts.length-1][0],x0+3600);
+  const ys=pts.flatMap(p=>[p[1],p[2]]);let y0=Math.min(0,...ys),y1=Math.max(0,...ys);const pad=(y1-y0||10)*0.12;y0-=pad;y1+=pad;
+  const X=t=>L+(t-x0)/(x1-x0)*(W-L-R),Y=v=>T+(y1-v)/(y1-y0)*(H-T-B);
+  const nice=(span,k)=>{const r=span/k,p=10**Math.floor(Math.log10(r)),m=r/p;return (m<1.5?1:m<3?2:m<7?5:10)*p};
+  const st=nice(y1-y0,narrow?3:5);let g='';
+  for(let v=Math.ceil(y0/st)*st;v<=y1;v+=st){g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css('--grid')}"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="${css('--mute')}">${esc(money(v,false).replace('.00',''))}</text>`}
+  const days=(x1-x0)/86400,nt=narrow?3:6;
+  for(let i=0;i<=nt;i++){const t=x0+(x1-x0)*i/nt,d=new Date(t*1000);const lab=days<2?d.toLocaleTimeString(undefined,{hour:'numeric'}):d.toLocaleDateString(undefined,{month:'short',day:'numeric'});
+    g+=`<text x="${X(t)}" y="${H-10}" text-anchor="middle" font-size="12" fill="${css('--mute')}">${esc(lab)}</text>`}
+  g+=`<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="${css('--ink')}" stroke-width="1"/>`;
+  const path=k=>pts.map((p,i)=>`${i?'L':'M'}${X(p[0]).toFixed(1)},${Y(p[k]).toFixed(1)}`).join('');
+  const step=k=>pts.map((p,i)=>i?`H${X(p[0]).toFixed(1)}V${Y(p[k]).toFixed(1)}`:`M${X(p[0]).toFixed(1)},${Y(p[k]).toFixed(1)}`).join('');
+  g+=`<path d="${path(2)}" fill="none" stroke="${css('--mute')}" stroke-width="1.5" stroke-dasharray="5 5"/>`;
+  g+=`<path d="${step(1)}" fill="none" stroke="${css('--pru')}" stroke-width="2.5"/>`;
+  if(pts.length<250)for(let i=1;i<pts.length;i++){const up=pts[i][1]>=pts[i-1][1];g+=`<circle cx="${X(pts[i][0])}" cy="${Y(pts[i][1])}" r="3" fill="${css(up?'--pru':'--car')}"/>`}
+  const last=pts[pts.length-1];let ya=Y(last[1]),yb=Y(last[2]);if(Math.abs(ya-yb)<34){const m=(ya+yb)/2,dir=ya<=yb?-1:1;ya=m+dir*17;yb=m-dir*17}
+  const call=(xv,yv,ly,col,a,b2)=>`<path d="M${X(xv)},${yv}L${W-R+8},${ly}H${W-R+14}" fill="none" stroke="${col}"/><text x="${W-R+18}" y="${ly-3}" font-size="13" font-weight="600" fill="${col}">${esc(a)}</text><text x="${W-R+18}" y="${ly+13}" font-size="12" fill="${css('--mute')}">${esc(b2)}</text>`;
+  g+=call(last[0],Y(last[1]),ya,css('--pru'),money(last[1]),narrow?'paper':'paper result');
+  g+=call(last[0],Y(last[2]),yb,css('--mute'),money(last[2]),narrow?'backtest':'backtest pace');
+  s.innerHTML=g;
+}
+function drawAct(){
+  const s=$('act'),W=s.clientWidth,H=s.clientHeight,c=D?.cycles||[];if(!W)return;
+  if(c.length<2){s.innerHTML=`<text x="0" y="20" font-size="13" fill="${css('--mute')}">Activity appears after a few runs.</text>`;return}
+  const L=34,Rr=4,T=8,Bt=18,mx=Math.max(...c.map(r=>r.working),1),mf=Math.max(...c.map(r=>r.new_fills),1);
+  const X=i=>L+i/(c.length-1)*(W-L-Rr),Y=v=>T+(1-v/mx)*(H-T-Bt),bw=Math.max(1,(W-L-Rr)/c.length-1);
+  let g=`<text x="${L-6}" y="${T+10}" text-anchor="end" font-size="11" fill="${css('--mute')}">${mx}</text><text x="${L-6}" y="${H-Bt}" text-anchor="end" font-size="11" fill="${css('--mute')}">0</text>`;
+  c.forEach((r,i)=>{if(r.new_fills){const h=(r.new_fills/mf)*(H-T-Bt)*0.6;g+=`<rect x="${X(i)-bw/2}" y="${H-Bt-h}" width="${bw}" height="${h}" fill="${css('--car')}" opacity=".55"/>`}});
+  g+=`<path d="${c.map((r,i)=>`${i?'L':'M'}${X(i).toFixed(1)},${Y(r.working).toFixed(1)}`).join('')}" fill="none" stroke="${css('--pru')}" stroke-width="2"/>`;
+  g+=`<text x="${L}" y="${H-3}" font-size="11" fill="${css('--mute')}">${esc(when(c[0].ts))}</text><text x="${W-Rr}" y="${H-3}" text-anchor="end" font-size="11" fill="${css('--mute')}">${esc(when(c[c.length-1].ts))}</text>`;
+  s.innerHTML=g;
+}
+const roEq=new ResizeObserver(()=>D&&drawEq());roEq.observe($('eq'));
+const roAct=new ResizeObserver(()=>D&&drawAct());roAct.observe($('act'));
+new MutationObserver(()=>D&&(drawEq(),drawAct())).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+async function load(){
+  try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);D=await r.json();render()}
+  catch(e){if(!D){$('title').textContent='No results yet';$('lede').textContent='The paper trader has not written its first results file. Check back after its next run.'}}
+}
+load();setInterval(load,5*60*1000);
+}
+</script>
+</body>
+</html>
