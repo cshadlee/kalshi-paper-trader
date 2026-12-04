@@ -191,13 +191,16 @@ def load_json(name, default):
     return default
 
 
-def save_json(name, obj, folder=None):
+def save_json(name, obj, folder=None, compact=False):
     folder = folder or DATA
     os.makedirs(folder, exist_ok=True)
     p = os.path.join(folder, name)
     tmp = p + ".tmp"
     with open(tmp, "w") as fh:
-        json.dump(obj, fh, indent=1, sort_keys=True)
+        if compact:
+            json.dump(obj, fh, separators=(",", ":"), sort_keys=True)
+        else:
+            json.dump(obj, fh, indent=1, sort_keys=True)
     os.replace(tmp, p)
 
 
@@ -497,9 +500,9 @@ def build_dashboard(state, markets, fills, series):
     p = os.path.join(DATA, "cycles.jsonl")
     if os.path.exists(p):
         with open(p) as fh:
-            cycles = [json.loads(l) for l in fh if l.strip()][-200:]
+            cycles = [json.loads(l) for l in fh if l.strip()][-120:]
 
-    recent = sorted(fills, key=lambda r: -r["ts"])[:60]
+    recent = sorted(fills, key=lambda r: -r["ts"])[:25]
     payload = {
         "generated_at": round(now), "started_at": round(state.get("started_at", now)),
         "last_run": round(state.get("last_run", now)), "config": CONFIG, "backtest": BACKTEST,
@@ -515,7 +518,7 @@ def build_dashboard(state, markets, fills, series):
                     "working_orders": len(state.get("working", {})),
                     "working_events": len({o["event"] for o in state.get("working", {}).values()}),
                     "fills": len(fills), "verdict": verdict},
-        "equity": equity, "events": events[:400], "by_kind": group("kind"), "by_series": group("name"),
+        "equity": equity, "events": events[:150], "events_total": len(events), "by_kind": group("kind"), "by_series": group("name"),
         "recent_fills": [{"ts": round(r["ts"]), "ticker": r["ticker"], "side": r["side"], "price": r["price"],
                           "qty": r["qty"], "fee": r["fee"],
                           "sub": markets.get(r["ticker"], {}).get("sub_" + r["side"], ""),
@@ -524,7 +527,7 @@ def build_dashboard(state, markets, fills, series):
                     "new_fills": c["new_fills"], "events_quoted": c.get("events_quoted"),
                     "errors": len(c.get("errors", []))} for c in cycles],
     }
-    save_json("data.json", payload, folder=DOCS)
+    save_json("data.json", payload, folder=DOCS, compact=True)
 
 
 if __name__ == "__main__":

@@ -101,7 +101,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
   </div>
   <div>
     <h2>Activity</h2>
-    <p class="note">Resting bids each run (line) and new fills (bars), last 200 runs.</p>
+    <p class="note">Resting bids each run (line) and new fills (bars), last 120 runs.</p>
     <div class="act"><svg id="act" role="img" aria-label="Resting bids and fills per run"></svg></div>
     <div class="scroll"><table class="stack" id="series"></table></div>
   </div>
@@ -181,7 +181,7 @@ function renderEvents(){
   $('events').innerHTML=rows.length?'<thead><tr><th>Event</th><th>Type</th><th>Closes</th><th>Status</th><th class="n">Filled</th><th class="n">Profit</th><th class="n">Return</th></tr></thead><tbody>'+
     rows.slice(0,150).map(e=>`<tr><td>${esc(e.name)}<span class="sub">${esc(e.event)} · ${e.markets} strike${e.markets===1?'':'s'}</span></td><td>${esc(e.kind)}</td><td>${esc(when(e.close_ts))}</td><td>${e.status==='open'?'Waiting':'Settled'}</td><td class="n">${money(e.cost,false)}</td><td class="n ${cls(e.pnl)}">${e.pnl==null?'–':money(e.pnl)}</td><td class="n ${cls(e.ret)}">${e.ret==null?'–':pct(e.ret)}</td></tr>`).join('')+'</tbody>'
     :`<tbody><tr><td class="note">${filter==='settled'?'No events have settled yet.':'No events with fills yet.'}</td></tr></tbody>`;
-  $('eventsMore').textContent=rows.length>150?`Showing 150 of ${rows.length}.`:'';
+  const total=D.events_total||D.events.length;$('eventsMore').textContent=total>D.events.length?`Showing the latest ${D.events.length} of ${total} events.`:'';
 }
 for(const btn of document.querySelectorAll('.tabs button'))btn.addEventListener('click',()=>{filter=btn.dataset.f;for(const x of document.querySelectorAll('.tabs button'))x.setAttribute('aria-pressed',String(x===btn));renderEvents()});
 
