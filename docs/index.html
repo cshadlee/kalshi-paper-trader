@@ -110,7 +110,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 <section class="band" style="padding-top:0"><div class="wrap">
   <details><summary>How the paper trader works</summary>
     <ul>
-      <li><b>Rule.</b> Every 15 minutes it looks at Kalshi commodity markets that close within 24 hours. On each one whose favorite side can be bid between 65¢ and 96¢, it places a virtual limit bid 1¢ above the best bid, never crossing the ask. It re-prices each run and cancels when a market leaves that range.</li>
+      <li><b>Rule.</b> Every 15 minutes it looks at Kalshi commodity markets that close within 24 hours. On each one whose favorite side can be bid between 65¢ and 96¢, it places a virtual limit bid 1¢ above the best bid, never crossing the ask. It re-prices each run and cancels when a market leaves that range. Each bid expires 45 minutes after the run that last refreshed it, so a late run doesn't count fills on stale bids.</li>
       <li><b>Size.</b> At most <span id="capTxt">$200</span> at risk per event, split evenly across the event's qualifying strikes, from a <span id="bankTxt">$10,000</span> paper bankroll.</li>
       <li><b>Fills.</b> A virtual bid fills when a real trade shows someone selling that side at our price or lower. If we joined an existing bid instead of improving it, the size already queued ahead of us has to trade first. Fills are at our limit price.</li>
       <li><b>Fees.</b> The Kalshi maker fee (1.75% × contracts × price × (1 − price), rounded up to the cent on each fill) is charged on every fill. That's conservative, because not every series charges maker fees.</li>

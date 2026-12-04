@@ -22,6 +22,7 @@ A GitHub Actions workflow (`.github/workflows/paper-trade.yml`) runs `paper_trad
 1. **Checks fills.** For each virtual bid that was resting, it reads the real trades since the last run. It counts a fill when someone sold that side at our price or lower. If we joined an existing bid instead of improving it, the size already queued ahead of us has to trade first.
 2. **Settles.** Markets we hold are marked won or lost once Kalshi posts the result.
 3. **Re-quotes.** It places, re-prices or cancels virtual bids: 1¢ above the best bid, never crossing the ask, and only while the bid stays between 65¢ and 96¢.
+   Each bid expires 45 minutes after the last run that refreshed it, as a live bot's orders would. If GitHub starts a run late, fills on stale bids aren't counted.
 4. **Sizes.** At most $200 at risk per event (2% of a $10,000 paper bankroll), split evenly across the event's qualifying strikes.
 5. **Saves.** It commits the results to `data/` and the dashboard data to `docs/data.json`.
 

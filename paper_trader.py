@@ -45,6 +45,7 @@ CONFIG = {
     "band_hi": 0.97,          # quote must satisfy band_lo <= q < band_hi
     "window_h": 24.0,
     "maker_fee_rate": 0.0175,
+    "order_ttl_min": 45,      # a bid expires this long after the last run that refreshed it
 }
 # Backtest reference (Kalshi trade prints, Mar-Dec 2026, equal stake per event, maker fee charged).
 BACKTEST = {"events": 195, "ret": 0.053, "lo": 0.019, "hi": 0.083, "win": 0.80,
@@ -190,7 +191,8 @@ def load_json(name, default):
     return default
 
 
-def save_json(name, obj, folder=DATA):
+def save_json(name, obj, folder=None):
+    folder = folder or DATA
     os.makedirs(folder, exist_ok=True)
     p = os.path.join(folder, name)
     tmp = p + ".tmp"
@@ -266,12 +268,15 @@ def run_cycle():
     # 1. fills on orders that were resting since the last run
     new_fills = []
     for ticker, o in list(working.items()):
+        if not o.get("expires_ts"):   # bids saved before expiry existed
+            o["expires_ts"] = o["last_checked"] + CONFIG["order_ttl_min"] * 60
+        stop = min(o["close_ts"], o["expires_ts"])
         snap = (universe or {}).get(ticker)
         vol_now = f(snap.get("volume_fp")) if snap else None
         if vol_now is not None and o.get("volume_seen") is not None and abs(vol_now - o["volume_seen"]) < 1e-9:
-            o["last_checked"] = max(o["last_checked"], min(t_snap, o["close_ts"]))   # no trades since
+            o["last_checked"] = max(o["last_checked"], min(t_snap, stop))   # no trades since
         else:
-            end = min(time.time(), o["close_ts"])
+            end = min(time.time(), stop)
             start = o["last_checked"]
             if end > start:
                 try:
@@ -293,7 +298,7 @@ def run_cycle():
                 o["last_checked"] = end
             if vol_now is not None:
                 o["volume_seen"] = vol_now
-        if o["close_ts"] <= time.time() or o["remaining"] <= 1e-9:
+        if stop <= time.time() or o["remaining"] <= 1e-9:   # closed, expired or fully filled
             del working[ticker]
     fills_all += new_fills
     C["fills"] += len(new_fills)
@@ -356,12 +361,13 @@ def run_cycle():
                     continue
                 if cur and cur["side"] == q["side"] and abs(cur["price"] - q["price"]) < 1e-9:
                     cur["remaining"] = size      # resize in place and keep queue position
+                    cur["expires_ts"] = now + CONFIG["order_ttl_min"] * 60
                     continue
                 if cur:
                     C["requotes"] += 1
                 working[t] = {"side": q["side"], "price": q["price"], "remaining": size, "size": size,
                               "queue_ahead": q["queue_ahead"], "placed_at": now, "last_checked": now,
-                              "volume_seen": q["volume"], "event": ev, "series": q["series"], "close_ts": q["close_ts"]}
+                              "volume_seen": q["volume"], "expires_ts": now + CONFIG["order_ttl_min"] * 60, "event": ev, "series": q["series"], "close_ts": q["close_ts"]}
                 C["orders_placed"] += 1
                 meta = markets.setdefault(t, {})
                 meta.update({"event": ev, "series": q["series"], "title": q["title"], "close_ts": q["close_ts"]})
