@@ -46,6 +46,14 @@
    "pnl": 48.6,
    "ret": 0.1217,
    "win": 1.0
+  },
+  {
+   "cost": 8.03,
+   "events": 1,
+   "group": "Hourly",
+   "pnl": 2.93,
+   "ret": 0.3649,
+   "win": 1.0
   }
  ],
  "by_series": [
@@ -64,6 +72,14 @@
    "pnl": 21.83,
    "ret": 0.1093,
    "win": 1.0
+  },
+  {
+   "cost": 8.03,
+   "events": 1,
+   "group": "WTI Hourly",
+   "pnl": 2.93,
+   "ret": 0.3649,
+   "win": 1.0
   }
  ],
  "config": {
@@ -72,16 +88,17 @@
   "bankroll": 10000.0,
   "event_cap": 200.0,
   "maker_fee_rate": 0.0175,
+  "order_ttl_min": 45,
   "window_h": 24.0
  },
  "counters": {
   "cancels": 2,
-  "cycles": 4,
+  "cycles": 5,
   "errors": 0,
-  "fills": 19,
-  "orders_placed": 168,
+  "fills": 46,
+  "orders_placed": 616,
   "requotes": 42,
-  "trade_lookups": 17
+  "trade_lookups": 78
  },
  "cycles": [
   {
@@ -115,9 +132,17 @@
    "qualifying": 122,
    "ts": 1796337344,
    "working": 119
+  },
+  {
+   "errors": 0,
+   "events_quoted": 31,
+   "new_fills": 27,
+   "qualifying": 450,
+   "ts": 1796344126,
+   "working": 448
   }
  ],
- "days": 0.01,
+ "days": 0.08,
  "equity": [
   [
    1796337024,
@@ -128,6 +153,11 @@
    1796337024,
    48.6,
    21.18
+  ],
+  [
+   1796338914,
+   51.53,
+   21.6
   ]
  ],
  "events": [
@@ -148,12 +178,28 @@
    "status": "open"
   },
   {
+   "close_ts": 1796421600.0,
+   "contracts": 92.0,
+   "cost": 83.43,
+   "event": "KXGOLDW-26DEC0417",
+   "fees": 0.18,
+   "fills": 8,
+   "kind": "Weekly",
+   "markets": 6,
+   "name": "Gold Weekly price ",
+   "pnl": null,
+   "ret": null,
+   "series": "KXGOLDW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
    "close_ts": 1796421540.0,
-   "contracts": 113.74,
-   "cost": 101.05,
+   "contracts": 117.74,
+   "cost": 104.21,
    "event": "KXERCOTWESTW-27NOV26",
-   "fees": 0.22,
-   "fills": 5,
+   "fees": 0.24,
+   "fills": 7,
    "kind": "Weekly",
    "markets": 2,
    "name": "ERCOT West Hub weekly power price",
@@ -164,20 +210,100 @@
    "status": "open"
   },
   {
-   "close_ts": 1796412600.0,
-   "contracts": 17.0,
-   "cost": 15.3,
-   "event": "KXWTI-26DEC0414",
-   "fees": 0.03,
+   "close_ts": 1796421540.0,
+   "contracts": 4.98,
+   "cost": 4.13,
+   "event": "KXERCOTHOUW-27NOV26",
+   "fees": 0.02,
    "fills": 1,
-   "kind": "Daily",
+   "kind": "Weekly",
    "markets": 1,
+   "name": "ERCOT Houston Hub weekly power price",
+   "pnl": null,
+   "ret": null,
+   "series": "KXERCOTHOUW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796421540.0,
+   "contracts": 35.46,
+   "cost": 33.1,
+   "event": "KXERCOTNORTHW-27NOV26",
+   "fees": 0.05,
+   "fills": 3,
+   "kind": "Weekly",
+   "markets": 2,
+   "name": "ERCOT North Hub weekly power price",
+   "pnl": null,
+   "ret": null,
+   "series": "KXERCOTNORTHW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796421540.0,
+   "contracts": 24.27,
+   "cost": 21.21,
+   "event": "KXPJMDOMW-27NOV26",
+   "fees": 0.08,
+   "fills": 4,
+   "kind": "Weekly",
+   "markets": 2,
+   "name": "PJM Dominion Hub weekly power price",
+   "pnl": null,
+   "ret": null,
+   "series": "KXPJMDOMW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796412600.0,
+   "contracts": 63.71,
+   "cost": 55.01,
+   "event": "KXWTI-26DEC0414",
+   "fees": 0.15,
+   "fills": 6,
+   "kind": "Daily",
+   "markets": 5,
    "name": "WTI oil on day",
    "pnl": null,
    "ret": null,
    "series": "KXWTI",
    "settled_at": null,
    "status": "open"
+  },
+  {
+   "close_ts": 1796412600.0,
+   "contracts": 35.0,
+   "cost": 28.0,
+   "event": "KXWTIW-26DEC0414",
+   "fees": 0.12,
+   "fills": 3,
+   "kind": "Weekly",
+   "markets": 1,
+   "name": "WTI oil weekly range",
+   "pnl": null,
+   "ret": null,
+   "series": "KXWTIW",
+   "settled_at": null,
+   "status": "open"
+  },
+  {
+   "close_ts": 1796338800.0,
+   "contracts": 11.0,
+   "cost": 8.03,
+   "event": "KXWTIH-26DEC0318",
+   "fees": 0.04,
+   "fills": 1,
+   "kind": "Hourly",
+   "markets": 1,
+   "name": "WTI Hourly",
+   "pnl": 2.93,
+   "ret": 0.3649,
+   "series": "KXWTIH",
+   "settled_at": 1796338914.063588,
+   "status": "settled"
   },
   {
    "close_ts": 1796337000.0,
@@ -212,9 +338,279 @@
    "status": "settled"
   }
  ],
- "generated_at": 1796337352,
- "last_run": 1796337352,
+ "generated_at": 1796344144,
+ "last_run": 1796344144,
  "recent_fills": [
+  {
+   "fee": 0.02,
+   "name": "ERCOT Houston Hub weekly power price",
+   "price": 0.83,
+   "qty": 4.98,
+   "side": "no",
+   "sub": "Above $30/MWh",
+   "ticker": "KXERCOTHOUW-27NOV26-T30",
+   "ts": 1796339599
+  },
+  {
+   "fee": 0.03,
+   "name": "Gold Weekly price ",
+   "price": 0.91,
+   "qty": 15,
+   "side": "no",
+   "sub": "Above $3824.99",
+   "ticker": "KXGOLDW-26DEC0417-T3824.99",
+   "ts": 1796339347
+  },
+  {
+   "fee": 0.01,
+   "name": "Gold Weekly price ",
+   "price": 0.93,
+   "qty": 3.26,
+   "side": "no",
+   "sub": "Above $3844.99",
+   "ticker": "KXGOLDW-26DEC0417-T3844.99",
+   "ts": 1796339329
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI oil on day",
+   "price": 0.65,
+   "qty": 3.92,
+   "side": "no",
+   "sub": "Above $84.99",
+   "ticker": "KXWTI-26DEC0414-T84.99",
+   "ts": 1796339204
+  },
+  {
+   "fee": 0.03,
+   "name": "WTI oil weekly range",
+   "price": 0.8,
+   "qty": 7.75,
+   "side": "no",
+   "sub": "$85.00 to $85.99",
+   "ticker": "KXWTIW-26DEC0414-B85.50",
+   "ts": 1796339182
+  },
+  {
+   "fee": 0.03,
+   "name": "WTI oil weekly range",
+   "price": 0.8,
+   "qty": 9.21,
+   "side": "no",
+   "sub": "$85.00 to $85.99",
+   "ticker": "KXWTIW-26DEC0414-B85.50",
+   "ts": 1796339182
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI oil on day",
+   "price": 0.82,
+   "qty": 4.71,
+   "side": "yes",
+   "sub": "Above $82.99",
+   "ticker": "KXWTI-26DEC0414-T82.99",
+   "ts": 1796339139
+  },
+  {
+   "fee": 0.04,
+   "name": "WTI oil on day",
+   "price": 0.65,
+   "qty": 8.08,
+   "side": "no",
+   "sub": "Above $84.99",
+   "ticker": "KXWTI-26DEC0414-T84.99",
+   "ts": 1796339067
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI oil on day",
+   "price": 0.94,
+   "qty": 15,
+   "side": "no",
+   "sub": "Above $86.99",
+   "ticker": "KXWTI-26DEC0414-T86.99",
+   "ts": 1796338972
+  },
+  {
+   "fee": 0.03,
+   "name": "ERCOT North Hub weekly power price",
+   "price": 0.93,
+   "qty": 23.48,
+   "side": "no",
+   "sub": "Above $20/MWh",
+   "ticker": "KXERCOTNORTHW-27NOV26-T20",
+   "ts": 1796338782
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT North Hub weekly power price",
+   "price": 0.94,
+   "qty": 9.98,
+   "side": "no",
+   "sub": "Above $30/MWh",
+   "ticker": "KXERCOTNORTHW-27NOV26-T30",
+   "ts": 1796338773
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT North Hub weekly power price",
+   "price": 0.94,
+   "qty": 2.0,
+   "side": "no",
+   "sub": "Above $30/MWh",
+   "ticker": "KXERCOTNORTHW-27NOV26-T30",
+   "ts": 1796338773
+  },
+  {
+   "fee": 0.06,
+   "name": "WTI oil weekly range",
+   "price": 0.8,
+   "qty": 18.04,
+   "side": "no",
+   "sub": "$85.00 to $85.99",
+   "ticker": "KXWTIW-26DEC0414-B85.50",
+   "ts": 1796338665
+  },
+  {
+   "fee": 0.02,
+   "name": "PJM Dominion Hub weekly power price",
+   "price": 0.9,
+   "qty": 8.55,
+   "side": "no",
+   "sub": "Above $70/MWh",
+   "ticker": "KXPJMDOMW-27NOV26-T70",
+   "ts": 1796338098
+  },
+  {
+   "fee": 0.04,
+   "name": "WTI Hourly",
+   "price": 0.73,
+   "qty": 11,
+   "side": "no",
+   "sub": "Above $84.49",
+   "ticker": "KXWTIH-26DEC0318-T84.49",
+   "ts": 1796338051
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.79,
+   "qty": 2.0,
+   "side": "no",
+   "sub": "Above $15/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T15",
+   "ts": 1796337974
+  },
+  {
+   "fee": 0.01,
+   "name": "Gold Weekly price ",
+   "price": 0.96,
+   "qty": 14,
+   "side": "no",
+   "sub": "Above $3884.99",
+   "ticker": "KXGOLDW-26DEC0417-T3884.99",
+   "ts": 1796337957
+  },
+  {
+   "fee": 0.02,
+   "name": "Gold Weekly price ",
+   "price": 0.93,
+   "qty": 11.74,
+   "side": "no",
+   "sub": "Above $3844.99",
+   "ticker": "KXGOLDW-26DEC0417-T3844.99",
+   "ts": 1796337950
+  },
+  {
+   "fee": 0.02,
+   "name": "PJM Dominion Hub weekly power price",
+   "price": 0.86,
+   "qty": 5.24,
+   "side": "yes",
+   "sub": "Above $55/MWh",
+   "ticker": "KXPJMDOMW-27NOV26-T55",
+   "ts": 1796337946
+  },
+  {
+   "fee": 0.04,
+   "name": "Gold Weekly price ",
+   "price": 0.78,
+   "qty": 10.76,
+   "side": "no",
+   "sub": "Above $3784.99",
+   "ticker": "KXGOLDW-26DEC0417-T3784.99",
+   "ts": 1796337849
+  },
+  {
+   "fee": 0.03,
+   "name": "Gold Weekly price ",
+   "price": 0.78,
+   "qty": 7.24,
+   "side": "no",
+   "sub": "Above $3784.99",
+   "ticker": "KXGOLDW-26DEC0417-T3784.99",
+   "ts": 1796337849
+  },
+  {
+   "fee": 0.02,
+   "name": "Gold Weekly price ",
+   "price": 0.95,
+   "qty": 15,
+   "side": "no",
+   "sub": "Above $3864.99",
+   "ticker": "KXGOLDW-26DEC0417-T3864.99",
+   "ts": 1796337775
+  },
+  {
+   "fee": 0.01,
+   "name": "ERCOT West Hub weekly power price",
+   "price": 0.79,
+   "qty": 2.0,
+   "side": "no",
+   "sub": "Above $15/MWh",
+   "ticker": "KXERCOTWESTW-27NOV26-T15",
+   "ts": 1796337553
+  },
+  {
+   "fee": 0.02,
+   "name": "PJM Dominion Hub weekly power price",
+   "price": 0.86,
+   "qty": 5.24,
+   "side": "yes",
+   "sub": "Above $55/MWh",
+   "ticker": "KXPJMDOMW-27NOV26-T55",
+   "ts": 1796337546
+  },
+  {
+   "fee": 0.02,
+   "name": "PJM Dominion Hub weekly power price",
+   "price": 0.86,
+   "qty": 5.24,
+   "side": "yes",
+   "sub": "Above $55/MWh",
+   "ticker": "KXPJMDOMW-27NOV26-T55",
+   "ts": 1796337517
+  },
+  {
+   "fee": 0.02,
+   "name": "Gold Weekly price ",
+   "price": 0.94,
+   "qty": 15,
+   "side": "yes",
+   "sub": "Above $3604.99",
+   "ticker": "KXGOLDW-26DEC0417-T3604.99",
+   "ts": 1796337512
+  },
+  {
+   "fee": 0.02,
+   "name": "WTI oil on day",
+   "price": 0.93,
+   "qty": 15,
+   "side": "yes",
+   "sub": "Above $81.99",
+   "ticker": "KXWTI-26DEC0414-T81.99",
+   "ts": 1796337377
+  },
   {
    "fee": 0.17,
    "name": "Silver Weekly Price",
@@ -410,18 +806,18 @@
  "summary": {
   "ci_hi": null,
   "ci_lo": null,
-  "cost": 399.56,
-  "events_settled": 2,
-  "events_won": 2,
-  "fees": 0.84,
-  "fills": 19,
-  "mean_ret": 0.1217,
-  "open_cost": 155.87,
-  "open_events": 3,
-  "pnl": 48.6,
-  "roi": 0.1216,
+  "cost": 407.59,
+  "events_settled": 3,
+  "events_won": 3,
+  "fees": 0.88,
+  "fills": 46,
+  "mean_ret": 0.2027,
+  "open_cost": 368.61,
+  "open_events": 8,
+  "pnl": 51.53,
+  "roi": 0.1264,
   "verdict": "collecting",
-  "working_events": 17,
-  "working_orders": 119
+  "working_events": 31,
+  "working_orders": 448
  }
 }

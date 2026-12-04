@@ -11,6 +11,20 @@
   "sub_yes": "Target Price: $92.94",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-26DEC031930-30": {
+  "close_ts": 1796344200.0,
+  "event": "KXBRENT15M-26DEC031930",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $92.89",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENTW-26DEC0417-T87.99": {
+  "close_ts": 1796421600.0,
+  "event": "KXBRENTW-26DEC0417",
+  "series": "KXBRENTW",
+  "sub_yes": "Above $87.99",
+  "title": "Will the brent crude oil close price be above 87.99 USD/Bbl on December 04, 2026 at 5:00 PM EST?"
+ },
  "KXBRENTW-26DEC0417-T89.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -39,12 +53,47 @@
   "sub_no": "Above $95.99",
   "title": "Will the brent crude oil close price be above 95.99 USD/Bbl on December 04, 2026 at 5:00 PM EST?"
  },
- "KXCOPPERW-26DEC0417-T5.44": {
-  "close_ts": 1796421600.0,
-  "event": "KXCOPPERW-26DEC0417",
-  "series": "KXCOPPERW",
-  "sub_yes": "Above $5.44",
-  "title": "Will the copper close price be above 5.44 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
+ "KXCOPPER15M-26DEC031930-30": {
+  "close_ts": 1796344200.0,
+  "event": "KXCOPPER15M-26DEC031930",
+  "series": "KXCOPPER15M",
+  "sub_no": "Target price: TBD",
+  "title": "Copper price up in next 15 mins?"
+ },
+ "KXCOPPEREVENT-04DEC260930-T550000": {
+  "close_ts": 1796394600.0,
+  "event": "KXCOPPEREVENT-04DEC260930",
+  "series": "KXCOPPEREVENT",
+  "sub_yes": "Above $5.50",
+  "title": "Will copper be above $5.50 on Dec 4 at 9:30am ET?"
+ },
+ "KXCOPPEREVENT-04DEC260930-T560000": {
+  "close_ts": 1796394600.0,
+  "event": "KXCOPPEREVENT-04DEC260930",
+  "series": "KXCOPPEREVENT",
+  "sub_yes": "Above $5.60",
+  "title": "Will copper be above $5.60 on Dec 4 at 9:30am ET?"
+ },
+ "KXCOPPEREVENT-04DEC260930-T580000": {
+  "close_ts": 1796394600.0,
+  "event": "KXCOPPEREVENT-04DEC260930",
+  "series": "KXCOPPEREVENT",
+  "sub_no": "Above $5.80",
+  "title": "Will copper be above $5.80 on Dec 4 at 9:30am ET?"
+ },
+ "KXCOPPEREVENT-04DEC261100-T550000": {
+  "close_ts": 1796400000.0,
+  "event": "KXCOPPEREVENT-04DEC261100",
+  "series": "KXCOPPEREVENT",
+  "sub_yes": "Above $5.50",
+  "title": "Will copper be above $5.50 on Dec 4 at 11:00am ET?"
+ },
+ "KXCOPPEREVENT-04DEC261100-T560000": {
+  "close_ts": 1796400000.0,
+  "event": "KXCOPPEREVENT-04DEC261100",
+  "series": "KXCOPPEREVENT",
+  "sub_yes": "Above $5.60",
+  "title": "Will copper be above $5.60 on Dec 4 at 11:00am ET?"
  },
  "KXCOPPERW-26DEC0417-T5.47": {
   "close_ts": 1796421600.0,
@@ -155,7 +204,9 @@
   "close_ts": 1796421540.0,
   "event": "KXERCOTHOUW-27NOV26",
   "series": "KXERCOTHOUW",
+  "status": "active",
   "sub_no": "Above $30/MWh",
+  "sub_yes": "Above $30/MWh",
   "title": "ERCOT Houston Hub average power price above $30/MWh, Week 49?"
  },
  "KXERCOTNORTHW-27NOV26-T0": {
@@ -176,14 +227,18 @@
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
   "series": "KXERCOTNORTHW",
+  "status": "active",
   "sub_no": "Above $20/MWh",
+  "sub_yes": "Above $20/MWh",
   "title": "ERCOT North Hub average power price above $20/MWh, Week 49?"
  },
  "KXERCOTNORTHW-27NOV26-T30": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
   "series": "KXERCOTNORTHW",
+  "status": "active",
   "sub_no": "Above $30/MWh",
+  "sub_yes": "Above $30/MWh",
   "title": "ERCOT North Hub average power price above $30/MWh, Week 49?"
  },
  "KXERCOTWESTW-27NOV26-T0": {
@@ -211,19 +266,495 @@
   "sub_yes": "Above $25/MWh",
   "title": "ERCOT West Hub average power price above $25/MWh, Week 49?"
  },
- "KXGOLDEVENT-04DEC260930-T360000": {
-  "close_ts": 1796394600.0,
-  "event": "KXGOLDEVENT-04DEC260930",
-  "series": "KXGOLDEVENT",
-  "sub_yes": "Above $3600",
-  "title": "Will gold be above $3600 on Dec 4 at 9:30am ET?"
- },
  "KXGOLDEVENT-04DEC260930-T365000": {
   "close_ts": 1796394600.0,
   "event": "KXGOLDEVENT-04DEC260930",
   "series": "KXGOLDEVENT",
   "sub_yes": "Above $3650",
   "title": "Will gold be above $3650 on Dec 4 at 9:30am ET?"
+ },
+ "KXGOLDEVENT-04DEC260930-T370000": {
+  "close_ts": 1796394600.0,
+  "event": "KXGOLDEVENT-04DEC260930",
+  "series": "KXGOLDEVENT",
+  "sub_yes": "Above $3700",
+  "title": "Will gold be above $3700 on Dec 4 at 9:30am ET?"
+ },
+ "KXGOLDEVENT-04DEC260930-T375000": {
+  "close_ts": 1796394600.0,
+  "event": "KXGOLDEVENT-04DEC260930",
+  "series": "KXGOLDEVENT",
+  "sub_no": "Above $3750",
+  "title": "Will gold be above $3750 on Dec 4 at 9:30am ET?"
+ },
+ "KXGOLDEVENT-04DEC260930-T380000": {
+  "close_ts": 1796394600.0,
+  "event": "KXGOLDEVENT-04DEC260930",
+  "series": "KXGOLDEVENT",
+  "sub_no": "Above $3800",
+  "title": "Will gold be above $3800 on Dec 4 at 9:30am ET?"
+ },
+ "KXGOLDEVENT-04DEC261100-T365000": {
+  "close_ts": 1796400000.0,
+  "event": "KXGOLDEVENT-04DEC261100",
+  "series": "KXGOLDEVENT",
+  "sub_yes": "Above $3650",
+  "title": "Will gold be above $3650 on Dec 4 at 11:00am ET?"
+ },
+ "KXGOLDEVENT-04DEC261100-T370000": {
+  "close_ts": 1796400000.0,
+  "event": "KXGOLDEVENT-04DEC261100",
+  "series": "KXGOLDEVENT",
+  "sub_yes": "Above $3700",
+  "title": "Will gold be above $3700 on Dec 4 at 11:00am ET?"
+ },
+ "KXGOLDEVENT-04DEC261100-T380000": {
+  "close_ts": 1796400000.0,
+  "event": "KXGOLDEVENT-04DEC261100",
+  "series": "KXGOLDEVENT",
+  "sub_no": "Above $3800",
+  "title": "Will gold be above $3800 on Dec 4 at 11:00am ET?"
+ },
+ "KXGOLDH-26DEC0320-T3687.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3687.99",
+  "title": "Will the gold close price be above 3687.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3689.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3689.99",
+  "title": "Will the gold close price be above 3689.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3691.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3691.99",
+  "title": "Will the gold close price be above 3691.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3693.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3693.99",
+  "title": "Will the gold close price be above 3693.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3695.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3695.99",
+  "title": "Will the gold close price be above 3695.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3697.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3697.99",
+  "title": "Will the gold close price be above 3697.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3699.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3699.99",
+  "title": "Will the gold close price be above 3699.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3701.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3701.99",
+  "title": "Will the gold close price be above 3701.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3703.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3703.99",
+  "title": "Will the gold close price be above 3703.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3705.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3705.99",
+  "title": "Will the gold close price be above 3705.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3707.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3707.99",
+  "title": "Will the gold close price be above 3707.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3709.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3709.99",
+  "title": "Will the gold close price be above 3709.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3711.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3711.99",
+  "title": "Will the gold close price be above 3711.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3713.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3713.99",
+  "title": "Will the gold close price be above 3713.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3715.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3715.99",
+  "title": "Will the gold close price be above 3715.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3717.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3717.99",
+  "title": "Will the gold close price be above 3717.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3719.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3719.99",
+  "title": "Will the gold close price be above 3719.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3721.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3721.99",
+  "title": "Will the gold close price be above 3721.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3723.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3723.99",
+  "title": "Will the gold close price be above 3723.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3725.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3725.99",
+  "title": "Will the gold close price be above 3725.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3727.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3727.99",
+  "title": "Will the gold close price be above 3727.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3735.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3735.99",
+  "title": "Will the gold close price be above 3735.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3737.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3737.99",
+  "title": "Will the gold close price be above 3737.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3739.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3739.99",
+  "title": "Will the gold close price be above 3739.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3741.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3741.99",
+  "title": "Will the gold close price be above 3741.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3743.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3743.99",
+  "title": "Will the gold close price be above 3743.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3745.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3745.99",
+  "title": "Will the gold close price be above 3745.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3747.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3747.99",
+  "title": "Will the gold close price be above 3747.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0320-T3749.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXGOLDH-26DEC0320",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3749.99",
+  "title": "Will the gold close price be above 3749.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3641.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3641.99",
+  "title": "Will the gold close price be above 3641.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3643.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3643.99",
+  "title": "Will the gold close price be above 3643.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3645.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3645.99",
+  "title": "Will the gold close price be above 3645.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3647.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3647.99",
+  "title": "Will the gold close price be above 3647.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3649.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3649.99",
+  "title": "Will the gold close price be above 3649.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3651.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3651.99",
+  "title": "Will the gold close price be above 3651.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3653.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3653.99",
+  "title": "Will the gold close price be above 3653.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3655.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3655.99",
+  "title": "Will the gold close price be above 3655.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3657.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3657.99",
+  "title": "Will the gold close price be above 3657.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3659.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3659.99",
+  "title": "Will the gold close price be above 3659.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3661.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3661.99",
+  "title": "Will the gold close price be above 3661.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3663.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3663.99",
+  "title": "Will the gold close price be above 3663.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3665.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3665.99",
+  "title": "Will the gold close price be above 3665.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3667.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3667.99",
+  "title": "Will the gold close price be above 3667.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3669.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3669.99",
+  "title": "Will the gold close price be above 3669.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3671.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3671.99",
+  "title": "Will the gold close price be above 3671.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3673.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3673.99",
+  "title": "Will the gold close price be above 3673.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3675.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3675.99",
+  "title": "Will the gold close price be above 3675.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3677.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3677.99",
+  "title": "Will the gold close price be above 3677.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3679.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3679.99",
+  "title": "Will the gold close price be above 3679.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3681.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3681.99",
+  "title": "Will the gold close price be above 3681.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3683.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3683.99",
+  "title": "Will the gold close price be above 3683.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3685.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3685.99",
+  "title": "Will the gold close price be above 3685.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3687.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3687.99",
+  "title": "Will the gold close price be above 3687.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3689.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3689.99",
+  "title": "Will the gold close price be above 3689.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3691.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3691.99",
+  "title": "Will the gold close price be above 3691.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3693.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3693.99",
+  "title": "Will the gold close price be above 3693.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3709.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3709.99",
+  "title": "Will the gold close price be above 3709.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3711.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3711.99",
+  "title": "Will the gold close price be above 3711.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3713.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3713.99",
+  "title": "Will the gold close price be above 3713.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3715.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3715.99",
+  "title": "Will the gold close price be above 3715.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3725.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_yes": "Above $3725.99",
+  "title": "Will the gold close price be above 3725.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3737.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3737.99",
+  "title": "Will the gold close price be above 3737.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXGOLDH-26DEC0321-T3775.99": {
+  "close_ts": 1796349600.0,
+  "event": "KXGOLDH-26DEC0321",
+  "series": "KXGOLDH",
+  "sub_no": "Above $3775.99",
+  "title": "Will the gold close price be above 3775.99 USD/ounce on December 03, 2026 at 9:00 PM ET?"
  },
  "KXGOLDW-26DEC0417-T3584.99": {
   "close_ts": 1796421600.0,
@@ -236,6 +767,8 @@
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
+  "sub_no": "Above $3604.99",
   "sub_yes": "Above $3604.99",
   "title": "Will the gold close price be above 3604.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
@@ -285,7 +818,9 @@
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
   "sub_no": "Above $3784.99",
+  "sub_yes": "Above $3784.99",
   "title": "Will the gold close price be above 3784.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXGOLDW-26DEC0417-T3804.99": {
@@ -299,28 +834,36 @@
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
   "sub_no": "Above $3824.99",
+  "sub_yes": "Above $3824.99",
   "title": "Will the gold close price be above 3824.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXGOLDW-26DEC0417-T3844.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
   "sub_no": "Above $3844.99",
+  "sub_yes": "Above $3844.99",
   "title": "Will the gold close price be above 3844.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXGOLDW-26DEC0417-T3864.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
   "sub_no": "Above $3864.99",
+  "sub_yes": "Above $3864.99",
   "title": "Will the gold close price be above 3864.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXGOLDW-26DEC0417-T3884.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
   "series": "KXGOLDW",
+  "status": "active",
   "sub_no": "Above $3884.99",
+  "sub_yes": "Above $3884.99",
   "title": "Will the gold close price be above 3884.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXMISOINDW-27NOV26-T20": {
@@ -336,13 +879,6 @@
   "series": "KXMISOINDW",
   "sub_yes": "Above $30/MWh",
   "title": "MISO Indiana Hub average power price above $30/MWh, Week 49?"
- },
- "KXNATGASW-26DEC0417-T3.399": {
-  "close_ts": 1796421600.0,
-  "event": "KXNATGASW-26DEC0417",
-  "series": "KXNATGASW",
-  "sub_yes": "Above $3.399",
-  "title": "Will the natural gas close price be above 3.399 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
@@ -372,6 +908,734 @@
   "sub_no": "Above $3.899",
   "title": "Will the natural gas close price be above 3.899 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
  },
+ "KXPALLADIUMH-26DEC0320-T899.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $899.99",
+  "title": "Will the palladium close price be above 899.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T900.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $900.49",
+  "title": "Will the palladium close price be above 900.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T900.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $900.99",
+  "title": "Will the palladium close price be above 900.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T901.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $901.49",
+  "title": "Will the palladium close price be above 901.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T901.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $901.99",
+  "title": "Will the palladium close price be above 901.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T902.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $902.49",
+  "title": "Will the palladium close price be above 902.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T902.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $902.99",
+  "title": "Will the palladium close price be above 902.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T903.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $903.49",
+  "title": "Will the palladium close price be above 903.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T903.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $903.99",
+  "title": "Will the palladium close price be above 903.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T904.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $904.49",
+  "title": "Will the palladium close price be above 904.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T904.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $904.99",
+  "title": "Will the palladium close price be above 904.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T905.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $905.49",
+  "title": "Will the palladium close price be above 905.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T905.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $905.99",
+  "title": "Will the palladium close price be above 905.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T906.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $906.49",
+  "title": "Will the palladium close price be above 906.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T906.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $906.99",
+  "title": "Will the palladium close price be above 906.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T907.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $907.49",
+  "title": "Will the palladium close price be above 907.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T907.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $907.99",
+  "title": "Will the palladium close price be above 907.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T908.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $908.49",
+  "title": "Will the palladium close price be above 908.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T908.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $908.99",
+  "title": "Will the palladium close price be above 908.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T909.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $909.49",
+  "title": "Will the palladium close price be above 909.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T909.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $909.99",
+  "title": "Will the palladium close price be above 909.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T910.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $910.49",
+  "title": "Will the palladium close price be above 910.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T910.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $910.99",
+  "title": "Will the palladium close price be above 910.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T911.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $911.49",
+  "title": "Will the palladium close price be above 911.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T911.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $911.99",
+  "title": "Will the palladium close price be above 911.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T912.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $912.49",
+  "title": "Will the palladium close price be above 912.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T912.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $912.99",
+  "title": "Will the palladium close price be above 912.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T913.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $913.49",
+  "title": "Will the palladium close price be above 913.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T913.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $913.99",
+  "title": "Will the palladium close price be above 913.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T914.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $914.49",
+  "title": "Will the palladium close price be above 914.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T914.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $914.99",
+  "title": "Will the palladium close price be above 914.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T915.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $915.49",
+  "title": "Will the palladium close price be above 915.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T915.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $915.99",
+  "title": "Will the palladium close price be above 915.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T916.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $916.49",
+  "title": "Will the palladium close price be above 916.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T916.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $916.99",
+  "title": "Will the palladium close price be above 916.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T917.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $917.49",
+  "title": "Will the palladium close price be above 917.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T917.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $917.99",
+  "title": "Will the palladium close price be above 917.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T918.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $918.49",
+  "title": "Will the palladium close price be above 918.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T918.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $918.99",
+  "title": "Will the palladium close price be above 918.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T919.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $919.49",
+  "title": "Will the palladium close price be above 919.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T919.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $919.99",
+  "title": "Will the palladium close price be above 919.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T920.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $920.49",
+  "title": "Will the palladium close price be above 920.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T920.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $920.99",
+  "title": "Will the palladium close price be above 920.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T921.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $921.49",
+  "title": "Will the palladium close price be above 921.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T921.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $921.99",
+  "title": "Will the palladium close price be above 921.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T922.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $922.49",
+  "title": "Will the palladium close price be above 922.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T922.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $922.99",
+  "title": "Will the palladium close price be above 922.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T923.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $923.49",
+  "title": "Will the palladium close price be above 923.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T923.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $923.99",
+  "title": "Will the palladium close price be above 923.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T924.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $924.49",
+  "title": "Will the palladium close price be above 924.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T924.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $924.99",
+  "title": "Will the palladium close price be above 924.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T925.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $925.49",
+  "title": "Will the palladium close price be above 925.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T925.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $925.99",
+  "title": "Will the palladium close price be above 925.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T926.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $926.49",
+  "title": "Will the palladium close price be above 926.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T926.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $926.99",
+  "title": "Will the palladium close price be above 926.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T927.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $927.49",
+  "title": "Will the palladium close price be above 927.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T927.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $927.99",
+  "title": "Will the palladium close price be above 927.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T928.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $928.49",
+  "title": "Will the palladium close price be above 928.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T928.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $928.99",
+  "title": "Will the palladium close price be above 928.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T929.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $929.49",
+  "title": "Will the palladium close price be above 929.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T929.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $929.99",
+  "title": "Will the palladium close price be above 929.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T930.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $930.49",
+  "title": "Will the palladium close price be above 930.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T930.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $930.99",
+  "title": "Will the palladium close price be above 930.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T931.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $931.49",
+  "title": "Will the palladium close price be above 931.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T931.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $931.99",
+  "title": "Will the palladium close price be above 931.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T932.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $932.49",
+  "title": "Will the palladium close price be above 932.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T932.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $932.99",
+  "title": "Will the palladium close price be above 932.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T933.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $933.49",
+  "title": "Will the palladium close price be above 933.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T933.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $933.99",
+  "title": "Will the palladium close price be above 933.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T934.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $934.49",
+  "title": "Will the palladium close price be above 934.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T934.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $934.99",
+  "title": "Will the palladium close price be above 934.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T935.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $935.49",
+  "title": "Will the palladium close price be above 935.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T935.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $935.99",
+  "title": "Will the palladium close price be above 935.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T936.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $936.49",
+  "title": "Will the palladium close price be above 936.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T936.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $936.99",
+  "title": "Will the palladium close price be above 936.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T937.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $937.49",
+  "title": "Will the palladium close price be above 937.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T937.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $937.99",
+  "title": "Will the palladium close price be above 937.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T938.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $938.49",
+  "title": "Will the palladium close price be above 938.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T938.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $938.99",
+  "title": "Will the palladium close price be above 938.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T939.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $939.49",
+  "title": "Will the palladium close price be above 939.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T939.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $939.99",
+  "title": "Will the palladium close price be above 939.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T940.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $940.49",
+  "title": "Will the palladium close price be above 940.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T940.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $940.99",
+  "title": "Will the palladium close price be above 940.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T941.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $941.49",
+  "title": "Will the palladium close price be above 941.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T941.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $941.99",
+  "title": "Will the palladium close price be above 941.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T942.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $942.49",
+  "title": "Will the palladium close price be above 942.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T942.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $942.99",
+  "title": "Will the palladium close price be above 942.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T943.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $943.49",
+  "title": "Will the palladium close price be above 943.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T943.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $943.99",
+  "title": "Will the palladium close price be above 943.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T944.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $944.49",
+  "title": "Will the palladium close price be above 944.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T944.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $944.99",
+  "title": "Will the palladium close price be above 944.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T945.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $945.49",
+  "title": "Will the palladium close price be above 945.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T945.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_yes": "Above $945.99",
+  "title": "Will the palladium close price be above 945.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T949.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $949.99",
+  "title": "Will the palladium close price be above 949.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T950.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $950.49",
+  "title": "Will the palladium close price be above 950.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T950.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $950.99",
+  "title": "Will the palladium close price be above 950.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T951.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $951.49",
+  "title": "Will the palladium close price be above 951.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T951.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $951.99",
+  "title": "Will the palladium close price be above 951.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T952.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $952.49",
+  "title": "Will the palladium close price be above 952.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T952.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $952.99",
+  "title": "Will the palladium close price be above 952.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T953.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $953.49",
+  "title": "Will the palladium close price be above 953.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T953.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $953.99",
+  "title": "Will the palladium close price be above 953.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T954.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $954.49",
+  "title": "Will the palladium close price be above 954.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPALLADIUMH-26DEC0320-T954.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPALLADIUMH-26DEC0320",
+  "series": "KXPALLADIUMH",
+  "sub_no": "Above $954.99",
+  "title": "Will the palladium close price be above 954.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
  "KXPJMAEPDAYW-27NOV26-T25": {
   "close_ts": 1796421540.0,
   "event": "KXPJMAEPDAYW-27NOV26",
@@ -397,6 +1661,8 @@
   "close_ts": 1796421540.0,
   "event": "KXPJMDOMW-27NOV26",
   "series": "KXPJMDOMW",
+  "status": "active",
+  "sub_no": "Above $55/MWh",
   "sub_yes": "Above $55/MWh",
   "title": "PJM Dominion Hub average power price above $55/MWh, Week 49?"
  },
@@ -404,7 +1670,9 @@
   "close_ts": 1796421540.0,
   "event": "KXPJMDOMW-27NOV26",
   "series": "KXPJMDOMW",
+  "status": "active",
   "sub_no": "Above $70/MWh",
+  "sub_yes": "Above $70/MWh",
   "title": "PJM Dominion Hub average power price above $70/MWh, Week 49?"
  },
  "KXPJMWESTW-27NOV26-T100": {
@@ -442,6 +1710,1112 @@
   "sub_no": "Above $75/MWh",
   "title": "PJM Western Hub average power price above $75/MWh, Week 49?"
  },
+ "KXPLATINUMH-26DEC0320-T1304.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1304.99",
+  "title": "Will the platinum close price be above 1304.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1305.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1305.49",
+  "title": "Will the platinum close price be above 1305.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1305.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1305.99",
+  "title": "Will the platinum close price be above 1305.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1306.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1306.49",
+  "title": "Will the platinum close price be above 1306.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1306.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1306.99",
+  "title": "Will the platinum close price be above 1306.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1307.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1307.49",
+  "title": "Will the platinum close price be above 1307.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1307.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1307.99",
+  "title": "Will the platinum close price be above 1307.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1308.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1308.49",
+  "title": "Will the platinum close price be above 1308.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1308.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1308.99",
+  "title": "Will the platinum close price be above 1308.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1309.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1309.49",
+  "title": "Will the platinum close price be above 1309.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1309.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1309.99",
+  "title": "Will the platinum close price be above 1309.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1310.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1310.49",
+  "title": "Will the platinum close price be above 1310.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1310.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1310.99",
+  "title": "Will the platinum close price be above 1310.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1311.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1311.49",
+  "title": "Will the platinum close price be above 1311.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1311.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1311.99",
+  "title": "Will the platinum close price be above 1311.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1312.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1312.49",
+  "title": "Will the platinum close price be above 1312.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1312.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1312.99",
+  "title": "Will the platinum close price be above 1312.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1313.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1313.49",
+  "title": "Will the platinum close price be above 1313.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1313.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1313.99",
+  "title": "Will the platinum close price be above 1313.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1314.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1314.49",
+  "title": "Will the platinum close price be above 1314.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1314.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1314.99",
+  "title": "Will the platinum close price be above 1314.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1315.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1315.49",
+  "title": "Will the platinum close price be above 1315.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1315.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1315.99",
+  "title": "Will the platinum close price be above 1315.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1316.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1316.49",
+  "title": "Will the platinum close price be above 1316.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1316.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1316.99",
+  "title": "Will the platinum close price be above 1316.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1317.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1317.49",
+  "title": "Will the platinum close price be above 1317.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1317.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1317.99",
+  "title": "Will the platinum close price be above 1317.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1318.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1318.49",
+  "title": "Will the platinum close price be above 1318.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1318.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1318.99",
+  "title": "Will the platinum close price be above 1318.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1319.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1319.49",
+  "title": "Will the platinum close price be above 1319.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1319.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1319.99",
+  "title": "Will the platinum close price be above 1319.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1320.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1320.49",
+  "title": "Will the platinum close price be above 1320.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1320.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1320.99",
+  "title": "Will the platinum close price be above 1320.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1321.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1321.49",
+  "title": "Will the platinum close price be above 1321.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1321.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1321.99",
+  "title": "Will the platinum close price be above 1321.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1322.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1322.49",
+  "title": "Will the platinum close price be above 1322.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1322.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1322.99",
+  "title": "Will the platinum close price be above 1322.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1323.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1323.49",
+  "title": "Will the platinum close price be above 1323.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1323.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1323.99",
+  "title": "Will the platinum close price be above 1323.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1324.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1324.49",
+  "title": "Will the platinum close price be above 1324.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1324.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1324.99",
+  "title": "Will the platinum close price be above 1324.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1325.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1325.49",
+  "title": "Will the platinum close price be above 1325.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1325.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1325.99",
+  "title": "Will the platinum close price be above 1325.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1326.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1326.49",
+  "title": "Will the platinum close price be above 1326.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1326.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1326.99",
+  "title": "Will the platinum close price be above 1326.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1327.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1327.49",
+  "title": "Will the platinum close price be above 1327.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1327.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1327.99",
+  "title": "Will the platinum close price be above 1327.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1328.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1328.49",
+  "title": "Will the platinum close price be above 1328.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1328.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1328.99",
+  "title": "Will the platinum close price be above 1328.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1329.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1329.49",
+  "title": "Will the platinum close price be above 1329.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1329.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1329.99",
+  "title": "Will the platinum close price be above 1329.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1330.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1330.49",
+  "title": "Will the platinum close price be above 1330.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1330.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1330.99",
+  "title": "Will the platinum close price be above 1330.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1331.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1331.49",
+  "title": "Will the platinum close price be above 1331.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1331.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1331.99",
+  "title": "Will the platinum close price be above 1331.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1332.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1332.49",
+  "title": "Will the platinum close price be above 1332.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1332.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1332.99",
+  "title": "Will the platinum close price be above 1332.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1333.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1333.49",
+  "title": "Will the platinum close price be above 1333.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1333.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1333.99",
+  "title": "Will the platinum close price be above 1333.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1334.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1334.49",
+  "title": "Will the platinum close price be above 1334.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1334.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1334.99",
+  "title": "Will the platinum close price be above 1334.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1335.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1335.49",
+  "title": "Will the platinum close price be above 1335.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1335.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1335.99",
+  "title": "Will the platinum close price be above 1335.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1336.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1336.49",
+  "title": "Will the platinum close price be above 1336.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1336.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1336.99",
+  "title": "Will the platinum close price be above 1336.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1337.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1337.49",
+  "title": "Will the platinum close price be above 1337.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1337.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1337.99",
+  "title": "Will the platinum close price be above 1337.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1338.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1338.49",
+  "title": "Will the platinum close price be above 1338.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1338.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1338.99",
+  "title": "Will the platinum close price be above 1338.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1339.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1339.49",
+  "title": "Will the platinum close price be above 1339.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1339.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1339.99",
+  "title": "Will the platinum close price be above 1339.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1340.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1340.49",
+  "title": "Will the platinum close price be above 1340.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1340.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1340.99",
+  "title": "Will the platinum close price be above 1340.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1341.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1341.49",
+  "title": "Will the platinum close price be above 1341.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1341.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1341.99",
+  "title": "Will the platinum close price be above 1341.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1342.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1342.49",
+  "title": "Will the platinum close price be above 1342.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1342.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1342.99",
+  "title": "Will the platinum close price be above 1342.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1343.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1343.49",
+  "title": "Will the platinum close price be above 1343.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1343.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1343.99",
+  "title": "Will the platinum close price be above 1343.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1344.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1344.49",
+  "title": "Will the platinum close price be above 1344.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1344.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1344.99",
+  "title": "Will the platinum close price be above 1344.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1345.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1345.49",
+  "title": "Will the platinum close price be above 1345.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1345.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1345.99",
+  "title": "Will the platinum close price be above 1345.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1346.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1346.49",
+  "title": "Will the platinum close price be above 1346.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1346.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1346.99",
+  "title": "Will the platinum close price be above 1346.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1347.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1347.49",
+  "title": "Will the platinum close price be above 1347.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1347.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1347.99",
+  "title": "Will the platinum close price be above 1347.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1348.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1348.49",
+  "title": "Will the platinum close price be above 1348.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1348.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1348.99",
+  "title": "Will the platinum close price be above 1348.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1349.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1349.49",
+  "title": "Will the platinum close price be above 1349.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1349.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1349.99",
+  "title": "Will the platinum close price be above 1349.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1350.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1350.49",
+  "title": "Will the platinum close price be above 1350.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1350.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1350.99",
+  "title": "Will the platinum close price be above 1350.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1351.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1351.49",
+  "title": "Will the platinum close price be above 1351.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1351.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1351.99",
+  "title": "Will the platinum close price be above 1351.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1352.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1352.49",
+  "title": "Will the platinum close price be above 1352.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1352.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1352.99",
+  "title": "Will the platinum close price be above 1352.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1353.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1353.49",
+  "title": "Will the platinum close price be above 1353.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1353.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1353.99",
+  "title": "Will the platinum close price be above 1353.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1354.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1354.49",
+  "title": "Will the platinum close price be above 1354.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1354.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_yes": "Above $1354.99",
+  "title": "Will the platinum close price be above 1354.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1360.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1360.49",
+  "title": "Will the platinum close price be above 1360.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1360.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1360.99",
+  "title": "Will the platinum close price be above 1360.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1361.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1361.49",
+  "title": "Will the platinum close price be above 1361.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1361.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1361.99",
+  "title": "Will the platinum close price be above 1361.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1362.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1362.49",
+  "title": "Will the platinum close price be above 1362.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1362.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1362.99",
+  "title": "Will the platinum close price be above 1362.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1363.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1363.49",
+  "title": "Will the platinum close price be above 1363.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1363.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1363.99",
+  "title": "Will the platinum close price be above 1363.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1364.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1364.49",
+  "title": "Will the platinum close price be above 1364.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1364.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1364.99",
+  "title": "Will the platinum close price be above 1364.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1365.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1365.49",
+  "title": "Will the platinum close price be above 1365.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1365.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1365.99",
+  "title": "Will the platinum close price be above 1365.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1366.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1366.49",
+  "title": "Will the platinum close price be above 1366.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1366.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1366.99",
+  "title": "Will the platinum close price be above 1366.99 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXPLATINUMH-26DEC0320-T1367.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXPLATINUMH-26DEC0320",
+  "series": "KXPLATINUMH",
+  "sub_no": "Above $1367.49",
+  "title": "Will the platinum close price be above 1367.49 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVEREVENT-04DEC260930-T44000": {
+  "close_ts": 1796394600.0,
+  "event": "KXSILVEREVENT-04DEC260930",
+  "series": "KXSILVEREVENT",
+  "sub_yes": "Above $44.00",
+  "title": "Will silver be above $44.00 on Dec 4 at 9:30am ET?"
+ },
+ "KXSILVEREVENT-04DEC260930-T45000": {
+  "close_ts": 1796394600.0,
+  "event": "KXSILVEREVENT-04DEC260930",
+  "series": "KXSILVEREVENT",
+  "sub_yes": "Above $45.00",
+  "title": "Will silver be above $45.00 on Dec 4 at 9:30am ET?"
+ },
+ "KXSILVEREVENT-04DEC260930-T47000": {
+  "close_ts": 1796394600.0,
+  "event": "KXSILVEREVENT-04DEC260930",
+  "series": "KXSILVEREVENT",
+  "sub_no": "Above $47.00",
+  "title": "Will silver be above $47.00 on Dec 4 at 9:30am ET?"
+ },
+ "KXSILVEREVENT-04DEC261100-T44000": {
+  "close_ts": 1796400000.0,
+  "event": "KXSILVEREVENT-04DEC261100",
+  "series": "KXSILVEREVENT",
+  "sub_yes": "Above $44",
+  "title": "Will silver be above $44 on Dec 4 at 11:00am ET?"
+ },
+ "KXSILVEREVENT-04DEC261100-T45000": {
+  "close_ts": 1796400000.0,
+  "event": "KXSILVEREVENT-04DEC261100",
+  "series": "KXSILVEREVENT",
+  "sub_yes": "Above $45",
+  "title": "Will silver be above $45 on Dec 4 at 11:00am ET?"
+ },
+ "KXSILVEREVENT-04DEC261100-T47000": {
+  "close_ts": 1796400000.0,
+  "event": "KXSILVEREVENT-04DEC261100",
+  "series": "KXSILVEREVENT",
+  "sub_no": "Above $47",
+  "title": "Will silver be above $47 on Dec 4 at 11:00am ET?"
+ },
+ "KXSILVERH-26DEC0320-T44.749": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $44.749",
+  "title": "Will the silver close price be above 44.749 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T44.799": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $44.799",
+  "title": "Will the silver close price be above 44.799 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T44.849": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $44.849",
+  "title": "Will the silver close price be above 44.849 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T44.899": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $44.899",
+  "title": "Will the silver close price be above 44.899 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T44.999": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $44.999",
+  "title": "Will the silver close price be above 44.999 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.049": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.049",
+  "title": "Will the silver close price be above 45.049 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.099": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.099",
+  "title": "Will the silver close price be above 45.099 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.149": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.149",
+  "title": "Will the silver close price be above 45.149 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.199": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.199",
+  "title": "Will the silver close price be above 45.199 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.249": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.249",
+  "title": "Will the silver close price be above 45.249 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.299": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.299",
+  "title": "Will the silver close price be above 45.299 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.349": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.349",
+  "title": "Will the silver close price be above 45.349 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.399": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.399",
+  "title": "Will the silver close price be above 45.399 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.449": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.449",
+  "title": "Will the silver close price be above 45.449 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.499": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.499",
+  "title": "Will the silver close price be above 45.499 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.549": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.549",
+  "title": "Will the silver close price be above 45.549 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.599": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.599",
+  "title": "Will the silver close price be above 45.599 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.649": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $45.649",
+  "title": "Will the silver close price be above 45.649 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.899": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_no": "Above $45.899",
+  "title": "Will the silver close price be above 45.899 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.949": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_no": "Above $45.949",
+  "title": "Will the silver close price be above 45.949 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T45.999": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_no": "Above $45.999",
+  "title": "Will the silver close price be above 45.999 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T46.049": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_no": "Above $46.049",
+  "title": "Will the silver close price be above 46.049 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0320-T46.099": {
+  "close_ts": 1796346000.0,
+  "event": "KXSILVERH-26DEC0320",
+  "series": "KXSILVERH",
+  "sub_no": "Above $46.099",
+  "title": "Will the silver close price be above 46.099 USD/ounce on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.749": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.749",
+  "title": "Will the silver close price be above 42.749 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.799": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.799",
+  "title": "Will the silver close price be above 42.799 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.849": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.849",
+  "title": "Will the silver close price be above 42.849 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.899": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.899",
+  "title": "Will the silver close price be above 42.899 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.949": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.949",
+  "title": "Will the silver close price be above 42.949 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T42.999": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $42.999",
+  "title": "Will the silver close price be above 42.999 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T43.049": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $43.049",
+  "title": "Will the silver close price be above 43.049 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T43.099": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $43.099",
+  "title": "Will the silver close price be above 43.099 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T43.149": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $43.149",
+  "title": "Will the silver close price be above 43.149 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T43.199": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $43.199",
+  "title": "Will the silver close price be above 43.199 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T43.249": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_yes": "Above $43.249",
+  "title": "Will the silver close price be above 43.249 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERH-26DEC0321-T45.899": {
+  "close_ts": 1796349600.0,
+  "event": "KXSILVERH-26DEC0321",
+  "series": "KXSILVERH",
+  "sub_no": "Above $45.899",
+  "title": "Will the silver close price be above 45.899 USD/ounce on December 03, 2026 at 9:00 PM ET?"
+ },
+ "KXSILVERW-26DEC0417-T42.99": {
+  "close_ts": 1796421600.0,
+  "event": "KXSILVERW-26DEC0417",
+  "series": "KXSILVERW",
+  "sub_yes": "Above $42.99",
+  "title": "Will the silver close price be above 42.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
+ },
  "KXSILVERW-26DEC0417-T43.99": {
   "close_ts": 1796421600.0,
   "event": "KXSILVERW-26DEC0417",
@@ -471,13 +2845,6 @@
   "series": "KXSILVERW",
   "sub_no": "Above $47.99",
   "title": "Will the silver close price be above 47.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
- },
- "KXSILVERW-26DEC0417-T48.99": {
-  "close_ts": 1796421600.0,
-  "event": "KXSILVERW-26DEC0417",
-  "series": "KXSILVERW",
-  "sub_no": "Above $48.99",
-  "title": "Will the silver close price be above 48.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
  },
  "KXTTFW-04DEC261659-T100P000": {
   "close_ts": 1796421599.0,
@@ -570,13 +2937,6 @@
   "sub_no": "Above $98.000",
   "title": "Dutch TTF gas above $98.000 on Dec 4 at 4:59:59 PM EST?"
  },
- "KXWTI-26DEC0414-T80.99": {
-  "close_ts": 1796412600.0,
-  "event": "KXWTI-26DEC0414",
-  "series": "KXWTI",
-  "sub_yes": "Above $80.99",
-  "title": "Will the WTI crude oil settlement price be above 80.99 USD/Bbl on Dec 4, 2026?"
- },
  "KXWTI-26DEC0414-T81.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
@@ -588,6 +2948,8 @@
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
   "series": "KXWTI",
+  "status": "active",
+  "sub_no": "Above $81.99",
   "sub_yes": "Above $81.99",
   "title": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 4, 2026?"
  },
@@ -602,6 +2964,8 @@
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
   "series": "KXWTI",
+  "status": "active",
+  "sub_no": "Above $82.99",
   "sub_yes": "Above $82.99",
   "title": "Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Dec 4, 2026?"
  },
@@ -616,7 +2980,9 @@
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
   "series": "KXWTI",
+  "status": "active",
   "sub_no": "Above $84.99",
+  "sub_yes": "Above $84.99",
   "title": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 4, 2026?"
  },
  "KXWTI-26DEC0414-T85.49": {
@@ -646,7 +3012,9 @@
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
   "series": "KXWTI",
+  "status": "active",
   "sub_no": "Above $86.99",
+  "sub_yes": "Above $86.99",
   "title": "Will the WTI crude oil settlement price be above 86.99 USD/Bbl on Dec 4, 2026?"
  },
  "KXWTI-26DEC0414-T87.49": {
@@ -655,13 +3023,6 @@
   "series": "KXWTI",
   "sub_no": "Above $87.49",
   "title": "Will the WTI crude oil settlement price be above 87.49 USD/Bbl on Dec 4, 2026?"
- },
- "KXWTI-26DEC0414-T87.99": {
-  "close_ts": 1796412600.0,
-  "event": "KXWTI-26DEC0414",
-  "series": "KXWTI",
-  "sub_no": "Above $87.99",
-  "title": "Will the WTI crude oil settlement price be above 87.99 USD/Bbl on Dec 4, 2026?"
  },
  "KXWTI15M-26DEC031730-30": {
   "close_ts": 1796337000.0,
@@ -675,166 +3036,157 @@
   "sub_yes": "Target Price: $84.34",
   "title": "WTI Oil price up in next 15 mins?"
  },
- "KXWTIH-26DEC0318-T82.29": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.29",
-  "title": "Will the WTI Oil close price be above 82.29 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.39": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.39",
-  "title": "Will the WTI Oil close price be above 82.39 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.49": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.49",
-  "title": "Will the WTI Oil close price be above 82.49 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.59": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.59",
-  "title": "Will the WTI Oil close price be above 82.59 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.69": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.69",
-  "title": "Will the WTI Oil close price be above 82.69 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.79": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.79",
-  "title": "Will the WTI Oil close price be above 82.79 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.89": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.89",
-  "title": "Will the WTI Oil close price be above 82.89 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T82.99": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $82.99",
-  "title": "Will the WTI Oil close price be above 82.99 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.09": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.09",
-  "title": "Will the WTI Oil close price be above 83.09 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.19": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.19",
-  "title": "Will the WTI Oil close price be above 83.19 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.29": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.29",
-  "title": "Will the WTI Oil close price be above 83.29 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.39": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.39",
-  "title": "Will the WTI Oil close price be above 83.39 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.49": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.49",
-  "title": "Will the WTI Oil close price be above 83.49 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.59": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.59",
-  "title": "Will the WTI Oil close price be above 83.59 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.69": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.69",
-  "title": "Will the WTI Oil close price be above 83.69 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.79": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.79",
-  "title": "Will the WTI Oil close price be above 83.79 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.89": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.89",
-  "title": "Will the WTI Oil close price be above 83.89 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T83.99": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $83.99",
-  "title": "Will the WTI Oil close price be above 83.99 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T84.09": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $84.09",
-  "title": "Will the WTI Oil close price be above 84.09 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T84.19": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $84.19",
-  "title": "Will the WTI Oil close price be above 84.19 USD/barrel on December 03, 2026 at 6:00 PM ET?"
- },
- "KXWTIH-26DEC0318-T84.29": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
-  "series": "KXWTIH",
-  "sub_yes": "Above $84.29",
-  "title": "Will the WTI Oil close price be above 84.29 USD/barrel on December 03, 2026 at 6:00 PM ET?"
+ "KXWTI15M-26DEC031930-30": {
+  "close_ts": 1796344200.0,
+  "event": "KXWTI15M-26DEC031930",
+  "series": "KXWTI15M",
+  "sub_no": "Target price: TBD",
+  "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
   "close_ts": 1796338800.0,
   "event": "KXWTIH-26DEC0318",
+  "expiration_value": "84.43",
+  "result": "no",
   "series": "KXWTIH",
+  "settled_at": 1796338914.063588,
+  "status": "finalized",
   "sub_no": "Above $84.49",
+  "sub_yes": "Above $84.49",
   "title": "Will the WTI Oil close price be above 84.49 USD/barrel on December 03, 2026 at 6:00 PM ET?"
  },
- "KXWTIH-26DEC0318-T84.59": {
-  "close_ts": 1796338800.0,
-  "event": "KXWTIH-26DEC0318",
+ "KXWTIH-26DEC0320-T82.39": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.39",
+  "title": "Will the WTI Oil close price be above 82.39 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.49",
+  "title": "Will the WTI Oil close price be above 82.49 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.59": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.59",
+  "title": "Will the WTI Oil close price be above 82.59 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.69": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.69",
+  "title": "Will the WTI Oil close price be above 82.69 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.79": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.79",
+  "title": "Will the WTI Oil close price be above 82.79 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.89": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.89",
+  "title": "Will the WTI Oil close price be above 82.89 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T82.99": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $82.99",
+  "title": "Will the WTI Oil close price be above 82.99 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.09": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.09",
+  "title": "Will the WTI Oil close price be above 83.09 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.19": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.19",
+  "title": "Will the WTI Oil close price be above 83.19 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.29": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.29",
+  "title": "Will the WTI Oil close price be above 83.29 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.39": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.39",
+  "title": "Will the WTI Oil close price be above 83.39 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.49",
+  "title": "Will the WTI Oil close price be above 83.49 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.59": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.59",
+  "title": "Will the WTI Oil close price be above 83.59 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.69": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.69",
+  "title": "Will the WTI Oil close price be above 83.69 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T83.79": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $83.79",
+  "title": "Will the WTI Oil close price be above 83.79 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T84.19": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $84.19",
+  "title": "Will the WTI Oil close price be above 84.19 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T84.29": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_yes": "Above $84.29",
+  "title": "Will the WTI Oil close price be above 84.29 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T84.49": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
+  "series": "KXWTIH",
+  "sub_no": "Above $84.49",
+  "title": "Will the WTI Oil close price be above 84.49 USD/barrel on December 03, 2026 at 8:00 PM ET?"
+ },
+ "KXWTIH-26DEC0320-T84.59": {
+  "close_ts": 1796346000.0,
+  "event": "KXWTIH-26DEC0320",
   "series": "KXWTIH",
   "sub_no": "Above $84.59",
-  "title": "Will the WTI Oil close price be above 84.59 USD/barrel on December 03, 2026 at 6:00 PM ET?"
+  "title": "Will the WTI Oil close price be above 84.59 USD/barrel on December 03, 2026 at 8:00 PM ET?"
  },
  "KXWTIW-26DEC0414-B81.50": {
   "close_ts": 1796412600.0,
@@ -868,7 +3220,9 @@
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
   "series": "KXWTIW",
+  "status": "active",
   "sub_no": "$85.00 to $85.99",
+  "sub_yes": "$85.00 to $85.99",
   "title": "Will the WTI crude oil settlement price be between 85.00 and 85.99 USD/Bbl on Dec 4, 2026?"
  },
  "KXWTIW-26DEC0414-B86.50": {
