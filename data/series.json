@@ -15,6 +15,10 @@
   "frequency": "custom",
   "title": "Fastmarkets tungsten APT price"
  },
+ "KXAPTFMDATE": {
+  "frequency": "custom",
+  "title": "Fastmarkets tungsten APT on a date"
+ },
  "KXAPTROT": {
   "frequency": "one_off",
   "title": "SMM CIF Rotterdam 88.5% APT"
@@ -483,5 +487,5 @@
   "frequency": "one_off",
   "title": "WTI When"
  },
- "_fetched": 1796381071.501068
+ "_fetched": 1796427636.3968573
 }

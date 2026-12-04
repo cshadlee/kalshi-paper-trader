@@ -71,6 +71,13 @@
   "sub_yes": "Target Price: $91.45",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-26DEC041845-45": {
+  "close_ts": 1796427900.0,
+  "event": "KXBRENT15M-26DEC041845",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $91.17",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -170,8 +177,11 @@
  "KXCOPPERW-26DEC0417-T5.56": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
+  "expiration_value": "5.68",
+  "result": "yes",
   "series": "KXCOPPERW",
-  "status": "closed",
+  "settled_at": 1796427638.9596083,
+  "status": "determined",
   "sub_no": "Above $5.56",
   "sub_yes": "Above $5.56",
   "title": "Will the copper close price be above 5.56 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
@@ -179,8 +189,11 @@
  "KXCOPPERW-26DEC0417-T5.59": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
+  "expiration_value": "5.68",
+  "result": "yes",
   "series": "KXCOPPERW",
-  "status": "closed",
+  "settled_at": 1796427638.9596167,
+  "status": "determined",
   "sub_no": "Above $5.59",
   "sub_yes": "Above $5.59",
   "title": "Will the copper close price be above 5.59 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
@@ -188,8 +201,11 @@
  "KXCOPPERW-26DEC0417-T5.65": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
+  "expiration_value": "5.68",
+  "result": "yes",
   "series": "KXCOPPERW",
-  "status": "closed",
+  "settled_at": 1796427638.9597075,
+  "status": "determined",
   "sub_no": "Above $5.65",
   "sub_yes": "Above $5.65",
   "title": "Will the copper close price be above 5.65 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
@@ -197,8 +213,11 @@
  "KXCOPPERW-26DEC0417-T5.68": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
+  "expiration_value": "5.68",
+  "result": "no",
   "series": "KXCOPPERW",
-  "status": "closed",
+  "settled_at": 1796427638.959621,
+  "status": "determined",
   "sub_no": "Above $5.68",
   "sub_yes": "Above $5.68",
   "title": "Will the copper close price be above 5.68 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
@@ -206,8 +225,11 @@
  "KXCOPPERW-26DEC0417-T5.71": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
+  "expiration_value": "5.68",
+  "result": "no",
   "series": "KXCOPPERW",
-  "status": "closed",
+  "settled_at": 1796427638.95971,
+  "status": "determined",
   "sub_no": "Above $5.71",
   "sub_yes": "Above $5.71",
   "title": "Will the copper close price be above 5.71 USD/Lbs on December 04, 2026 at 5:00 PM EST?"
@@ -215,8 +237,11 @@
  "KXERCOTHOUW-27NOV26-T20": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTHOUW-27NOV26",
+  "expiration_value": "28.97",
+  "result": "yes",
   "series": "KXERCOTHOUW",
-  "status": "closed",
+  "settled_at": 1796427638.9596233,
+  "status": "determined",
   "sub_no": "Above $20/MWh",
   "sub_yes": "Above $20/MWh",
   "title": "ERCOT Houston Hub average power price above $20/MWh, Week 49?"
@@ -224,8 +249,11 @@
  "KXERCOTHOUW-27NOV26-T30": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTHOUW-27NOV26",
+  "expiration_value": "28.97",
+  "result": "no",
   "series": "KXERCOTHOUW",
-  "status": "closed",
+  "settled_at": 1796427638.9596257,
+  "status": "determined",
   "sub_no": "Above $30/MWh",
   "sub_yes": "Above $30/MWh",
   "title": "ERCOT Houston Hub average power price above $30/MWh, Week 49?"
@@ -233,8 +261,11 @@
  "KXERCOTNORTHW-27NOV26-T20": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
+  "expiration_value": "15.75",
+  "result": "no",
   "series": "KXERCOTNORTHW",
-  "status": "closed",
+  "settled_at": 1796427638.9596283,
+  "status": "determined",
   "sub_no": "Above $20/MWh",
   "sub_yes": "Above $20/MWh",
   "title": "ERCOT North Hub average power price above $20/MWh, Week 49?"
@@ -242,8 +273,11 @@
  "KXERCOTNORTHW-27NOV26-T30": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
+  "expiration_value": "15.75",
+  "result": "no",
   "series": "KXERCOTNORTHW",
-  "status": "closed",
+  "settled_at": 1796427638.9596305,
+  "status": "determined",
   "sub_no": "Above $30/MWh",
   "sub_yes": "Above $30/MWh",
   "title": "ERCOT North Hub average power price above $30/MWh, Week 49?"
@@ -251,8 +285,11 @@
  "KXERCOTNORTHW-27NOV26-T40": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
+  "expiration_value": "15.75",
+  "result": "no",
   "series": "KXERCOTNORTHW",
-  "status": "closed",
+  "settled_at": 1796427638.9596326,
+  "status": "determined",
   "sub_no": "Above $40/MWh",
   "sub_yes": "Above $40/MWh",
   "title": "ERCOT North Hub average power price above $40/MWh, Week 49?"
@@ -260,8 +297,11 @@
  "KXERCOTNORTHW-27NOV26-T50": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
+  "expiration_value": "15.75",
+  "result": "no",
   "series": "KXERCOTNORTHW",
-  "status": "closed",
+  "settled_at": 1796427638.9596348,
+  "status": "determined",
   "sub_no": "Above $50/MWh",
   "sub_yes": "Above $50/MWh",
   "title": "ERCOT North Hub average power price above $50/MWh, Week 49?"
@@ -269,8 +309,11 @@
  "KXERCOTNORTHW-27NOV26-T65": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTNORTHW-27NOV26",
+  "expiration_value": "15.75",
+  "result": "no",
   "series": "KXERCOTNORTHW",
-  "status": "closed",
+  "settled_at": 1796427638.959637,
+  "status": "determined",
   "sub_no": "Above $65/MWh",
   "sub_yes": "Above $65/MWh",
   "title": "ERCOT North Hub average power price above $65/MWh, Week 49?"
@@ -278,8 +321,11 @@
  "KXERCOTWESTW-27NOV26-T0": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTWESTW-27NOV26",
+  "expiration_value": "14.52",
+  "result": "yes",
   "series": "KXERCOTWESTW",
-  "status": "closed",
+  "settled_at": 1796427638.9596388,
+  "status": "determined",
   "sub_no": "Above $0/MWh",
   "sub_yes": "Above $0/MWh",
   "title": "ERCOT West Hub average power price above $0/MWh, Week 49?"
@@ -287,8 +333,11 @@
  "KXERCOTWESTW-27NOV26-T15": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTWESTW-27NOV26",
+  "expiration_value": "14.52",
+  "result": "no",
   "series": "KXERCOTWESTW",
-  "status": "closed",
+  "settled_at": 1796427638.959641,
+  "status": "determined",
   "sub_no": "Above $15/MWh",
   "sub_yes": "Above $15/MWh",
   "title": "ERCOT West Hub average power price above $15/MWh, Week 49?"
@@ -296,8 +345,11 @@
  "KXERCOTWESTW-27NOV26-T25": {
   "close_ts": 1796421540.0,
   "event": "KXERCOTWESTW-27NOV26",
+  "expiration_value": "14.52",
+  "result": "no",
   "series": "KXERCOTWESTW",
-  "status": "closed",
+  "settled_at": 1796427638.9596431,
+  "status": "determined",
   "sub_no": "Above $25/MWh",
   "sub_yes": "Above $25/MWh",
   "title": "ERCOT West Hub average power price above $25/MWh, Week 49?"
@@ -1589,8 +1641,11 @@
  "KXGOLDW-26DEC0417-T3524.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.959646,
+  "status": "determined",
   "sub_no": "Above $3524.99",
   "sub_yes": "Above $3524.99",
   "title": "Will the gold close price be above 3524.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1598,8 +1653,11 @@
  "KXGOLDW-26DEC0417-T3544.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.959648,
+  "status": "determined",
   "sub_no": "Above $3544.99",
   "sub_yes": "Above $3544.99",
   "title": "Will the gold close price be above 3544.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1607,8 +1665,11 @@
  "KXGOLDW-26DEC0417-T3564.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.95965,
+  "status": "determined",
   "sub_no": "Above $3564.99",
   "sub_yes": "Above $3564.99",
   "title": "Will the gold close price be above 3564.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1616,8 +1677,11 @@
  "KXGOLDW-26DEC0417-T3584.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596522,
+  "status": "determined",
   "sub_no": "Above $3584.99",
   "sub_yes": "Above $3584.99",
   "title": "Will the gold close price be above 3584.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1625,8 +1689,11 @@
  "KXGOLDW-26DEC0417-T3604.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.959654,
+  "status": "determined",
   "sub_no": "Above $3604.99",
   "sub_yes": "Above $3604.99",
   "title": "Will the gold close price be above 3604.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1634,8 +1701,11 @@
  "KXGOLDW-26DEC0417-T3624.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.959656,
+  "status": "determined",
   "sub_no": "Above $3624.99",
   "sub_yes": "Above $3624.99",
   "title": "Will the gold close price be above 3624.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1643,8 +1713,11 @@
  "KXGOLDW-26DEC0417-T3644.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.959658,
+  "status": "determined",
   "sub_no": "Above $3644.99",
   "sub_yes": "Above $3644.99",
   "title": "Will the gold close price be above 3644.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1652,8 +1725,11 @@
  "KXGOLDW-26DEC0417-T3664.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.95966,
+  "status": "determined",
   "sub_no": "Above $3664.99",
   "sub_yes": "Above $3664.99",
   "title": "Will the gold close price be above 3664.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1661,8 +1737,11 @@
  "KXGOLDW-26DEC0417-T3684.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596617,
+  "status": "determined",
   "sub_no": "Above $3684.99",
   "sub_yes": "Above $3684.99",
   "title": "Will the gold close price be above 3684.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1670,8 +1749,11 @@
  "KXGOLDW-26DEC0417-T3704.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9597118,
+  "status": "determined",
   "sub_no": "Above $3704.99",
   "sub_yes": "Above $3704.99",
   "title": "Will the gold close price be above 3704.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1679,8 +1761,11 @@
  "KXGOLDW-26DEC0417-T3724.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9597137,
+  "status": "determined",
   "sub_no": "Above $3724.99",
   "sub_yes": "Above $3724.99",
   "title": "Will the gold close price be above 3724.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1688,8 +1773,11 @@
  "KXGOLDW-26DEC0417-T3744.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596639,
+  "status": "determined",
   "sub_no": "Above $3744.99",
   "sub_yes": "Above $3744.99",
   "title": "Will the gold close price be above 3744.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1697,8 +1785,11 @@
  "KXGOLDW-26DEC0417-T3764.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596658,
+  "status": "determined",
   "sub_no": "Above $3764.99",
   "sub_yes": "Above $3764.99",
   "title": "Will the gold close price be above 3764.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1706,8 +1797,11 @@
  "KXGOLDW-26DEC0417-T3784.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "yes",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596677,
+  "status": "determined",
   "sub_no": "Above $3784.99",
   "sub_yes": "Above $3784.99",
   "title": "Will the gold close price be above 3784.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1715,8 +1809,11 @@
  "KXGOLDW-26DEC0417-T3804.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "no",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596698,
+  "status": "determined",
   "sub_no": "Above $3804.99",
   "sub_yes": "Above $3804.99",
   "title": "Will the gold close price be above 3804.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1724,8 +1821,11 @@
  "KXGOLDW-26DEC0417-T3824.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "no",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596715,
+  "status": "determined",
   "sub_no": "Above $3824.99",
   "sub_yes": "Above $3824.99",
   "title": "Will the gold close price be above 3824.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1733,8 +1833,11 @@
  "KXGOLDW-26DEC0417-T3844.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "no",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596736,
+  "status": "determined",
   "sub_no": "Above $3844.99",
   "sub_yes": "Above $3844.99",
   "title": "Will the gold close price be above 3844.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1742,8 +1845,11 @@
  "KXGOLDW-26DEC0417-T3864.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "no",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596756,
+  "status": "determined",
   "sub_no": "Above $3864.99",
   "sub_yes": "Above $3864.99",
   "title": "Will the gold close price be above 3864.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1751,8 +1857,11 @@
  "KXGOLDW-26DEC0417-T3884.99": {
   "close_ts": 1796421600.0,
   "event": "KXGOLDW-26DEC0417",
+  "expiration_value": "3794.93",
+  "result": "no",
   "series": "KXGOLDW",
-  "status": "closed",
+  "settled_at": 1796427638.9596775,
+  "status": "determined",
   "sub_no": "Above $3884.99",
   "sub_yes": "Above $3884.99",
   "title": "Will the gold close price be above 3884.99 USD/t.oz on December 04, 2026 at 5:00 PM EST?"
@@ -1805,18 +1914,21 @@
   "sub_yes": "Target Price: $3.55220",
   "title": "Natural Gas price up in next 15 mins?"
  },
- "KXNATGAS15M-26DEC041745-45": {
-  "close_ts": 1796424300.0,
-  "event": "KXNATGAS15M-26DEC041745",
+ "KXNATGAS15M-26DEC041845-45": {
+  "close_ts": 1796427900.0,
+  "event": "KXNATGAS15M-26DEC041845",
   "series": "KXNATGAS15M",
-  "sub_yes": "Target Price: $3.53597",
+  "sub_yes": "Target Price: $3.51833",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
+  "expiration_value": "3.550",
+  "result": "yes",
   "series": "KXNATGASW",
-  "status": "closed",
+  "settled_at": 1796427638.95968,
+  "status": "determined",
   "sub_no": "Above $3.499",
   "sub_yes": "Above $3.499",
   "title": "Will the natural gas close price be above 3.499 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
@@ -1824,8 +1936,11 @@
  "KXNATGASW-26DEC0417-T3.599": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
+  "expiration_value": "3.550",
+  "result": "no",
   "series": "KXNATGASW",
-  "status": "closed",
+  "settled_at": 1796427638.9596817,
+  "status": "determined",
   "sub_no": "Above $3.599",
   "sub_yes": "Above $3.599",
   "title": "Will the natural gas close price be above 3.599 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
@@ -1833,8 +1948,11 @@
  "KXNATGASW-26DEC0417-T3.699": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
+  "expiration_value": "3.550",
+  "result": "no",
   "series": "KXNATGASW",
-  "status": "closed",
+  "settled_at": 1796427638.959716,
+  "status": "determined",
   "sub_no": "Above $3.699",
   "sub_yes": "Above $3.699",
   "title": "Will the natural gas close price be above 3.699 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
@@ -1842,8 +1960,11 @@
  "KXNATGASW-26DEC0417-T3.799": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
+  "expiration_value": "3.550",
+  "result": "no",
   "series": "KXNATGASW",
-  "status": "closed",
+  "settled_at": 1796427638.9596844,
+  "status": "determined",
   "sub_no": "Above $3.799",
   "sub_yes": "Above $3.799",
   "title": "Will the natural gas close price be above 3.799 USD/MMBtu on December 04, 2026 at 5:00 PM EST?"
@@ -2934,8 +3055,11 @@
  "KXTTFW-04DEC261659-T86P000": {
   "close_ts": 1796421599.0,
   "event": "KXTTFW-04DEC261659",
+  "expiration_value": "87.195",
+  "result": "yes",
   "series": "KXTTFW",
-  "status": "closed",
+  "settled_at": 1796427638.959693,
+  "status": "determined",
   "sub_no": "Above $86.000",
   "sub_yes": "Above $86.000",
   "title": "Dutch TTF gas above $86.000 on Dec 4 at 4:59:59 PM EST?"
@@ -2943,8 +3067,11 @@
  "KXTTFW-04DEC261659-T88P000": {
   "close_ts": 1796421599.0,
   "event": "KXTTFW-04DEC261659",
+  "expiration_value": "87.195",
+  "result": "no",
   "series": "KXTTFW",
-  "status": "closed",
+  "settled_at": 1796427638.9596953,
+  "status": "determined",
   "sub_no": "Above $88.000",
   "sub_yes": "Above $88.000",
   "title": "Dutch TTF gas above $88.000 on Dec 4 at 4:59:59 PM EST?"
@@ -2952,8 +3079,11 @@
  "KXTTFW-04DEC261659-T90P000": {
   "close_ts": 1796421599.0,
   "event": "KXTTFW-04DEC261659",
+  "expiration_value": "87.195",
+  "result": "no",
   "series": "KXTTFW",
-  "status": "closed",
+  "settled_at": 1796427638.9596972,
+  "status": "determined",
   "sub_no": "Above $90.000",
   "sub_yes": "Above $90.000",
   "title": "Dutch TTF gas above $90.000 on Dec 4 at 4:59:59 PM EST?"
@@ -3144,11 +3274,11 @@
   "sub_yes": "Target Price: $82.99",
   "title": "WTI Oil price up in next 15 mins?"
  },
- "KXWTI15M-26DEC041745-45": {
-  "close_ts": 1796424300.0,
-  "event": "KXWTI15M-26DEC041745",
+ "KXWTI15M-26DEC041845-45": {
+  "close_ts": 1796427900.0,
+  "event": "KXWTI15M-26DEC041845",
   "series": "KXWTI15M",
-  "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $82.65",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
