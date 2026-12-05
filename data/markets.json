@@ -3284,6 +3284,13 @@
   "sub_yes": "Target Price: $82.65",
   "title": "WTI Oil price up in next 15 mins?"
  },
+ "KXWTI15M-26DEC042245-45": {
+  "close_ts": 1796442300.0,
+  "event": "KXWTI15M-26DEC042245",
+  "series": "KXWTI15M",
+  "sub_no": "Target price: TBD",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
  "KXWTIH-26DEC0318-T84.49": {
   "close_ts": 1796338800.0,
   "event": "KXWTIH-26DEC0318",

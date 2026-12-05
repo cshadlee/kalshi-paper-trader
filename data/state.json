@@ -10,14 +10,29 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 25,
+  "cycles": 26,
   "errors": 0,
   "fills": 1042,
-  "orders_placed": 4754,
+  "orders_placed": 4755,
   "requotes": 42,
   "trade_lookups": 3799
  },
- "last_run": 1796437831.469478,
+ "last_run": 1796442232.418725,
  "started_at": 1796336867.5170097,
- "working": {}
+ "working": {
+  "KXWTI15M-26DEC042245-45": {
+   "close_ts": 1796442300.0,
+   "event": "KXWTI15M-26DEC042245",
+   "expires_ts": 1796444932.418652,
+   "last_checked": 1796442232.418652,
+   "placed_at": 1796442232.418652,
+   "price": 0.96,
+   "queue_ahead": 30.0,
+   "remaining": 208,
+   "series": "KXWTI15M",
+   "side": "no",
+   "size": 208,
+   "volume_seen": 69718.74
+  }
+ }
 }
