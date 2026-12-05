@@ -71,13 +71,6 @@
   "sub_yes": "Target Price: $91.45",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
- "KXBRENT15M-26DEC041845-45": {
-  "close_ts": 1796427900.0,
-  "event": "KXBRENT15M-26DEC041845",
-  "series": "KXBRENT15M",
-  "sub_yes": "Target Price: $91.17",
-  "title": "Brent Crude Oil price up in next 15 mins?"
- },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -1917,7 +1910,12 @@
  "KXNATGAS15M-26DEC041845-45": {
   "close_ts": 1796427900.0,
   "event": "KXNATGAS15M-26DEC041845",
+  "expiration_value": "3.53626",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1796427924.02089,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3.51833",
   "title": "Natural Gas price up in next 15 mins?"
  },
@@ -3277,7 +3275,12 @@
  "KXWTI15M-26DEC041845-45": {
   "close_ts": 1796427900.0,
   "event": "KXWTI15M-26DEC041845",
+  "expiration_value": "82.92",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1796427924.017973,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $82.65",
   "title": "WTI Oil price up in next 15 mins?"
  },
@@ -3728,8 +3731,11 @@
  "KXWTIW-26DEC0414-B80.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.1026382,
+  "status": "determined",
   "sub_no": "$80.00 to $80.99",
   "sub_yes": "$80.00 to $80.99",
   "title": "Will the WTI crude oil settlement price be between 80.00 and 80.99 USD/Bbl on Dec 4, 2026?"
@@ -3737,8 +3743,11 @@
  "KXWTIW-26DEC0414-B81.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.1026418,
+  "status": "determined",
   "sub_no": "$81.00 to $81.99",
   "sub_yes": "$81.00 to $81.99",
   "title": "Will the WTI crude oil settlement price be between 81.00 and 81.99 USD/Bbl on Dec 4, 2026?"
@@ -3746,8 +3755,11 @@
  "KXWTIW-26DEC0414-B82.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.102644,
+  "status": "determined",
   "sub_no": "$82.00 to $82.99",
   "sub_yes": "$82.00 to $82.99",
   "title": "Will the WTI crude oil settlement price be between 82.00 and 82.99 USD/Bbl on Dec 4, 2026?"
@@ -3755,8 +3767,11 @@
  "KXWTIW-26DEC0414-B83.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.102646,
+  "status": "determined",
   "sub_no": "$83.00 to $83.99",
   "sub_yes": "$83.00 to $83.99",
   "title": "Will the WTI crude oil settlement price be between 83.00 and 83.99 USD/Bbl on Dec 4, 2026?"
@@ -3764,8 +3779,11 @@
  "KXWTIW-26DEC0414-B84.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.1026475,
+  "status": "determined",
   "sub_no": "$84.00 to $84.99",
   "sub_yes": "$84.00 to $84.99",
   "title": "Will the WTI crude oil settlement price be between 84.00 and 84.99 USD/Bbl on Dec 4, 2026?"
@@ -3773,8 +3791,11 @@
  "KXWTIW-26DEC0414-B85.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.1026495,
+  "status": "determined",
   "sub_no": "$85.00 to $85.99",
   "sub_yes": "$85.00 to $85.99",
   "title": "Will the WTI crude oil settlement price be between 85.00 and 85.99 USD/Bbl on Dec 4, 2026?"
@@ -3782,8 +3803,11 @@
  "KXWTIW-26DEC0414-B86.50": {
   "close_ts": 1796412600.0,
   "event": "KXWTIW-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTIW",
-  "status": "closed",
+  "settled_at": 1796431537.1026511,
+  "status": "determined",
   "sub_no": "$86.00 to $86.99",
   "sub_yes": "$86.00 to $86.99",
   "title": "Will the WTI crude oil settlement price be between 86.00 and 86.99 USD/Bbl on Dec 4, 2026?"
