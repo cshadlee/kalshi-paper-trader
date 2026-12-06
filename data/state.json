@@ -4,20 +4,24 @@
   "band_lo": 0.65,
   "bankroll": 10000.0,
   "event_cap": 200.0,
+  "kinds": [
+   "fifteen_min"
+  ],
+  "kinds_since": "2026-12-06",
   "maker_fee_rate": 0.0175,
   "order_ttl_min": 45,
   "window_h": 24.0
  },
  "counters": {
   "cancels": 2,
-  "cycles": 50,
+  "cycles": 51,
   "errors": 0,
   "fills": 1042,
   "orders_placed": 4755,
   "requotes": 42,
   "trade_lookups": 3800
  },
- "last_run": 1796533214.0879803,
+ "last_run": 1796537418.8859448,
  "started_at": 1796336867.5170097,
  "working": {}
 }
