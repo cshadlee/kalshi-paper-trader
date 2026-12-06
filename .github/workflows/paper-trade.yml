@@ -20,6 +20,7 @@ jobs:
     env:
       PAPER_BANKROLL: "10000"
       PAPER_EVENT_CAP: "200"
+      PAPER_KINDS: "fifteen_min"   # market types to trade; e.g. "fifteen_min,hourly"
     steps:
       - uses: actions/checkout@v4
 

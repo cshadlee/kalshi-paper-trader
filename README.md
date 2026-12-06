@@ -12,6 +12,11 @@ The backtest in the research report (Kalshi trade data, March to December 2026) 
 > Rest limit **bids on the favorite side**, priced 65¢ to 96¢, of Kalshi **commodity** markets
 > (oil, metals, natural gas, power, grains) that **close within 24 hours**. Cap the risk per event.
 
+**Since 6 Dec 2026 it trades only the 15-minute markets** (oil, natural gas and metals "up in the next 15 minutes" markets).
+Hourly, daily and weekly markets lost money in the first day of paper trading (hourly −17% per event), so they were stopped.
+Their past results stay in `data/` and appear on the dashboard as "Stopped"; the headline numbers count 15-minute markets only.
+To trade other types again, set `PAPER_KINDS` in the workflow file (for example `fifteen_min,hourly`).
+
 The backtest made **+5.3% per event** (90% range +1.9% to +8.3%) across 195 events, and 80% of events were profitable.
 That result could be luck or could fade, so this repo tests the rule on live markets before any real money goes in.
 
@@ -49,6 +54,7 @@ Expect live results to be somewhat worse than paper, because real bids compete w
 
 - **Pause or stop:** in the Actions tab, choose **paper-trade**, open the **⋯** menu and choose **Disable workflow**. Enable it the same way to resume.
 - **Change size:** edit `PAPER_BANKROLL` and `PAPER_EVENT_CAP` in the workflow file.
+- **Change market types:** edit `PAPER_KINDS` in the workflow file (Kalshi series frequencies: `fifteen_min`, `hourly`, `daily`, `weekly`, `monthly`).
 - **Re-enabling after 60 days:** GitHub can pause scheduled workflows in repos with no activity for 60 days. The trader's own commits should prevent that; if it happens, re-enable the workflow in the Actions tab.
 
 ## Run it yourself

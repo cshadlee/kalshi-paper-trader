@@ -46,6 +46,9 @@ CONFIG = {
     "window_h": 24.0,
     "maker_fee_rate": 0.0175,
     "order_ttl_min": 45,      # a bid expires this long after the last run that refreshed it
+    # Market types to trade (Kalshi series frequency). Since 2026-12-06 only 15-minute markets.
+    "kinds": [k.strip() for k in os.environ.get("PAPER_KINDS", "fifteen_min").split(",") if k.strip()],
+    "kinds_since": "2026-12-06",
 }
 # Backtest reference (Kalshi trade prints, Mar-Dec 2026, equal stake per event, maker fee charged).
 BACKTEST = {"events": 195, "ret": 0.053, "lo": 0.019, "hi": 0.083, "win": 0.80,
@@ -335,6 +338,8 @@ def run_cycle():
     qualifying = {}
     if universe is not None:
         for t, m in universe.items():
+            if series.get(series_of(m), {}).get("frequency") not in CONFIG["kinds"]:
+                continue   # market type not traded
             q = favorite_quote(m)
             if q:
                 q.update({"event": m["event_ticker"], "series": series_of(m), "close_ts": parse_ts(m["close_time"]),
@@ -456,21 +461,25 @@ def build_dashboard(state, markets, fills, series):
             "ret": round(pnl / e["cost"], 4) if pnl is not None and e["cost"] > 0 else None})
     events.sort(key=lambda x: (x["status"] != "open", -(x["settled_at"] or x["close_ts"] or 0)))
 
-    done = sorted([e for e in events if e["status"] == "settled"], key=lambda e: e["settled_at"] or 0)
+    active = sorted({KIND.get(k, k.replace("_", " ").title()) for k in CONFIG["kinds"]})
+    bt = BACKTEST["by_kind"].get(active[0], BACKTEST) if len(active) == 1 else BACKTEST
+    done_all = sorted([e for e in events if e["status"] == "settled"], key=lambda e: e["settled_at"] or 0)
+    done = [e for e in done_all if e["kind"] in active]
+    stopped = [e for e in done_all if e["kind"] not in active]
     rets = [e["ret"] for e in done if e["ret"] is not None]
     lo, hi = boot_ci(rets)
     pnl_total = sum(e["pnl"] for e in done)
     cost_total = sum(e["cost"] for e in done)
-    openev = [e for e in events if e["status"] == "open"]
+    openev = [e for e in events if e["status"] == "open" and e["kind"] in active]
     equity, cum, cum_cost = [], 0.0, 0.0
     for e in done:
         cum += e["pnl"]
         cum_cost += e["cost"]
-        equity.append([round(e["settled_at"] or 0), round(cum, 2), round(cum_cost * BACKTEST["ret"], 2)])
+        equity.append([round(e["settled_at"] or 0), round(cum, 2), round(cum_cost * bt["ret"], 2)])
 
-    def group(key):
+    def group(key, rows_in):
         out = {}
-        for e in done:
+        for e in rows_in:
             g = out.setdefault(e[key], {"group": e[key], "events": 0, "wins": 0, "pnl": 0.0, "cost": 0.0, "rets": []})
             g["events"] += 1
             g["wins"] += e["pnl"] > 0
@@ -480,6 +489,7 @@ def build_dashboard(state, markets, fills, series):
         rows = []
         for g in out.values():
             rows.append({"group": g["group"], "events": g["events"], "win": round(g["wins"] / g["events"], 3),
+                         "active": g["group"] in active if key == "kind" else True,
                          "pnl": round(g["pnl"], 2), "cost": round(g["cost"], 2),
                          "ret": round(sum(g["rets"]) / len(g["rets"]), 4)})
         return sorted(rows, key=lambda r: -r["events"])
@@ -502,10 +512,17 @@ def build_dashboard(state, markets, fills, series):
         with open(p) as fh:
             cycles = [json.loads(l) for l in fh if l.strip()][-120:]
 
-    recent = sorted(fills, key=lambda r: -r["ts"])[:25]
+    kind_of = {e["event"]: e["kind"] for e in events}
+    fills_active = [r for r in fills if kind_of.get(r["event"]) in active]
+    recent = sorted(fills_active, key=lambda r: -r["ts"])[:25]
     payload = {
         "generated_at": round(now), "started_at": round(state.get("started_at", now)),
-        "last_run": round(state.get("last_run", now)), "config": CONFIG, "backtest": BACKTEST,
+        "last_run": round(state.get("last_run", now)), "config": CONFIG,
+        "backtest": {"events": bt["events"], "ret": bt["ret"], "win": bt["win"], "by_kind": BACKTEST["by_kind"],
+                     "label": " and ".join(active)},
+        "active_kinds": active,
+        "stopped": {"events": len(stopped), "pnl": round(sum(e["pnl"] for e in stopped), 2),
+                    "since": CONFIG["kinds_since"]},
         "counters": state.get("counters", {}), "days": round(days, 2),
         "summary": {"events_settled": n, "events_won": sum(1 for e in done if e["pnl"] > 0),
                     "mean_ret": round(mean, 4) if mean is not None else None,
@@ -517,8 +534,10 @@ def build_dashboard(state, markets, fills, series):
                     "open_events": len(openev), "open_cost": round(sum(e["cost"] for e in openev), 2),
                     "working_orders": len(state.get("working", {})),
                     "working_events": len({o["event"] for o in state.get("working", {}).values()}),
-                    "fills": len(fills), "verdict": verdict},
-        "equity": equity, "events": events[:150], "events_total": len(events), "by_kind": group("kind"), "by_series": group("name"),
+                    "fills": len(fills_active), "verdict": verdict},
+        "equity": equity, "events": [e for e in events if e["kind"] in active][:150],
+        "events_total": sum(1 for e in events if e["kind"] in active),
+        "by_kind": group("kind", done_all), "by_series": group("name", done),
         "recent_fills": [{"ts": round(r["ts"]), "ticker": r["ticker"], "side": r["side"], "price": r["price"],
                           "qty": r["qty"], "fee": r["fee"],
                           "sub": markets.get(r["ticker"], {}).get("sub_" + r["side"], ""),

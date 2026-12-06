@@ -25,7 +25,7 @@ class Cycle(unittest.TestCase):
         os.makedirs(pt.DATA)
         self.now = now = time.time()
         last = now - 3 * 3600   # the last run was 3 hours ago (a long outage)
-        pt.save_json("series.json", {"KXTESTD": {"title": "Test Daily", "frequency": "daily"}, "_fetched": now})
+        pt.save_json("series.json", {"KXTESTD": {"title": "Test 15-minute", "frequency": "fifteen_min"}, "_fetched": now})
         pt.save_json("state.json", {"started_at": last, "counters": {}, "working": {TICK: {
             "side": "yes", "price": 0.80, "remaining": 10, "size": 10, "queue_ahead": 0, "placed_at": last,
             "last_checked": last, "volume_seen": 100.0, "event": "KXTESTD-26DEC04", "series": "KXTESTD",
@@ -66,6 +66,13 @@ class Cycle(unittest.TestCase):
         d = json.load(open(os.path.join(pt.DOCS, "data.json")))
         self.assertEqual(d["summary"]["open_events"], 1)
         self.assertEqual(d["summary"]["fills"], 1)
+
+    def test_other_market_types_are_not_traded(self):
+        pt.save_json("series.json", {"KXTESTD": {"title": "Test Daily", "frequency": "daily"}, "_fetched": self.now})
+        log = pt.run_cycle()
+        self.assertEqual(log["qualifying"], 0)
+        self.assertEqual(pt.load_json("state.json", {})["working"], {})    # old bid cancelled, none placed
+        self.assertEqual(len(pt.load_fills()), 1)                         # fills before cancel still count
 
 
 if __name__ == "__main__":

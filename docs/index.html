@@ -58,7 +58,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <p class="kicker">Kalshi commodities · favorite-side maker bids · paper money only</p>
+  <p class="kicker">Kalshi commodities · 15-minute markets only · favorite-side maker bids · paper money</p>
   <h1 id="title">Loading paper trading results…</h1>
   <p class="lede" id="lede">Reading the latest data.</p>
   <p class="meta" id="meta"></p>
@@ -79,7 +79,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 
 <section class="band"><div class="wrap">
   <h2>Results by market type</h2>
-  <p class="note">Each event (one commodity and date) counts once. The backtest columns are what the same rule earned on Kalshi trade data from March to December 2026.</p>
+  <p class="note">Each event (one commodity and date) counts once. The backtest columns are what the same rule earned on Kalshi trade data from March to December 2026. <span id="stoppedNote"></span></p>
   <div class="scroll"><table class="stack" id="kinds"></table></div>
 </div></section>
 
@@ -110,7 +110,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 <section class="band" style="padding-top:0"><div class="wrap">
   <details><summary>How the paper trader works</summary>
     <ul>
-      <li><b>Rule.</b> Every 15 minutes it looks at Kalshi commodity markets that close within 24 hours. On each one whose favorite side can be bid between 65¢ and 96¢, it places a virtual limit bid 1¢ above the best bid, never crossing the ask. It re-prices each run and cancels when a market leaves that range. Each bid expires 45 minutes after the run that last refreshed it, so a late run doesn't count fills on stale bids.</li>
+      <li><b>Rule.</b> Every scheduled run it looks at Kalshi's 15-minute commodity markets (oil, natural gas, metals) that are open. On each one whose favorite side can be bid between 65¢ and 96¢, it places a virtual limit bid 1¢ above the best bid, never crossing the ask. It re-prices each run and cancels when a market leaves that range. Each bid expires 45 minutes after the run that last refreshed it, so a late run doesn't count fills on stale bids.</li>
       <li><b>Size.</b> At most <span id="capTxt">$200</span> at risk per event, split evenly across the event's qualifying strikes, from a <span id="bankTxt">$10,000</span> paper bankroll.</li>
       <li><b>Fills.</b> A virtual bid fills when a real trade shows someone selling that side at our price or lower. If we joined an existing bid instead of improving it, the size already queued ahead of us has to trade first. Fills are at our limit price.</li>
       <li><b>Fees.</b> The Kalshi maker fee (1.75% × contracts × price × (1 − price), rounded up to the cent on each fill) is charged on every fill. That's conservative, because not every series charges maker fees.</li>
@@ -139,9 +139,9 @@ function render(){
   }else{
     const up=s.pnl>=0;
     $('title').textContent=`${up?'Up':'Down'} ${money(Math.abs(s.pnl),false)} on ${n} settled event${n===1?'':'s'} (${pct(s.mean_ret)} per event)`;
-    $('lede').textContent=`The backtest expected ${pct(b.ret)} per event with ${Math.round(b.win*100)}% of events profitable. So far ${Math.round(100*s.events_won/n)}% have been profitable, over ${D.days.toFixed(1)} days of paper trading.`;
+    $('lede').textContent=`The backtest expected ${pct(b.ret)} per event${b.label?' in '+b.label.toLowerCase()+' markets':''} with ${Math.round(b.win*100)}% of events profitable. So far ${Math.round(100*s.events_won/n)}% have been profitable, over ${D.days.toFixed(1)} days of paper trading.`;
   }
-  $('meta').textContent=`Updated ${ago(D.last_run)} (${when(D.last_run)}) · runs every 15 minutes · started ${when(D.started_at)}`;
+  $('meta').textContent=`Updated ${ago(D.last_run)} (${when(D.last_run)}) · scheduled every 15 minutes, though GitHub usually runs it about hourly · started ${when(D.started_at)}`;
   $('capTxt').textContent=money(D.config.event_cap,false);$('bankTxt').textContent=money(D.config.bankroll,false);
 
   const stat=(k,v,c,sm)=>`<div class="stat"><dt>${esc(k)}</dt><dd class="${c}">${esc(v)}<small>${esc(sm)}</small></dd></div>`;
@@ -164,9 +164,10 @@ function render(){
 
   const bk=b.by_kind||{},kinds=new Map(D.by_kind.map(r=>[r.group,r]));
   for(const k of Object.keys(bk))if(!kinds.has(k))kinds.set(k,{group:k,events:0});
-  $('kinds').innerHTML='<thead><tr><th>Market type</th><th class="n">Events</th><th class="n">Return per event</th><th class="n">Profitable</th><th class="n">Paper profit</th><th class="n">Backtest return</th><th class="n">Backtest profitable</th></tr></thead><tbody>'+
-    [...kinds.values()].sort((a,b2)=>(b2.events-a.events)||((bk[b2.group]?.events||0)-(bk[a.group]?.events||0))).map(r=>{const t=bk[r.group]||{};return `<tr><td>${esc(r.group)}</td><td class="n">${r.events}</td><td class="n ${cls(r.ret)}">${r.events?pct(r.ret):'–'}</td><td class="n">${r.events?Math.round(r.win*100)+'%':'–'}</td><td class="n ${cls(r.pnl)}">${r.events?money(r.pnl):'–'}</td><td class="n ${cls(t.ret)}">${t.ret!=null?pct(t.ret):'–'}</td><td class="n">${t.win!=null?Math.round(t.win*100)+'%':'–'}</td></tr>`}).join('')+'</tbody>';
+  $('kinds').innerHTML='<thead><tr><th>Market type</th><th>Status</th><th class="n">Events</th><th class="n">Return per event</th><th class="n">Profitable</th><th class="n">Paper profit</th><th class="n">Backtest return</th><th class="n">Backtest profitable</th></tr></thead><tbody>'+
+    [...kinds.values()].sort((a,b2)=>(b2.events-a.events)||((bk[b2.group]?.events||0)-(bk[a.group]?.events||0))).map(r=>{const t=bk[r.group]||{};return `<tr><td>${esc(r.group)}</td><td>${r.active===false||(r.active==null&&D.active_kinds&&!D.active_kinds.includes(r.group))?'Stopped':'Trading'}</td><td class="n">${r.events}</td><td class="n ${cls(r.ret)}">${r.events?pct(r.ret):'–'}</td><td class="n">${r.events?Math.round(r.win*100)+'%':'–'}</td><td class="n ${cls(r.pnl)}">${r.events?money(r.pnl):'–'}</td><td class="n ${cls(t.ret)}">${t.ret!=null?pct(t.ret):'–'}</td><td class="n">${t.win!=null?Math.round(t.win*100)+'%':'–'}</td></tr>`}).join('')+'</tbody>';
 
+  const st=D.stopped;$('stoppedNote').textContent=st&&st.events?`Only 15-minute markets have been traded since ${st.since}. The ${st.events} settled events in stopped types (${money(st.pnl)}) are left out of the totals above.`:'';
   renderEvents();
   $('fills').innerHTML=D.recent_fills.length?'<thead><tr><th>Time</th><th>Market</th><th class="n">Bid</th><th class="n">Contracts</th></tr></thead><tbody>'+
     D.recent_fills.slice(0,25).map(f=>`<tr><td>${esc(when(f.ts))}</td><td>${esc(f.name)}<span class="sub">${esc(f.side.toUpperCase())} · ${esc(f.sub||f.ticker)}</span></td><td class="n">${Math.round(f.price*100)}¢</td><td class="n">${(+f.qty).toFixed(2)}</td></tr>`).join('')+'</tbody>'
