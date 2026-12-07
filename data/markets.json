@@ -110,8 +110,20 @@
  "KXBRENT15M-26DEC070400-00": {
   "close_ts": 1796634000.0,
   "event": "KXBRENT15M-26DEC070400",
+  "expiration_value": "93.37",
+  "result": "yes",
   "series": "KXBRENT15M",
+  "settled_at": 1796634019.023468,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $93.10",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC070530-30": {
+  "close_ts": 1796639400.0,
+  "event": "KXBRENT15M-26DEC070530",
+  "series": "KXBRENT15M",
+  "sub_no": "Target price: TBD",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -2049,7 +2061,12 @@
  "KXNATGAS15M-26DEC070400-00": {
   "close_ts": 1796634000.0,
   "event": "KXNATGAS15M-26DEC070400",
+  "expiration_value": "3.49843",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1796634019.025502,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3.48800",
   "title": "Natural Gas price up in next 15 mins?"
  },
@@ -2491,7 +2508,12 @@
  "KXPLATINUM15M-26DEC070400-00": {
   "close_ts": 1796634000.0,
   "event": "KXPLATINUM15M-26DEC070400",
+  "expiration_value": "1396.054",
+  "result": "no",
   "series": "KXPLATINUM15M",
+  "settled_at": 1796634019.026813,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $1,399.435",
   "title": "Platinum price up in next 15 mins?"
  },
@@ -3572,8 +3594,20 @@
  "KXWTI15M-26DEC070400-00": {
   "close_ts": 1796634000.0,
   "event": "KXWTI15M-26DEC070400",
+  "expiration_value": "84.76",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1796634019.022804,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $84.59",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC070530-30": {
+  "close_ts": 1796639400.0,
+  "event": "KXWTI15M-26DEC070530",
+  "series": "KXWTI15M",
+  "sub_no": "Target price: TBD",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
