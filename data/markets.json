@@ -167,13 +167,6 @@
   "sub_yes": "Target Price: $92.19",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
- "KXBRENT15M-26DEC071145-45": {
-  "close_ts": 1796661900.0,
-  "event": "KXBRENT15M-26DEC071145",
-  "series": "KXBRENT15M",
-  "sub_no": "Target price: TBD",
-  "title": "Brent Crude Oil price up in next 15 mins?"
- },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -333,8 +326,13 @@
  "KXCOPPER15M-26DEC071145-45": {
   "close_ts": 1796661900.0,
   "event": "KXCOPPER15M-26DEC071145",
+  "expiration_value": "5.55850",
+  "result": "no",
   "series": "KXCOPPER15M",
+  "settled_at": 1796661919.03308,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $5.56150",
   "title": "Copper price up in next 15 mins?"
  },
  "KXCOPPERW-26DEC0417-T5.56": {
@@ -2233,13 +2231,6 @@
   "sub_yes": "Target Price: $3.49953",
   "title": "Natural Gas price up in next 15 mins?"
  },
- "KXNATGAS15M-26DEC071145-45": {
-  "close_ts": 1796661900.0,
-  "event": "KXNATGAS15M-26DEC071145",
-  "series": "KXNATGAS15M",
-  "sub_yes": "Target Price: $3.47940",
-  "title": "Natural Gas price up in next 15 mins?"
- },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
@@ -2603,8 +2594,11 @@
  "KXPJMDOMW-27NOV26-T55": {
   "close_ts": 1796421540.0,
   "event": "KXPJMDOMW-27NOV26",
+  "expiration_value": "57.41",
+  "result": "yes",
   "series": "KXPJMDOMW",
-  "status": "closed",
+  "settled_at": 1796665493.5245783,
+  "status": "determined",
   "sub_no": "Above $55/MWh",
   "sub_yes": "Above $55/MWh",
   "title": "PJM Dominion Hub average power price above $55/MWh, Week 49?"
@@ -2612,8 +2606,11 @@
  "KXPJMDOMW-27NOV26-T70": {
   "close_ts": 1796421540.0,
   "event": "KXPJMDOMW-27NOV26",
+  "expiration_value": "57.41",
+  "result": "no",
   "series": "KXPJMDOMW",
-  "status": "closed",
+  "settled_at": 1796665493.5246227,
+  "status": "determined",
   "sub_no": "Above $70/MWh",
   "sub_yes": "Above $70/MWh",
   "title": "PJM Dominion Hub average power price above $70/MWh, Week 49?"
@@ -2621,8 +2618,11 @@
  "KXPJMWESTW-27NOV26-T60": {
   "close_ts": 1796421540.0,
   "event": "KXPJMWESTW-27NOV26",
+  "expiration_value": "57.57",
+  "result": "no",
   "series": "KXPJMWESTW",
-  "status": "closed",
+  "settled_at": 1796665493.524584,
+  "status": "determined",
   "sub_no": "Above $60/MWh",
   "sub_yes": "Above $60/MWh",
   "title": "PJM Western Hub average power price above $60/MWh, Week 49?"
@@ -3884,8 +3884,13 @@
  "KXWTI15M-26DEC071145-45": {
   "close_ts": 1796661900.0,
   "event": "KXWTI15M-26DEC071145",
+  "expiration_value": "82.24",
+  "result": "no",
   "series": "KXWTI15M",
+  "settled_at": 1796661919.030967,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $82.40",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
