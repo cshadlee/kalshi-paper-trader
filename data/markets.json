@@ -335,6 +335,13 @@
   "sub_yes": "Target Price: $5.56150",
   "title": "Copper price up in next 15 mins?"
  },
+ "KXCOPPER15M-26DEC071400-00": {
+  "close_ts": 1796670000.0,
+  "event": "KXCOPPER15M-26DEC071400",
+  "series": "KXCOPPER15M",
+  "sub_no": "Target Price: $5.56700",
+  "title": "Copper price up in next 15 mins?"
+ },
  "KXCOPPERW-26DEC0417-T5.56": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
@@ -573,6 +580,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3,757.81",
+  "title": "Gold price up in next 15 mins?"
+ },
+ "KXGOLD15M-26DEC071400-00": {
+  "close_ts": 1796670000.0,
+  "event": "KXGOLD15M-26DEC071400",
+  "series": "KXGOLD15M",
+  "sub_no": "Target price: TBD",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -2735,6 +2749,13 @@
   "sub_yes": "Target Price: $1,373.285",
   "title": "Platinum price up in next 15 mins?"
  },
+ "KXPLATINUM15M-26DEC071400-00": {
+  "close_ts": 1796670000.0,
+  "event": "KXPLATINUM15M-26DEC071400",
+  "series": "KXPLATINUM15M",
+  "sub_no": "Target Price: $1,367.150",
+  "title": "Platinum price up in next 15 mins?"
+ },
  "KXPLATINUMH-26DEC0320-T1360.49": {
   "close_ts": 1796346000.0,
   "event": "KXPLATINUMH-26DEC0320",
@@ -2877,6 +2898,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $45.100",
+  "title": "Silver price up in next 15 mins?"
+ },
+ "KXSILVER15M-26DEC071400-00": {
+  "close_ts": 1796670000.0,
+  "event": "KXSILVER15M-26DEC071400",
+  "series": "KXSILVER15M",
+  "sub_no": "Target Price: $45.080",
   "title": "Silver price up in next 15 mins?"
  },
  "KXSILVERH-26DEC0320-T45.899": {
@@ -3602,8 +3630,11 @@
  "KXWTI-26DEC0414-T79.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804396,
+  "status": "determined",
   "sub_no": "Above $79.99",
   "sub_yes": "Above $79.99",
   "title": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 4, 2026?"
@@ -3611,8 +3642,11 @@
  "KXWTI-26DEC0414-T80.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804477,
+  "status": "determined",
   "sub_no": "Above $80.49",
   "sub_yes": "Above $80.49",
   "title": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 4, 2026?"
@@ -3620,8 +3654,11 @@
  "KXWTI-26DEC0414-T80.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804515,
+  "status": "determined",
   "sub_no": "Above $80.99",
   "sub_yes": "Above $80.99",
   "title": "Will the WTI crude oil settlement price be above 80.99 USD/Bbl on Dec 4, 2026?"
@@ -3629,8 +3666,11 @@
  "KXWTI-26DEC0414-T81.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.280454,
+  "status": "determined",
   "sub_no": "Above $81.49",
   "sub_yes": "Above $81.49",
   "title": "Will the WTI crude oil settlement price be above 81.49 USD/Bbl on Dec 4, 2026?"
@@ -3638,8 +3678,11 @@
  "KXWTI-26DEC0414-T81.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804556,
+  "status": "determined",
   "sub_no": "Above $81.99",
   "sub_yes": "Above $81.99",
   "title": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 4, 2026?"
@@ -3647,8 +3690,11 @@
  "KXWTI-26DEC0414-T82.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804573,
+  "status": "determined",
   "sub_no": "Above $82.49",
   "sub_yes": "Above $82.49",
   "title": "Will the WTI crude oil settlement price be above 82.49 USD/Bbl on Dec 4, 2026?"
@@ -3656,8 +3702,11 @@
  "KXWTI-26DEC0414-T82.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "yes",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804663,
+  "status": "determined",
   "sub_no": "Above $82.99",
   "sub_yes": "Above $82.99",
   "title": "Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Dec 4, 2026?"
@@ -3665,8 +3714,11 @@
  "KXWTI-26DEC0414-T83.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804587,
+  "status": "determined",
   "sub_no": "Above $83.49",
   "sub_yes": "Above $83.49",
   "title": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 4, 2026?"
@@ -3674,8 +3726,11 @@
  "KXWTI-26DEC0414-T83.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804677,
+  "status": "determined",
   "sub_no": "Above $83.99",
   "sub_yes": "Above $83.99",
   "title": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 4, 2026?"
@@ -3683,8 +3738,11 @@
  "KXWTI-26DEC0414-T84.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804601,
+  "status": "determined",
   "sub_no": "Above $84.49",
   "sub_yes": "Above $84.49",
   "title": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 4, 2026?"
@@ -3692,8 +3750,11 @@
  "KXWTI-26DEC0414-T84.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804615,
+  "status": "determined",
   "sub_no": "Above $84.99",
   "sub_yes": "Above $84.99",
   "title": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 4, 2026?"
@@ -3701,8 +3762,11 @@
  "KXWTI-26DEC0414-T85.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804632,
+  "status": "determined",
   "sub_no": "Above $85.49",
   "sub_yes": "Above $85.49",
   "title": "Will the WTI crude oil settlement price be above 85.49 USD/Bbl on Dec 4, 2026?"
@@ -3710,8 +3774,11 @@
  "KXWTI-26DEC0414-T86.49": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804651,
+  "status": "determined",
   "sub_no": "Above $86.49",
   "sub_yes": "Above $86.49",
   "title": "Will the WTI crude oil settlement price be above 86.49 USD/Bbl on Dec 4, 2026?"
@@ -3719,8 +3786,11 @@
  "KXWTI-26DEC0414-T86.99": {
   "close_ts": 1796412600.0,
   "event": "KXWTI-26DEC0414",
+  "expiration_value": "83.15",
+  "result": "no",
   "series": "KXWTI",
-  "status": "closed",
+  "settled_at": 1796669260.2804694,
+  "status": "determined",
   "sub_no": "Above $86.99",
   "sub_yes": "Above $86.99",
   "title": "Will the WTI crude oil settlement price be above 86.99 USD/Bbl on Dec 4, 2026?"
