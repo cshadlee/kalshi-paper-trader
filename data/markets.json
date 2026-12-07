@@ -86,8 +86,20 @@
  "KXBRENT15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXBRENT15M-26DEC062100",
+  "expiration_value": "92.58",
+  "result": "no",
   "series": "KXBRENT15M",
+  "settled_at": 1796608819.180881,
+  "status": "finalized",
   "sub_no": "Target Price: $92.60",
+  "sub_yes": "Target Price: $92.60",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC062200-00": {
+  "close_ts": 1796612400.0,
+  "event": "KXBRENT15M-26DEC062200",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $92.85",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -369,8 +381,20 @@
  "KXGOLD15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXGOLD15M-26DEC062100",
+  "expiration_value": "3766.98",
+  "result": "yes",
   "series": "KXGOLD15M",
+  "settled_at": 1796608819.175301,
+  "status": "finalized",
+  "sub_no": "Target Price: $3,755.80",
   "sub_yes": "Target Price: $3,755.80",
+  "title": "Gold price up in next 15 mins?"
+ },
+ "KXGOLD15M-26DEC062200-00": {
+  "close_ts": 1796612400.0,
+  "event": "KXGOLD15M-26DEC062200",
+  "series": "KXGOLD15M",
+  "sub_yes": "Target Price: $3,767.78",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -1960,7 +1984,12 @@
  "KXNATGAS15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXNATGAS15M-26DEC062100",
+  "expiration_value": "3.51051",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1796608819.184348,
+  "status": "finalized",
+  "sub_no": "Target Price: $3.50652",
   "sub_yes": "Target Price: $3.50652",
   "title": "Natural Gas price up in next 15 mins?"
  },
@@ -2070,6 +2099,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $973.137",
+  "title": "Palladium price up in next 15 mins?"
+ },
+ "KXPALLADIUM15M-26DEC062200-00": {
+  "close_ts": 1796612400.0,
+  "event": "KXPALLADIUM15M-26DEC062200",
+  "series": "KXPALLADIUM15M",
+  "sub_yes": "Target Price: $977.674",
   "title": "Palladium price up in next 15 mins?"
  },
  "KXPALLADIUMH-26DEC0320-T949.99": {
@@ -2330,8 +2366,20 @@
  "KXPLATINUM15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXPLATINUM15M-26DEC062100",
+  "expiration_value": "1387.485",
+  "result": "yes",
   "series": "KXPLATINUM15M",
+  "settled_at": 1796608819.186317,
+  "status": "finalized",
+  "sub_no": "Target Price: $1,382.502",
   "sub_yes": "Target Price: $1,382.502",
+  "title": "Platinum price up in next 15 mins?"
+ },
+ "KXPLATINUM15M-26DEC062200-00": {
+  "close_ts": 1796612400.0,
+  "event": "KXPLATINUM15M-26DEC062200",
+  "series": "KXPLATINUM15M",
+  "sub_no": "Target price: TBD",
   "title": "Platinum price up in next 15 mins?"
  },
  "KXPLATINUMH-26DEC0320-T1360.49": {
@@ -2433,7 +2481,12 @@
  "KXSILVER15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXSILVER15M-26DEC062100",
+  "expiration_value": "46.141",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1796608819.176802,
+  "status": "finalized",
+  "sub_no": "Target Price: $45.923",
   "sub_yes": "Target Price: $45.923",
   "title": "Silver price up in next 15 mins?"
  },
@@ -3370,8 +3423,20 @@
  "KXWTI15M-26DEC062100-00": {
   "close_ts": 1796608800.0,
   "event": "KXWTI15M-26DEC062100",
+  "expiration_value": "83.95",
+  "result": "no",
   "series": "KXWTI15M",
+  "settled_at": 1796608819.180146,
+  "status": "finalized",
   "sub_no": "Target Price: $84.01",
+  "sub_yes": "Target Price: $84.01",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC062200-00": {
+  "close_ts": 1796612400.0,
+  "event": "KXWTI15M-26DEC062200",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $84.17",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
