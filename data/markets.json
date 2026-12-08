@@ -170,8 +170,20 @@
  "KXBRENT15M-26DEC071900-00": {
   "close_ts": 1796688000.0,
   "event": "KXBRENT15M-26DEC071900",
+  "expiration_value": "88.90",
+  "result": "yes",
   "series": "KXBRENT15M",
+  "settled_at": 1796688019.034561,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $88.89",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXBRENT15M-26DEC072015",
+  "series": "KXBRENT15M",
+  "sub_no": "Target price: TBD",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -645,8 +657,20 @@
  "KXGOLD15M-26DEC071900-00": {
   "close_ts": 1796688000.0,
   "event": "KXGOLD15M-26DEC071900",
+  "expiration_value": "3777.96",
+  "result": "yes",
   "series": "KXGOLD15M",
+  "settled_at": 1796688019.029306,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3,777.34",
+  "title": "Gold price up in next 15 mins?"
+ },
+ "KXGOLD15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXGOLD15M-26DEC072015",
+  "series": "KXGOLD15M",
+  "sub_yes": "Target Price: $3,762.67",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -2329,6 +2353,13 @@
   "sub_yes": "Target Price: $3.40088",
   "title": "Natural Gas price up in next 15 mins?"
  },
+ "KXNATGAS15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXNATGAS15M-26DEC072015",
+  "series": "KXNATGAS15M",
+  "sub_no": "Target price: TBD",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
@@ -2512,8 +2543,20 @@
  "KXPALLADIUM15M-26DEC071900-00": {
   "close_ts": 1796688000.0,
   "event": "KXPALLADIUM15M-26DEC071900",
+  "expiration_value": "960.417",
+  "result": "no",
   "series": "KXPALLADIUM15M",
+  "settled_at": 1796688019.038658,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $960.437",
+  "title": "Palladium price up in next 15 mins?"
+ },
+ "KXPALLADIUM15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXPALLADIUM15M-26DEC072015",
+  "series": "KXPALLADIUM15M",
+  "sub_yes": "Target Price: $955.017",
   "title": "Palladium price up in next 15 mins?"
  },
  "KXPALLADIUMH-26DEC0320-T949.99": {
@@ -2879,8 +2922,20 @@
  "KXPLATINUM15M-26DEC071900-00": {
   "close_ts": 1796688000.0,
   "event": "KXPLATINUM15M-26DEC071900",
+  "expiration_value": "1375.375",
+  "result": "no",
   "series": "KXPLATINUM15M",
+  "settled_at": 1796688019.039451,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $1,377.361",
+  "title": "Platinum price up in next 15 mins?"
+ },
+ "KXPLATINUM15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXPLATINUM15M-26DEC072015",
+  "series": "KXPLATINUM15M",
+  "sub_yes": "Target Price: $1,372.315",
   "title": "Platinum price up in next 15 mins?"
  },
  "KXPLATINUMH-26DEC0320-T1360.49": {
@@ -3049,6 +3104,13 @@
   "status": "finalized",
   "sub_no": "Target Price: $45.350",
   "sub_yes": "Target Price: $45.350",
+  "title": "Silver price up in next 15 mins?"
+ },
+ "KXSILVER15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXSILVER15M-26DEC072015",
+  "series": "KXSILVER15M",
+  "sub_yes": "Target Price: $45.148",
   "title": "Silver price up in next 15 mins?"
  },
  "KXSILVERH-26DEC0320-T45.899": {
@@ -4122,8 +4184,20 @@
  "KXWTI15M-26DEC071900-00": {
   "close_ts": 1796688000.0,
   "event": "KXWTI15M-26DEC071900",
+  "expiration_value": "80.97",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1796688019.032826,
+  "status": "finalized",
+  "sub_no": "Target Price: $80.93",
   "sub_yes": "Target Price: $80.93",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC072015-15": {
+  "close_ts": 1796692500.0,
+  "event": "KXWTI15M-26DEC072015",
+  "series": "KXWTI15M",
+  "sub_no": "Target price: TBD",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
