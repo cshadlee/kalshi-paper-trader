@@ -422,7 +422,12 @@
  "KXCOPPER15M-26DEC081000-00": {
   "close_ts": 1796742000.0,
   "event": "KXCOPPER15M-26DEC081000",
+  "expiration_value": "5.57750",
+  "result": "yes",
   "series": "KXCOPPER15M",
+  "settled_at": 1796742019.023103,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $5.57747",
   "title": "Copper price up in next 15 mins?"
  },
@@ -2421,8 +2426,20 @@
  "KXNATGAS15M-26DEC081000-00": {
   "close_ts": 1796742000.0,
   "event": "KXNATGAS15M-26DEC081000",
+  "expiration_value": "3.49973",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1796742019.024306,
+  "status": "finalized",
+  "sub_no": "Target Price: $3.49275",
   "sub_yes": "Target Price: $3.49275",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
+ "KXNATGAS15M-26DEC082030-30": {
+  "close_ts": 1796779800.0,
+  "event": "KXNATGAS15M-26DEC082030",
+  "series": "KXNATGAS15M",
+  "sub_no": "Target price: TBD",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
@@ -2632,7 +2649,12 @@
  "KXPALLADIUM15M-26DEC081000-00": {
   "close_ts": 1796742000.0,
   "event": "KXPALLADIUM15M-26DEC081000",
+  "expiration_value": "946.175",
+  "result": "yes",
   "series": "KXPALLADIUM15M",
+  "settled_at": 1796742019.025911,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $946.134",
   "title": "Palladium price up in next 15 mins?"
  },
@@ -3023,7 +3045,12 @@
  "KXPLATINUM15M-26DEC081000-00": {
   "close_ts": 1796742000.0,
   "event": "KXPLATINUM15M-26DEC081000",
+  "expiration_value": "1357.459",
+  "result": "no",
   "series": "KXPLATINUM15M",
+  "settled_at": 1796742019.026843,
+  "status": "finalized",
+  "sub_no": "Target Price: $1,358.175",
   "sub_yes": "Target Price: $1,358.175",
   "title": "Platinum price up in next 15 mins?"
  },
@@ -3222,7 +3249,12 @@
  "KXSILVER15M-26DEC081000-00": {
   "close_ts": 1796742000.0,
   "event": "KXSILVER15M-26DEC081000",
+  "expiration_value": "45.400",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1796742019.018389,
+  "status": "finalized",
+  "sub_no": "Target Price: $45.359",
   "sub_yes": "Target Price: $45.359",
   "title": "Silver price up in next 15 mins?"
  },
