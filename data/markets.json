@@ -206,8 +206,20 @@
  "KXBRENT15M-26DEC092345-45": {
   "close_ts": 1796877900.0,
   "event": "KXBRENT15M-26DEC092345",
+  "expiration_value": "88.71",
+  "result": "yes",
   "series": "KXBRENT15M",
+  "settled_at": 1796877921.022864,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $88.56",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC101530-30": {
+  "close_ts": 1796934600.0,
+  "event": "KXBRENT15M-26DEC101530",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $88.64",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -729,7 +741,12 @@
  "KXGOLD15M-26DEC092345-45": {
   "close_ts": 1796877900.0,
   "event": "KXGOLD15M-26DEC092345",
+  "expiration_value": "3790.04",
+  "result": "yes",
   "series": "KXGOLD15M",
+  "settled_at": 1796877921.036406,
+  "status": "finalized",
+  "sub_no": "Target Price: $3,785.39",
   "sub_yes": "Target Price: $3,785.39",
   "title": "Gold price up in next 15 mins?"
  },
@@ -3280,7 +3297,12 @@
  "KXSILVER15M-26DEC092345-45": {
   "close_ts": 1796877900.0,
   "event": "KXSILVER15M-26DEC092345",
+  "expiration_value": "45.720",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1796877921.019789,
+  "status": "finalized",
+  "sub_no": "Target Price: $45.626",
   "sub_yes": "Target Price: $45.626",
   "title": "Silver price up in next 15 mins?"
  },
@@ -4379,8 +4401,20 @@
  "KXWTI15M-26DEC092345-45": {
   "close_ts": 1796877900.0,
   "event": "KXWTI15M-26DEC092345",
+  "expiration_value": "81.58",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1796877921.022284,
+  "status": "finalized",
+  "sub_no": "Target Price: $81.43",
   "sub_yes": "Target Price: $81.43",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC101530-30": {
+  "close_ts": 1796934600.0,
+  "event": "KXWTI15M-26DEC101530",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $81.24",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
