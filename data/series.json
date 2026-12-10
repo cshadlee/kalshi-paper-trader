@@ -47,6 +47,22 @@
   "frequency": "daily",
   "title": "Brent Oil Daily"
  },
+ "KXBRENTHIGHM": {
+  "frequency": "monthly",
+  "title": "Brent crude monthly high"
+ },
+ "KXBRENTHIGHY": {
+  "frequency": "annual",
+  "title": "Brent crude annual high"
+ },
+ "KXBRENTLOWM": {
+  "frequency": "monthly",
+  "title": "Brent crude monthly low"
+ },
+ "KXBRENTLOWY": {
+  "frequency": "annual",
+  "title": "Brent crude annual low"
+ },
  "KXBRENTMON": {
   "frequency": "monthly",
   "title": "Brent Monthly"
@@ -122,6 +138,22 @@
  "KXCOPPEREVENT": {
   "frequency": "custom",
   "title": "Copper after economic events"
+ },
+ "KXCOPPERHIGHM": {
+  "frequency": "monthly",
+  "title": "Copper monthly high"
+ },
+ "KXCOPPERHIGHY": {
+  "frequency": "annual",
+  "title": "Copper annual high"
+ },
+ "KXCOPPERLOWM": {
+  "frequency": "monthly",
+  "title": "Copper monthly low"
+ },
+ "KXCOPPERLOWY": {
+  "frequency": "annual",
+  "title": "Copper annual low"
  },
  "KXCOPPERMON": {
   "frequency": "monthly",
@@ -211,6 +243,22 @@
   "frequency": "hourly",
   "title": "Gold Hourly"
  },
+ "KXGOLDHIGHM": {
+  "frequency": "monthly",
+  "title": "Gold monthly high"
+ },
+ "KXGOLDHIGHY": {
+  "frequency": "annual",
+  "title": "Gold annual high"
+ },
+ "KXGOLDLOWM": {
+  "frequency": "monthly",
+  "title": "Gold monthly low"
+ },
+ "KXGOLDLOWY": {
+  "frequency": "annual",
+  "title": "Gold annual low"
+ },
  "KXGOLDMON": {
   "frequency": "monthly",
   "title": "Gold Monthly Price"
@@ -271,6 +319,22 @@
   "frequency": "daily",
   "title": "Natural Gas Daily"
  },
+ "KXNATGASHIGHM": {
+  "frequency": "monthly",
+  "title": "Natural gas monthly high"
+ },
+ "KXNATGASHIGHY": {
+  "frequency": "annual",
+  "title": "Natural gas annual high"
+ },
+ "KXNATGASLOWM": {
+  "frequency": "monthly",
+  "title": "Natural gas monthly low"
+ },
+ "KXNATGASLOWY": {
+  "frequency": "annual",
+  "title": "Natural gas annual low"
+ },
  "KXNATGASMON": {
   "frequency": "monthly",
   "title": "Natural Gas Monthly"
@@ -307,6 +371,22 @@
   "frequency": "hourly",
   "title": "Palladium Hourly"
  },
+ "KXPALLADIUMHIGHM": {
+  "frequency": "monthly",
+  "title": "Palladium monthly high"
+ },
+ "KXPALLADIUMHIGHY": {
+  "frequency": "annual",
+  "title": "Palladium annual high"
+ },
+ "KXPALLADIUMLOWM": {
+  "frequency": "monthly",
+  "title": "Palladium monthly low"
+ },
+ "KXPALLADIUMLOWY": {
+  "frequency": "annual",
+  "title": "Palladium annual low"
+ },
  "KXPJMAEPDAYM": {
   "frequency": "monthly",
   "title": "PJM AEP-Dayton Hub monthly power price"
@@ -339,6 +419,22 @@
   "frequency": "hourly",
   "title": "Platinum Hourly"
  },
+ "KXPLATINUMHIGHM": {
+  "frequency": "monthly",
+  "title": "Platinum monthly high"
+ },
+ "KXPLATINUMHIGHY": {
+  "frequency": "annual",
+  "title": "Platinum annual high"
+ },
+ "KXPLATINUMLOWM": {
+  "frequency": "monthly",
+  "title": "Platinum monthly low"
+ },
+ "KXPLATINUMLOWY": {
+  "frequency": "annual",
+  "title": "Platinum annual low"
+ },
  "KXSELECTEDHAM": {
   "frequency": "custom",
   "title": "USDA 23\u201327 lb selected ham price"
@@ -358,6 +454,22 @@
  "KXSILVERH": {
   "frequency": "hourly",
   "title": "Silver Hourly"
+ },
+ "KXSILVERHIGHM": {
+  "frequency": "monthly",
+  "title": "Silver monthly high"
+ },
+ "KXSILVERHIGHY": {
+  "frequency": "annual",
+  "title": "Silver annual high"
+ },
+ "KXSILVERLOWM": {
+  "frequency": "monthly",
+  "title": "Silver monthly low"
+ },
+ "KXSILVERLOWY": {
+  "frequency": "annual",
+  "title": "Silver annual low"
  },
  "KXSILVERMON": {
   "frequency": "monthly",
@@ -429,7 +541,15 @@
  },
  "KXWHENGOLD": {
   "frequency": "one_off",
-  "title": "When will Gold hit price"
+  "title": "When will gold rise above a price?"
+ },
+ "KXWHENPYTHWTI": {
+  "frequency": "one_off",
+  "title": "When will WTI oil rise above a price?"
+ },
+ "KXWHENSILVER": {
+  "frequency": "one_off",
+  "title": "When will silver rise above a price?"
  },
  "KXWHENWTI": {
   "frequency": "one_off",
@@ -459,6 +579,22 @@
   "frequency": "hourly",
   "title": "WTI Hourly"
  },
+ "KXWTIHIGHM": {
+  "frequency": "monthly",
+  "title": "WTI crude monthly high"
+ },
+ "KXWTIHIGHY": {
+  "frequency": "annual",
+  "title": "WTI crude annual high"
+ },
+ "KXWTILOWM": {
+  "frequency": "monthly",
+  "title": "WTI crude monthly low"
+ },
+ "KXWTILOWY": {
+  "frequency": "annual",
+  "title": "WTI crude annual low"
+ },
  "KXWTIMAX": {
   "frequency": "annual",
   "title": "WTI oil high"
@@ -487,5 +623,5 @@
   "frequency": "one_off",
   "title": "WTI When"
  },
- "_fetched": 1796822957.8436706
+ "_fetched": 1796877067.2623725
 }
