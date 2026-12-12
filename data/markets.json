@@ -230,7 +230,12 @@
  "KXBRENT15M-26DEC112300-00": {
   "close_ts": 1797048000.0,
   "event": "KXBRENT15M-26DEC112300",
+  "expiration_value": "83.00",
+  "result": "yes",
   "series": "KXBRENT15M",
+  "settled_at": 1797048015.583666,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $82.98",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
