@@ -55,6 +55,10 @@
   "frequency": "annual",
   "title": "Brent crude annual high"
  },
+ "KXBRENTHIT": {
+  "frequency": "custom",
+  "title": "Which Brent oil price will be hit first?"
+ },
  "KXBRENTLOWM": {
   "frequency": "monthly",
   "title": "Brent crude monthly low"
@@ -66,6 +70,10 @@
  "KXBRENTMON": {
   "frequency": "monthly",
   "title": "Brent Monthly"
+ },
+ "KXBRENTTHRESHOLD": {
+  "frequency": "daily",
+  "title": "Brent daily thresholds"
  },
  "KXBRENTW": {
   "frequency": "weekly",
@@ -251,6 +259,10 @@
   "frequency": "annual",
   "title": "Gold annual high"
  },
+ "KXGOLDHIT": {
+  "frequency": "custom",
+  "title": "Which gold price will be hit first?"
+ },
  "KXGOLDLOWM": {
   "frequency": "monthly",
   "title": "Gold monthly low"
@@ -262,6 +274,10 @@
  "KXGOLDMON": {
   "frequency": "monthly",
   "title": "Gold Monthly Price"
+ },
+ "KXGOLDTHRESHOLD": {
+  "frequency": "daily",
+  "title": "Gold daily thresholds"
  },
  "KXGOLDW": {
   "frequency": "weekly",
@@ -463,6 +479,10 @@
   "frequency": "annual",
   "title": "Silver annual high"
  },
+ "KXSILVERHIT": {
+  "frequency": "custom",
+  "title": "Which silver price will be hit first?"
+ },
  "KXSILVERLOWM": {
   "frequency": "monthly",
   "title": "Silver monthly low"
@@ -474,6 +494,10 @@
  "KXSILVERMON": {
   "frequency": "monthly",
   "title": "Silver Monthly Price"
+ },
+ "KXSILVERTHRESHOLD": {
+  "frequency": "daily",
+  "title": "Silver daily thresholds"
  },
  "KXSILVERW": {
   "frequency": "weekly",
@@ -543,6 +567,10 @@
   "frequency": "one_off",
   "title": "When will gold rise above a price?"
  },
+ "KXWHENGOLDHIT": {
+  "frequency": "one_off",
+  "title": "When will gold hit a price?"
+ },
  "KXWHENPYTHWTI": {
   "frequency": "one_off",
   "title": "When will WTI oil rise above a price?"
@@ -551,9 +579,17 @@
   "frequency": "one_off",
   "title": "When will silver rise above a price?"
  },
+ "KXWHENSILVERHIT": {
+  "frequency": "one_off",
+  "title": "When will silver hit a price?"
+ },
  "KXWHENWTI": {
   "frequency": "one_off",
   "title": "When will WTI hit price"
+ },
+ "KXWHENWTIHIT": {
+  "frequency": "one_off",
+  "title": "When will WTI oil hit a price?"
  },
  "KXWTI": {
   "frequency": "daily",
@@ -587,6 +623,10 @@
   "frequency": "annual",
   "title": "WTI crude annual high"
  },
+ "KXWTIHIT": {
+  "frequency": "custom",
+  "title": "Which WTI oil price will be hit first?"
+ },
  "KXWTILOWM": {
   "frequency": "monthly",
   "title": "WTI crude monthly low"
@@ -615,6 +655,10 @@
   "frequency": "monthly",
   "title": "WTI oil monthly"
  },
+ "KXWTITHRESHOLD": {
+  "frequency": "daily",
+  "title": "WTI daily thresholds"
+ },
  "KXWTIW": {
   "frequency": "weekly",
   "title": "WTI oil weekly range"
@@ -623,5 +667,5 @@
   "frequency": "one_off",
   "title": "WTI When"
  },
- "_fetched": 1797255325.3858244
+ "_fetched": 1797332396.4063163
 }
