@@ -251,6 +251,13 @@
   "sub_yes": "Target Price: $83.87",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-26DEC161100-00": {
+  "close_ts": 1797436800.0,
+  "event": "KXBRENT15M-26DEC161100",
+  "series": "KXBRENT15M",
+  "sub_no": "Target price: TBD",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -513,6 +520,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $5.37600",
+  "title": "Copper price up in next 15 mins?"
+ },
+ "KXCOPPER15M-26DEC161100-00": {
+  "close_ts": 1797436800.0,
+  "event": "KXCOPPER15M-26DEC161100",
+  "series": "KXCOPPER15M",
+  "sub_yes": "Target Price: $5.30025",
   "title": "Copper price up in next 15 mins?"
  },
  "KXCOPPERW-26DEC0417-T5.56": {
@@ -837,6 +851,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3,735.86",
+  "title": "Gold price up in next 15 mins?"
+ },
+ "KXGOLD15M-26DEC161100-00": {
+  "close_ts": 1797436800.0,
+  "event": "KXGOLD15M-26DEC161100",
+  "series": "KXGOLD15M",
+  "sub_no": "Target price: TBD",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -4605,6 +4626,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $77.21",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC161100-00": {
+  "close_ts": 1797436800.0,
+  "event": "KXWTI15M-26DEC161100",
+  "series": "KXWTI15M",
+  "sub_no": "Target price: TBD",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
