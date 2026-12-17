@@ -278,7 +278,12 @@
  "KXBRENT15M-26DEC171130-30": {
   "close_ts": 1797525000.0,
   "event": "KXBRENT15M-26DEC171130",
+  "expiration_value": "87.19",
+  "result": "yes",
   "series": "KXBRENT15M",
+  "settled_at": 1797525018.816007,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $87.13",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
@@ -3549,8 +3554,13 @@
  "KXSILVER15M-26DEC171130-30": {
   "close_ts": 1797525000.0,
   "event": "KXSILVER15M-26DEC171130",
+  "expiration_value": "43.089",
+  "result": "no",
   "series": "KXSILVER15M",
+  "settled_at": 1797525018.810379,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $43.147",
   "title": "Silver price up in next 15 mins?"
  },
  "KXSILVERH-26DEC0320-T45.899": {
@@ -4696,8 +4706,13 @@
  "KXWTI15M-26DEC171130-30": {
   "close_ts": 1797525000.0,
   "event": "KXWTI15M-26DEC171130",
+  "expiration_value": "80.85",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1797525018.813458,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $80.85",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
