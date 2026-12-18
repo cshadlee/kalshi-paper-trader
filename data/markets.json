@@ -578,8 +578,20 @@
  "KXCOPPER15M-26DEC180015-15": {
   "close_ts": 1797570900.0,
   "event": "KXCOPPER15M-26DEC180015",
+  "expiration_value": "5.45650",
+  "result": "yes",
   "series": "KXCOPPER15M",
+  "settled_at": 1797570918.898918,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $5.45400",
+  "title": "Copper price up in next 15 mins?"
+ },
+ "KXCOPPER15M-26DEC180630-30": {
+  "close_ts": 1797593400.0,
+  "event": "KXCOPPER15M-26DEC180630",
+  "series": "KXCOPPER15M",
+  "sub_yes": "Target Price: $5.44250",
   "title": "Copper price up in next 15 mins?"
  },
  "KXCOPPERW-26DEC0417-T5.56": {
@@ -921,8 +933,13 @@
  "KXGOLD15M-26DEC180015-15": {
   "close_ts": 1797570900.0,
   "event": "KXGOLD15M-26DEC180015",
+  "expiration_value": "3675.69",
+  "result": "yes",
   "series": "KXGOLD15M",
+  "settled_at": 1797570918.904208,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $3,672.86",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -2932,8 +2949,13 @@
  "KXPALLADIUM15M-26DEC180015-15": {
   "close_ts": 1797570900.0,
   "event": "KXPALLADIUM15M-26DEC180015",
+  "expiration_value": "916.180",
+  "result": "yes",
   "series": "KXPALLADIUM15M",
+  "settled_at": 1797570918.922025,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $914.887",
   "title": "Palladium price up in next 15 mins?"
  },
  "KXPALLADIUMH-26DEC0320-T949.99": {
@@ -3368,6 +3390,13 @@
   "sub_yes": "Target Price: $1,324.657",
   "title": "Platinum price up in next 15 mins?"
  },
+ "KXPLATINUM15M-26DEC180630-30": {
+  "close_ts": 1797593400.0,
+  "event": "KXPLATINUM15M-26DEC180630",
+  "series": "KXPLATINUM15M",
+  "sub_yes": "Target Price: $1,305.888",
+  "title": "Platinum price up in next 15 mins?"
+ },
  "KXPLATINUMH-26DEC0320-T1360.49": {
   "close_ts": 1796346000.0,
   "event": "KXPLATINUMH-26DEC0320",
@@ -3623,8 +3652,20 @@
  "KXSILVER15M-26DEC180015-15": {
   "close_ts": 1797570900.0,
   "event": "KXSILVER15M-26DEC180015",
+  "expiration_value": "42.734",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1797570918.914303,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $42.720",
+  "title": "Silver price up in next 15 mins?"
+ },
+ "KXSILVER15M-26DEC180630-30": {
+  "close_ts": 1797593400.0,
+  "event": "KXSILVER15M-26DEC180630",
+  "series": "KXSILVER15M",
+  "sub_yes": "Target Price: $42.576",
   "title": "Silver price up in next 15 mins?"
  },
  "KXSILVERH-26DEC0320-T45.899": {
