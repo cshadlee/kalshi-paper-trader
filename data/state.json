@@ -14,85 +14,43 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 114,
+  "cycles": 115,
   "errors": 0,
-  "fills": 2856,
-  "orders_placed": 4910,
+  "fills": 2910,
+  "orders_placed": 4912,
   "requotes": 42,
-  "trade_lookups": 3950
+  "trade_lookups": 3955
  },
- "last_run": 1797627656.7267919,
+ "last_run": 1797640452.5631216,
  "started_at": 1796336867.5170097,
  "working": {
-  "KXBRENT15M-26DEC181615-15": {
-   "close_ts": 1797628500.0,
-   "event": "KXBRENT15M-26DEC181615",
-   "expires_ts": 1797630356.7265506,
-   "last_checked": 1797627656.7265506,
-   "placed_at": 1797627656.7265506,
-   "price": 0.66,
+  "KXBRENT15M-26DEC181945-45": {
+   "close_ts": 1797641100.0,
+   "event": "KXBRENT15M-26DEC181945",
+   "expires_ts": 1797643152.5628326,
+   "last_checked": 1797640452.5628326,
+   "placed_at": 1797640452.5628326,
+   "price": 0.69,
    "queue_ahead": 0.0,
-   "remaining": 303,
+   "remaining": 289,
    "series": "KXBRENT15M",
    "side": "yes",
-   "size": 303,
-   "volume_seen": 214.04
+   "size": 289,
+   "volume_seen": 4082.54
   },
-  "KXCOPPER15M-26DEC181615-15": {
-   "close_ts": 1797628500.0,
-   "event": "KXCOPPER15M-26DEC181615",
-   "expires_ts": 1797630356.7265506,
-   "last_checked": 1797627656.7265506,
-   "placed_at": 1797627656.7265506,
-   "price": 0.79,
-   "queue_ahead": 3383.01,
-   "remaining": 253,
-   "series": "KXCOPPER15M",
+  "KXWTI15M-26DEC181945-45": {
+   "close_ts": 1797641100.0,
+   "event": "KXWTI15M-26DEC181945",
+   "expires_ts": 1797643152.5628326,
+   "last_checked": 1797640452.5628326,
+   "placed_at": 1797640452.5628326,
+   "price": 0.69,
+   "queue_ahead": 0.0,
+   "remaining": 289,
+   "series": "KXWTI15M",
    "side": "yes",
-   "size": 253,
-   "volume_seen": 1075.26
-  },
-  "KXGOLD15M-26DEC181615-15": {
-   "close_ts": 1797628500.0,
-   "event": "KXGOLD15M-26DEC181615",
-   "expires_ts": 1797630356.7265506,
-   "last_checked": 1797627656.7265506,
-   "placed_at": 1797627656.7265506,
-   "price": 0.85,
-   "queue_ahead": 2916.73,
-   "remaining": 235,
-   "series": "KXGOLD15M",
-   "side": "yes",
-   "size": 235,
-   "volume_seen": 39219.82
-  },
-  "KXPALLADIUM15M-26DEC181615-15": {
-   "close_ts": 1797628500.0,
-   "event": "KXPALLADIUM15M-26DEC181615",
-   "expires_ts": 1797630356.7265506,
-   "last_checked": 1797627656.7265506,
-   "placed_at": 1797627656.7265506,
-   "price": 0.75,
-   "queue_ahead": 6.44,
-   "remaining": 266,
-   "series": "KXPALLADIUM15M",
-   "side": "yes",
-   "size": 266,
-   "volume_seen": 749.9
-  },
-  "KXSILVER15M-26DEC181615-15": {
-   "close_ts": 1797628500.0,
-   "event": "KXSILVER15M-26DEC181615",
-   "expires_ts": 1797630356.7265506,
-   "last_checked": 1797627656.7265506,
-   "placed_at": 1797627656.7265506,
-   "price": 0.74,
-   "queue_ahead": 381.86,
-   "remaining": 270,
-   "series": "KXSILVER15M",
-   "side": "yes",
-   "size": 270,
-   "volume_seen": 3831.05
+   "size": 289,
+   "volume_seen": 17286.73
   }
  }
 }
