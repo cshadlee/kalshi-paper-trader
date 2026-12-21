@@ -635,6 +635,13 @@
   "sub_yes": "Target Price: $5.45000",
   "title": "Copper price up in next 15 mins?"
  },
+ "KXCOPPER15M-26DEC202015-15": {
+  "close_ts": 1797815700.0,
+  "event": "KXCOPPER15M-26DEC202015",
+  "series": "KXCOPPER15M",
+  "sub_yes": "Target Price: $5.49500",
+  "title": "Copper price up in next 15 mins?"
+ },
  "KXCOPPERW-26DEC0417-T5.56": {
   "close_ts": 1796421600.0,
   "event": "KXCOPPERW-26DEC0417",
@@ -993,6 +1000,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3,645.94",
+  "title": "Gold price up in next 15 mins?"
+ },
+ "KXGOLD15M-26DEC202015-15": {
+  "close_ts": 1797815700.0,
+  "event": "KXGOLD15M-26DEC202015",
+  "series": "KXGOLD15M",
+  "sub_no": "Target price: TBD",
   "title": "Gold price up in next 15 mins?"
  },
  "KXGOLDEVENT-04DEC260930-T360000": {
@@ -2747,6 +2761,13 @@
   "sub_yes": "Target Price: $3.36551",
   "title": "Natural Gas price up in next 15 mins?"
  },
+ "KXNATGAS15M-26DEC202015-15": {
+  "close_ts": 1797815700.0,
+  "event": "KXNATGAS15M-26DEC202015",
+  "series": "KXNATGAS15M",
+  "sub_no": "Target price: TBD",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
@@ -3033,6 +3054,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $921.811",
+  "title": "Palladium price up in next 15 mins?"
+ },
+ "KXPALLADIUM15M-26DEC202015-15": {
+  "close_ts": 1797815700.0,
+  "event": "KXPALLADIUM15M-26DEC202015",
+  "series": "KXPALLADIUM15M",
+  "sub_no": "Target price: TBD",
   "title": "Palladium price up in next 15 mins?"
  },
  "KXPALLADIUMH-26DEC0320-T949.99": {
@@ -4952,6 +4980,13 @@
   "settled_at": 1797641118.80086,
   "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $80.91",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC202015-15": {
+  "close_ts": 1797815700.0,
+  "event": "KXWTI15M-26DEC202015",
+  "series": "KXWTI15M",
   "sub_yes": "Target Price: $80.91",
   "title": "WTI Oil price up in next 15 mins?"
  },
