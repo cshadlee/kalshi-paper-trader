@@ -126,3 +126,4 @@
 {"commodity_markets": 954, "errors": [], "events_quoted": 5, "new_fills": 0, "qualifying": 5, "secs": 2.4, "settled": 0, "ts": 1797815260, "working": 5}
 {"commodity_markets": 956, "errors": [], "events_quoted": 4, "new_fills": 45, "qualifying": 4, "secs": 4.9, "settled": 5, "ts": 1797837535, "working": 4}
 {"commodity_markets": 966, "errors": [], "events_quoted": 7, "new_fills": 59, "qualifying": 7, "secs": 3.8, "settled": 3, "ts": 1797872769, "working": 7}
+{"commodity_markets": 958, "errors": [], "events_quoted": 5, "new_fills": 80, "qualifying": 5, "secs": 6.6, "settled": 6, "ts": 1797896196, "working": 5}
