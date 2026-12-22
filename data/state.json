@@ -14,57 +14,14 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 130,
+  "cycles": 131,
   "errors": 0,
-  "fills": 3200,
+  "fills": 3237,
   "orders_placed": 4936,
   "requotes": 42,
-  "trade_lookups": 3978
+  "trade_lookups": 3981
  },
- "last_run": 1797913133.9545834,
+ "last_run": 1797940757.116867,
  "started_at": 1796336867.5170097,
- "working": {
-  "KXGOLD15M-26DEC212330-30": {
-   "close_ts": 1797913800.0,
-   "event": "KXGOLD15M-26DEC212330",
-   "expires_ts": 1797915833.9544172,
-   "last_checked": 1797913133.9544172,
-   "placed_at": 1797913133.9544172,
-   "price": 0.67,
-   "queue_ahead": 1189.01,
-   "remaining": 298,
-   "series": "KXGOLD15M",
-   "side": "no",
-   "size": 298,
-   "volume_seen": 78715.56
-  },
-  "KXNATGAS15M-26DEC212330-30": {
-   "close_ts": 1797913800.0,
-   "event": "KXNATGAS15M-26DEC212330",
-   "expires_ts": 1797915833.9544172,
-   "last_checked": 1797913133.9544172,
-   "placed_at": 1797913133.9544172,
-   "price": 0.73,
-   "queue_ahead": 5.0,
-   "remaining": 273,
-   "series": "KXNATGAS15M",
-   "side": "no",
-   "size": 273,
-   "volume_seen": 1988.06
-  },
-  "KXPLATINUM15M-26DEC212330-30": {
-   "close_ts": 1797913800.0,
-   "event": "KXPLATINUM15M-26DEC212330",
-   "expires_ts": 1797915833.9544172,
-   "last_checked": 1797913133.9544172,
-   "placed_at": 1797913133.9544172,
-   "price": 0.73,
-   "queue_ahead": 0.0,
-   "remaining": 273,
-   "series": "KXPLATINUM15M",
-   "side": "no",
-   "size": 273,
-   "volume_seen": 372.0
-  }
- }
+ "working": {}
 }
