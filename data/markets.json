@@ -362,6 +362,18 @@
  "KXBRENT15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXBRENT15M-26DEC221900",
+  "expiration_value": "91.37",
+  "result": "no",
+  "series": "KXBRENT15M",
+  "settled_at": 1797984018.855943,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $91.40",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXBRENT15M-26DEC230045",
   "series": "KXBRENT15M",
   "sub_no": "Target price: TBD",
   "title": "Brent Crude Oil price up in next 15 mins?"
@@ -1125,7 +1137,12 @@
  "KXGOLD15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXGOLD15M-26DEC221900",
+  "expiration_value": "3606.31",
+  "result": "yes",
   "series": "KXGOLD15M",
+  "settled_at": 1797984018.845398,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3,603.78",
   "title": "Gold price up in next 15 mins?"
  },
@@ -2932,8 +2949,20 @@
  "KXNATGAS15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXNATGAS15M-26DEC221900",
+  "expiration_value": "3.16661",
+  "result": "no",
   "series": "KXNATGAS15M",
+  "settled_at": 1797984018.858198,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $3.16829",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
+ "KXNATGAS15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXNATGAS15M-26DEC230045",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $3.15810",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
@@ -3251,8 +3280,20 @@
  "KXPALLADIUM15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXPALLADIUM15M-26DEC221900",
+  "expiration_value": "911.213",
+  "result": "yes",
   "series": "KXPALLADIUM15M",
+  "settled_at": 1797984018.859651,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $910.204",
+  "title": "Palladium price up in next 15 mins?"
+ },
+ "KXPALLADIUM15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXPALLADIUM15M-26DEC230045",
+  "series": "KXPALLADIUM15M",
+  "sub_yes": "Target Price: $901.600",
   "title": "Palladium price up in next 15 mins?"
  },
  "KXPALLADIUMH-26DEC0320-T949.99": {
@@ -3747,11 +3788,11 @@
   "sub_yes": "Target Price: $1,316.726",
   "title": "Platinum price up in next 15 mins?"
  },
- "KXPLATINUM15M-26DEC221900-00": {
-  "close_ts": 1797984000.0,
-  "event": "KXPLATINUM15M-26DEC221900",
+ "KXPLATINUM15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXPLATINUM15M-26DEC230045",
   "series": "KXPLATINUM15M",
-  "sub_yes": "Target Price: $1,320.870",
+  "sub_yes": "Target Price: $1,308.470",
   "title": "Platinum price up in next 15 mins?"
  },
  "KXPLATINUMH-26DEC0320-T1360.49": {
@@ -4045,8 +4086,20 @@
  "KXSILVER15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXSILVER15M-26DEC221900",
+  "expiration_value": "41.642",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1797984018.851204,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $41.609",
+  "title": "Silver price up in next 15 mins?"
+ },
+ "KXSILVER15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXSILVER15M-26DEC230045",
+  "series": "KXSILVER15M",
+  "sub_yes": "Target Price: $40.966",
   "title": "Silver price up in next 15 mins?"
  },
  "KXSILVERH-26DEC0320-T45.899": {
@@ -5300,6 +5353,18 @@
  "KXWTI15M-26DEC221900-00": {
   "close_ts": 1797984000.0,
   "event": "KXWTI15M-26DEC221900",
+  "expiration_value": "84.32",
+  "result": "no",
+  "series": "KXWTI15M",
+  "settled_at": 1797984018.853543,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $84.35",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC230045-45": {
+  "close_ts": 1798004700.0,
+  "event": "KXWTI15M-26DEC230045",
   "series": "KXWTI15M",
   "sub_no": "Target price: TBD",
   "title": "WTI Oil price up in next 15 mins?"
