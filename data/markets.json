@@ -3122,8 +3122,13 @@
  "KXNATGAS15M-26DEC241430-30": {
   "close_ts": 1798140600.0,
   "event": "KXNATGAS15M-26DEC241430",
+  "expiration_value": "3.11287",
+  "result": "no",
   "series": "KXNATGAS15M",
+  "settled_at": 1798140616.780045,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $3.11424",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
