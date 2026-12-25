@@ -3131,6 +3131,13 @@
   "sub_yes": "Target Price: $3.11424",
   "title": "Natural Gas price up in next 15 mins?"
  },
+ "KXNATGAS15M-26DEC242230-30": {
+  "close_ts": 1798169400.0,
+  "event": "KXNATGAS15M-26DEC242230",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $3.08843",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",

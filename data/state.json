@@ -14,14 +14,29 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 141,
+  "cycles": 142,
   "errors": 0,
   "fills": 3730,
-  "orders_placed": 4983,
+  "orders_placed": 4984,
   "requotes": 42,
   "trade_lookups": 4028
  },
- "last_run": 1798155863.8766425,
+ "last_run": 1798169267.9778361,
  "started_at": 1796336867.5170097,
- "working": {}
+ "working": {
+  "KXNATGAS15M-26DEC242230-30": {
+   "close_ts": 1798169400.0,
+   "event": "KXNATGAS15M-26DEC242230",
+   "expires_ts": 1798171967.9776115,
+   "last_checked": 1798169267.9776115,
+   "placed_at": 1798169267.9776115,
+   "price": 0.96,
+   "queue_ahead": 107.25,
+   "remaining": 208,
+   "series": "KXNATGAS15M",
+   "side": "yes",
+   "size": 208,
+   "volume_seen": 16285.21
+  }
+ }
 }
