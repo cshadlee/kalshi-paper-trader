@@ -407,6 +407,13 @@
   "sub_yes": "Target Price: $87.88",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-26DEC251245-45": {
+  "close_ts": 1798220700.0,
+  "event": "KXBRENT15M-26DEC251245",
+  "series": "KXBRENT15M",
+  "sub_no": "Target price: TBD",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -3129,6 +3136,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3.11424",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
+ "KXNATGAS15M-26DEC251245-45": {
+  "close_ts": 1798220700.0,
+  "event": "KXNATGAS15M-26DEC251245",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $3.08908",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
