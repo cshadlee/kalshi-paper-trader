@@ -410,8 +410,13 @@
  "KXBRENT15M-26DEC251245-45": {
   "close_ts": 1798220700.0,
   "event": "KXBRENT15M-26DEC251245",
+  "expiration_value": "88.19",
+  "result": "no",
   "series": "KXBRENT15M",
+  "settled_at": 1798220716.77618,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $88.22",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -3141,7 +3146,12 @@
  "KXNATGAS15M-26DEC251245-45": {
   "close_ts": 1798220700.0,
   "event": "KXNATGAS15M-26DEC251245",
+  "expiration_value": "3.09275",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1798220716.778187,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3.08908",
   "title": "Natural Gas price up in next 15 mins?"
  },
