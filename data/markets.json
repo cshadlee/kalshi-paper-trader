@@ -3155,6 +3155,13 @@
   "sub_yes": "Target Price: $3.08908",
   "title": "Natural Gas price up in next 15 mins?"
  },
+ "KXNATGAS15M-26DEC252130-30": {
+  "close_ts": 1798252200.0,
+  "event": "KXNATGAS15M-26DEC252130",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $3.10323",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
@@ -5673,6 +5680,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $81.19",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC252130-30": {
+  "close_ts": 1798252200.0,
+  "event": "KXWTI15M-26DEC252130",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $80.89",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
