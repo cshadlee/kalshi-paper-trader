@@ -3158,7 +3158,12 @@
  "KXNATGAS15M-26DEC252130-30": {
   "close_ts": 1798252200.0,
   "event": "KXNATGAS15M-26DEC252130",
+  "expiration_value": "3.10362",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1798252216.822108,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $3.10323",
   "title": "Natural Gas price up in next 15 mins?"
  },
@@ -5685,7 +5690,12 @@
  "KXWTI15M-26DEC252130-30": {
   "close_ts": 1798252200.0,
   "event": "KXWTI15M-26DEC252130",
+  "expiration_value": "80.89",
+  "result": "yes",
   "series": "KXWTI15M",
+  "settled_at": 1798252216.828468,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $80.89",
   "title": "WTI Oil price up in next 15 mins?"
  },
