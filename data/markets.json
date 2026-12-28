@@ -1247,6 +1247,13 @@
   "sub_yes": "Target Price: $3,639.29",
   "title": "Gold price up in next 15 mins?"
  },
+ "KXGOLD15M-26DEC272015-15": {
+  "close_ts": 1798420500.0,
+  "event": "KXGOLD15M-26DEC272015",
+  "series": "KXGOLD15M",
+  "sub_yes": "Target Price: $3,635.01",
+  "title": "Gold price up in next 15 mins?"
+ },
  "KXGOLDEVENT-04DEC260930-T360000": {
   "close_ts": 1796394600.0,
   "event": "KXGOLDEVENT-04DEC260930",
