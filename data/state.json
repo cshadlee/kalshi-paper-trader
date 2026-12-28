@@ -14,29 +14,85 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 155,
+  "cycles": 156,
   "errors": 0,
-  "fills": 3773,
-  "orders_placed": 4989,
+  "fills": 3786,
+  "orders_placed": 4994,
   "requotes": 42,
-  "trade_lookups": 4033
+  "trade_lookups": 4034
  },
- "last_run": 1798420434.065706,
+ "last_run": 1798446039.3457677,
  "started_at": 1796336867.5170097,
  "working": {
-  "KXGOLD15M-26DEC272015-15": {
-   "close_ts": 1798420500.0,
-   "event": "KXGOLD15M-26DEC272015",
-   "expires_ts": 1798423134.0654988,
-   "last_checked": 1798420434.0654988,
-   "placed_at": 1798420434.0654988,
-   "price": 0.96,
-   "queue_ahead": 0.0,
-   "remaining": 208,
+  "KXCOPPER15M-26DEC280330-30": {
+   "close_ts": 1798446600.0,
+   "event": "KXCOPPER15M-26DEC280330",
+   "expires_ts": 1798448739.3455708,
+   "last_checked": 1798446039.3455708,
+   "placed_at": 1798446039.3455708,
+   "price": 0.91,
+   "queue_ahead": 882.69,
+   "remaining": 219,
+   "series": "KXCOPPER15M",
+   "side": "yes",
+   "size": 219,
+   "volume_seen": 5777.98
+  },
+  "KXGOLD15M-26DEC280330-30": {
+   "close_ts": 1798446600.0,
+   "event": "KXGOLD15M-26DEC280330",
+   "expires_ts": 1798448739.3455708,
+   "last_checked": 1798446039.3455708,
+   "placed_at": 1798446039.3455708,
+   "price": 0.68,
+   "queue_ahead": 432.0,
+   "remaining": 294,
    "series": "KXGOLD15M",
    "side": "yes",
-   "size": 208,
-   "volume_seen": 246080.03
+   "size": 294,
+   "volume_seen": 57847.28
+  },
+  "KXPALLADIUM15M-26DEC280330-30": {
+   "close_ts": 1798446600.0,
+   "event": "KXPALLADIUM15M-26DEC280330",
+   "expires_ts": 1798448739.3455708,
+   "last_checked": 1798446039.3455708,
+   "placed_at": 1798446039.3455708,
+   "price": 0.83,
+   "queue_ahead": 20.0,
+   "remaining": 240,
+   "series": "KXPALLADIUM15M",
+   "side": "yes",
+   "size": 240,
+   "volume_seen": 853.69
+  },
+  "KXPLATINUM15M-26DEC280330-30": {
+   "close_ts": 1798446600.0,
+   "event": "KXPLATINUM15M-26DEC280330",
+   "expires_ts": 1798448739.3455708,
+   "last_checked": 1798446039.3455708,
+   "placed_at": 1798446039.3455708,
+   "price": 0.91,
+   "queue_ahead": 5701.13,
+   "remaining": 219,
+   "series": "KXPLATINUM15M",
+   "side": "yes",
+   "size": 219,
+   "volume_seen": 2071.67
+  },
+  "KXSILVER15M-26DEC280330-30": {
+   "close_ts": 1798446600.0,
+   "event": "KXSILVER15M-26DEC280330",
+   "expires_ts": 1798448739.3455708,
+   "last_checked": 1798446039.3455708,
+   "placed_at": 1798446039.3455708,
+   "price": 0.76,
+   "queue_ahead": 53.25,
+   "remaining": 263,
+   "series": "KXSILVER15M",
+   "side": "yes",
+   "size": 263,
+   "volume_seen": 7759.45
   }
  }
 }
