@@ -14,85 +14,29 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 160,
+  "cycles": 161,
   "errors": 0,
-  "fills": 4238,
-  "orders_placed": 5014,
+  "fills": 4313,
+  "orders_placed": 5015,
   "requotes": 42,
-  "trade_lookups": 4054
+  "trade_lookups": 4059
  },
- "last_run": 1798567544.180997,
+ "last_run": 1798587790.009211,
  "started_at": 1796336867.5170097,
  "working": {
-  "KXBRENT15M-26DEC291315-15": {
-   "close_ts": 1798568100.0,
-   "event": "KXBRENT15M-26DEC291315",
-   "expires_ts": 1798570244.1808317,
-   "last_checked": 1798567544.1808317,
-   "placed_at": 1798567544.1808317,
-   "price": 0.77,
-   "queue_ahead": 51.01,
-   "remaining": 259,
-   "series": "KXBRENT15M",
-   "side": "no",
-   "size": 259,
-   "volume_seen": 3207.24
-  },
-  "KXNATGAS15M-26DEC291315-15": {
-   "close_ts": 1798568100.0,
-   "event": "KXNATGAS15M-26DEC291315",
-   "expires_ts": 1798570244.1808317,
-   "last_checked": 1798567544.1808317,
-   "placed_at": 1798567544.1808317,
-   "price": 0.81,
-   "queue_ahead": 43.0,
-   "remaining": 246,
+  "KXNATGAS15M-26DEC291845-45": {
+   "close_ts": 1798587900.0,
+   "event": "KXNATGAS15M-26DEC291845",
+   "expires_ts": 1798590490.0088627,
+   "last_checked": 1798587790.0088627,
+   "placed_at": 1798587790.0088627,
+   "price": 0.82,
+   "queue_ahead": 0.0,
+   "remaining": 243,
    "series": "KXNATGAS15M",
-   "side": "yes",
-   "size": 246,
-   "volume_seen": 3462.04
-  },
-  "KXPLATINUM15M-26DEC291315-15": {
-   "close_ts": 1798568100.0,
-   "event": "KXPLATINUM15M-26DEC291315",
-   "expires_ts": 1798570244.1808317,
-   "last_checked": 1798567544.1808317,
-   "placed_at": 1798567544.1808317,
-   "price": 0.93,
-   "queue_ahead": 10.77,
-   "remaining": 215,
-   "series": "KXPLATINUM15M",
    "side": "no",
-   "size": 215,
-   "volume_seen": 10441.02
-  },
-  "KXSILVER15M-26DEC291315-15": {
-   "close_ts": 1798568100.0,
-   "event": "KXSILVER15M-26DEC291315",
-   "expires_ts": 1798570244.1808317,
-   "last_checked": 1798567544.1808317,
-   "placed_at": 1798567544.1808317,
-   "price": 0.71,
-   "queue_ahead": 148.0,
-   "remaining": 281,
-   "series": "KXSILVER15M",
-   "side": "no",
-   "size": 281,
-   "volume_seen": 17539.08
-  },
-  "KXWTI15M-26DEC291315-15": {
-   "close_ts": 1798568100.0,
-   "event": "KXWTI15M-26DEC291315",
-   "expires_ts": 1798570244.1808317,
-   "last_checked": 1798567544.1808317,
-   "placed_at": 1798567544.1808317,
-   "price": 0.73,
-   "queue_ahead": 459.0,
-   "remaining": 273,
-   "series": "KXWTI15M",
-   "side": "no",
-   "size": 273,
-   "volume_seen": 10415.92
+   "size": 243,
+   "volume_seen": 22141.29
   }
  }
 }
