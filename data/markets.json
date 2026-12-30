@@ -446,8 +446,20 @@
  "KXBRENT15M-26DEC292300-00": {
   "close_ts": 1798603200.0,
   "event": "KXBRENT15M-26DEC292300",
+  "expiration_value": "86.34",
+  "result": "no",
   "series": "KXBRENT15M",
+  "settled_at": 1798603221.892212,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $86.47",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
+ "KXBRENT15M-26DEC300645-45": {
+  "close_ts": 1798631100.0,
+  "event": "KXBRENT15M-26DEC300645",
+  "series": "KXBRENT15M",
+  "sub_no": "Target price: TBD",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -844,6 +856,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $5.46550",
+  "title": "Copper price up in next 15 mins?"
+ },
+ "KXCOPPER15M-26DEC300645-45": {
+  "close_ts": 1798631100.0,
+  "event": "KXCOPPER15M-26DEC300645",
+  "series": "KXCOPPER15M",
+  "sub_no": "Target price: TBD",
   "title": "Copper price up in next 15 mins?"
  },
  "KXCOPPERW-26DEC0417-T5.56": {
@@ -3321,8 +3340,20 @@
  "KXNATGAS15M-26DEC292300-00": {
   "close_ts": 1798603200.0,
   "event": "KXNATGAS15M-26DEC292300",
+  "expiration_value": "2.79945",
+  "result": "no",
   "series": "KXNATGAS15M",
+  "settled_at": 1798603221.895973,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $2.80096",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
+ "KXNATGAS15M-26DEC300645-45": {
+  "close_ts": 1798631100.0,
+  "event": "KXNATGAS15M-26DEC300645",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $2.73860",
   "title": "Natural Gas price up in next 15 mins?"
  },
  "KXNATGASW-26DEC0417-T3.499": {
@@ -4705,6 +4736,13 @@
   "sub_yes": "Target Price: $41.254",
   "title": "Silver price up in next 15 mins?"
  },
+ "KXSILVER15M-26DEC300645-45": {
+  "close_ts": 1798631100.0,
+  "event": "KXSILVER15M-26DEC300645",
+  "series": "KXSILVER15M",
+  "sub_yes": "Target Price: $40.851",
+  "title": "Silver price up in next 15 mins?"
+ },
  "KXSILVERH-26DEC0320-T45.899": {
   "close_ts": 1796346000.0,
   "event": "KXSILVERH-26DEC0320",
@@ -6028,7 +6066,12 @@
  "KXWTI15M-26DEC292300-00": {
   "close_ts": 1798603200.0,
   "event": "KXWTI15M-26DEC292300",
+  "expiration_value": "78.25",
+  "result": "no",
   "series": "KXWTI15M",
+  "settled_at": 1798603221.889445,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $78.36",
   "title": "WTI Oil price up in next 15 mins?"
  },
