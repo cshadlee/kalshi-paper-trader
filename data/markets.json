@@ -443,6 +443,13 @@
   "sub_yes": "Target Price: $87.55",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-26DEC292300-00": {
+  "close_ts": 1798603200.0,
+  "event": "KXBRENT15M-26DEC292300",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $86.47",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -3302,6 +3309,18 @@
  "KXNATGAS15M-26DEC291845-45": {
   "close_ts": 1798587900.0,
   "event": "KXNATGAS15M-26DEC291845",
+  "expiration_value": "2.79891",
+  "result": "no",
+  "series": "KXNATGAS15M",
+  "settled_at": 1798587921.836352,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $2.80036",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
+ "KXNATGAS15M-26DEC292300-00": {
+  "close_ts": 1798603200.0,
+  "event": "KXNATGAS15M-26DEC292300",
   "series": "KXNATGAS15M",
   "sub_no": "Target price: TBD",
   "title": "Natural Gas price up in next 15 mins?"
@@ -6004,6 +6023,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $79.32",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC292300-00": {
+  "close_ts": 1798603200.0,
+  "event": "KXWTI15M-26DEC292300",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $78.36",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
