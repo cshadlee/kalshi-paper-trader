@@ -458,8 +458,13 @@
  "KXBRENT15M-26DEC300645-45": {
   "close_ts": 1798631100.0,
   "event": "KXBRENT15M-26DEC300645",
+  "expiration_value": "85.15",
+  "result": "no",
   "series": "KXBRENT15M",
+  "settled_at": 1798631121.830308,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $85.22",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
  "KXBRENTW-26DEC0417-T87.99": {
@@ -861,8 +866,13 @@
  "KXCOPPER15M-26DEC300645-45": {
   "close_ts": 1798631100.0,
   "event": "KXCOPPER15M-26DEC300645",
+  "expiration_value": "5.50250",
+  "result": "no",
   "series": "KXCOPPER15M",
+  "settled_at": 1798631121.830308,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $5.50600",
   "title": "Copper price up in next 15 mins?"
  },
  "KXCOPPERW-26DEC0417-T5.56": {
@@ -3352,7 +3362,12 @@
  "KXNATGAS15M-26DEC300645-45": {
   "close_ts": 1798631100.0,
   "event": "KXNATGAS15M-26DEC300645",
+  "expiration_value": "2.74651",
+  "result": "yes",
   "series": "KXNATGAS15M",
+  "settled_at": 1798631121.832679,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $2.73860",
   "title": "Natural Gas price up in next 15 mins?"
  },
@@ -4739,7 +4754,12 @@
  "KXSILVER15M-26DEC300645-45": {
   "close_ts": 1798631100.0,
   "event": "KXSILVER15M-26DEC300645",
+  "expiration_value": "40.863",
+  "result": "yes",
   "series": "KXSILVER15M",
+  "settled_at": 1798631121.827675,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $40.851",
   "title": "Silver price up in next 15 mins?"
  },
