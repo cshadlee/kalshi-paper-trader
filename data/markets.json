@@ -1379,6 +1379,13 @@
   "sub_yes": "Target Price: $3,611.05",
   "title": "Gold price up in next 15 mins?"
  },
+ "KXGOLD15M-26DEC310215-15": {
+  "close_ts": 1798701300.0,
+  "event": "KXGOLD15M-26DEC310215",
+  "series": "KXGOLD15M",
+  "sub_no": "Target price: TBD",
+  "title": "Gold price up in next 15 mins?"
+ },
  "KXGOLDEVENT-04DEC260930-T360000": {
   "close_ts": 1796394600.0,
   "event": "KXGOLDEVENT-04DEC260930",
@@ -3371,6 +3378,13 @@
   "sub_yes": "Target Price: $2.73860",
   "title": "Natural Gas price up in next 15 mins?"
  },
+ "KXNATGAS15M-26DEC310215-15": {
+  "close_ts": 1798701300.0,
+  "event": "KXNATGAS15M-26DEC310215",
+  "series": "KXNATGAS15M",
+  "sub_yes": "Target Price: $2.71604",
+  "title": "Natural Gas price up in next 15 mins?"
+ },
  "KXNATGASW-26DEC0417-T3.499": {
   "close_ts": 1796421600.0,
   "event": "KXNATGASW-26DEC0417",
@@ -3770,7 +3784,12 @@
  "KXPALLADIUM15M-26DEC301930-30": {
   "close_ts": 1798677000.0,
   "event": "KXPALLADIUM15M-26DEC301930",
+  "expiration_value": "899.747",
+  "result": "yes",
   "series": "KXPALLADIUM15M",
+  "settled_at": 1798677021.772745,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $899.492",
   "title": "Palladium price up in next 15 mins?"
  },
@@ -4389,7 +4408,12 @@
  "KXPLATINUM15M-26DEC301930-30": {
   "close_ts": 1798677000.0,
   "event": "KXPLATINUM15M-26DEC301930",
+  "expiration_value": "1374.435",
+  "result": "yes",
   "series": "KXPLATINUM15M",
+  "settled_at": 1798677021.773826,
+  "status": "finalized",
+  "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $1,373.650",
   "title": "Platinum price up in next 15 mins?"
  },
@@ -6107,6 +6131,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $78.36",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-26DEC310215-15": {
+  "close_ts": 1798701300.0,
+  "event": "KXWTI15M-26DEC310215",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $79.78",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {

@@ -14,43 +14,57 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 165,
+  "cycles": 166,
   "errors": 0,
-  "fills": 4458,
-  "orders_placed": 5024,
+  "fills": 4491,
+  "orders_placed": 5027,
   "requotes": 42,
-  "trade_lookups": 4067
+  "trade_lookups": 4069
  },
- "last_run": 1798676647.333086,
+ "last_run": 1798700883.619907,
  "started_at": 1796336867.5170097,
  "working": {
-  "KXPALLADIUM15M-26DEC301930-30": {
-   "close_ts": 1798677000.0,
-   "event": "KXPALLADIUM15M-26DEC301930",
-   "expires_ts": 1798679347.332799,
-   "last_checked": 1798676647.332799,
-   "placed_at": 1798676647.332799,
-   "price": 0.8,
-   "queue_ahead": 1.28,
-   "remaining": 250,
-   "series": "KXPALLADIUM15M",
-   "side": "yes",
-   "size": 250,
-   "volume_seen": 7149.78
+  "KXGOLD15M-26DEC310215-15": {
+   "close_ts": 1798701300.0,
+   "event": "KXGOLD15M-26DEC310215",
+   "expires_ts": 1798703583.619681,
+   "last_checked": 1798700883.619681,
+   "placed_at": 1798700883.619681,
+   "price": 0.65,
+   "queue_ahead": 315.0,
+   "remaining": 307,
+   "series": "KXGOLD15M",
+   "side": "no",
+   "size": 307,
+   "volume_seen": 260566.65
   },
-  "KXPLATINUM15M-26DEC301930-30": {
-   "close_ts": 1798677000.0,
-   "event": "KXPLATINUM15M-26DEC301930",
-   "expires_ts": 1798679347.332799,
-   "last_checked": 1798676647.332799,
-   "placed_at": 1798676647.332799,
-   "price": 0.88,
-   "queue_ahead": 46.0,
-   "remaining": 227,
-   "series": "KXPLATINUM15M",
+  "KXNATGAS15M-26DEC310215-15": {
+   "close_ts": 1798701300.0,
+   "event": "KXNATGAS15M-26DEC310215",
+   "expires_ts": 1798703583.619681,
+   "last_checked": 1798700883.619681,
+   "placed_at": 1798700883.619681,
+   "price": 0.96,
+   "queue_ahead": 564.97,
+   "remaining": 208,
+   "series": "KXNATGAS15M",
    "side": "yes",
-   "size": 227,
-   "volume_seen": 4049.61
+   "size": 208,
+   "volume_seen": 12007.71
+  },
+  "KXWTI15M-26DEC310215-15": {
+   "close_ts": 1798701300.0,
+   "event": "KXWTI15M-26DEC310215",
+   "expires_ts": 1798703583.619681,
+   "last_checked": 1798700883.619681,
+   "placed_at": 1798700883.619681,
+   "price": 0.7,
+   "queue_ahead": 167.0,
+   "remaining": 285,
+   "series": "KXWTI15M",
+   "side": "yes",
+   "size": 285,
+   "volume_seen": 40414.48
   }
  }
 }
