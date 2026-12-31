@@ -3767,6 +3767,13 @@
   "sub_yes": "Target Price: $973.696",
   "title": "Palladium price up in next 15 mins?"
  },
+ "KXPALLADIUM15M-26DEC301930-30": {
+  "close_ts": 1798677000.0,
+  "event": "KXPALLADIUM15M-26DEC301930",
+  "series": "KXPALLADIUM15M",
+  "sub_yes": "Target Price: $899.492",
+  "title": "Palladium price up in next 15 mins?"
+ },
  "KXPALLADIUMH-26DEC0320-T949.99": {
   "close_ts": 1796346000.0,
   "event": "KXPALLADIUMH-26DEC0320",
@@ -4377,6 +4384,13 @@
   "status": "finalized",
   "sub_no": "Target price: TBD",
   "sub_yes": "Target Price: $1,394.843",
+  "title": "Platinum price up in next 15 mins?"
+ },
+ "KXPLATINUM15M-26DEC301930-30": {
+  "close_ts": 1798677000.0,
+  "event": "KXPLATINUM15M-26DEC301930",
+  "series": "KXPLATINUM15M",
+  "sub_yes": "Target Price: $1,373.650",
   "title": "Platinum price up in next 15 mins?"
  },
  "KXPLATINUMH-26DEC0320-T1360.49": {

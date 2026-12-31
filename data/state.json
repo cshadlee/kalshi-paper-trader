@@ -14,14 +14,43 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 164,
+  "cycles": 165,
   "errors": 0,
   "fills": 4458,
-  "orders_placed": 5022,
+  "orders_placed": 5024,
   "requotes": 42,
   "trade_lookups": 4067
  },
- "last_run": 1798656317.821867,
+ "last_run": 1798676647.333086,
  "started_at": 1796336867.5170097,
- "working": {}
+ "working": {
+  "KXPALLADIUM15M-26DEC301930-30": {
+   "close_ts": 1798677000.0,
+   "event": "KXPALLADIUM15M-26DEC301930",
+   "expires_ts": 1798679347.332799,
+   "last_checked": 1798676647.332799,
+   "placed_at": 1798676647.332799,
+   "price": 0.8,
+   "queue_ahead": 1.28,
+   "remaining": 250,
+   "series": "KXPALLADIUM15M",
+   "side": "yes",
+   "size": 250,
+   "volume_seen": 7149.78
+  },
+  "KXPLATINUM15M-26DEC301930-30": {
+   "close_ts": 1798677000.0,
+   "event": "KXPLATINUM15M-26DEC301930",
+   "expires_ts": 1798679347.332799,
+   "last_checked": 1798676647.332799,
+   "placed_at": 1798676647.332799,
+   "price": 0.88,
+   "queue_ahead": 46.0,
+   "remaining": 227,
+   "series": "KXPLATINUM15M",
+   "side": "yes",
+   "size": 227,
+   "volume_seen": 4049.61
+  }
+ }
 }
