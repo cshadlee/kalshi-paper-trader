@@ -479,6 +479,13 @@
   "sub_yes": "Target Price: $89.88",
   "title": "Brent Crude Oil price up in next 15 mins?"
  },
+ "KXBRENT15M-27JAN010500-00": {
+  "close_ts": 1798797600.0,
+  "event": "KXBRENT15M-27JAN010500",
+  "series": "KXBRENT15M",
+  "sub_yes": "Target Price: $89.90",
+  "title": "Brent Crude Oil price up in next 15 mins?"
+ },
  "KXBRENTW-26DEC0417-T87.99": {
   "close_ts": 1796421600.0,
   "event": "KXBRENTW-26DEC0417",
@@ -6230,8 +6237,20 @@
  "KXWTI15M-26DEC312115-15": {
   "close_ts": 1798769700.0,
   "event": "KXWTI15M-26DEC312115",
+  "expiration_value": "80.73",
+  "result": "no",
   "series": "KXWTI15M",
+  "settled_at": 1798769713.747416,
+  "status": "finalized",
   "sub_no": "Target price: TBD",
+  "sub_yes": "Target Price: $80.74",
+  "title": "WTI Oil price up in next 15 mins?"
+ },
+ "KXWTI15M-27JAN010500-00": {
+  "close_ts": 1798797600.0,
+  "event": "KXWTI15M-27JAN010500",
+  "series": "KXWTI15M",
+  "sub_yes": "Target Price: $80.63",
   "title": "WTI Oil price up in next 15 mins?"
  },
  "KXWTIH-26DEC0318-T84.49": {
