@@ -14,29 +14,14 @@
  },
  "counters": {
   "cancels": 2,
-  "cycles": 171,
+  "cycles": 172,
   "errors": 0,
-  "fills": 4729,
+  "fills": 4753,
   "orders_placed": 5037,
   "requotes": 42,
-  "trade_lookups": 4081
+  "trade_lookups": 4082
  },
- "last_run": 1798826514.8662994,
+ "last_run": 1798847128.1841683,
  "started_at": 1796336867.5170097,
- "working": {
-  "KXBRENT15M-27JAN011315-15": {
-   "close_ts": 1798827300.0,
-   "event": "KXBRENT15M-27JAN011315",
-   "expires_ts": 1798829214.865388,
-   "last_checked": 1798826514.865388,
-   "placed_at": 1798826514.865388,
-   "price": 0.7,
-   "queue_ahead": 0.0,
-   "remaining": 285,
-   "series": "KXBRENT15M",
-   "side": "yes",
-   "size": 285,
-   "volume_seen": 7153.85
-  }
- }
+ "working": {}
 }
